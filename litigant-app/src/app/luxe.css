@@ -321,3 +321,9 @@ footer { color: rgba(242, 237, 228, .62); border-top: 1px solid var(--line-d); }
 .ph .bc span:last-child { color: var(--g); }
 .ph h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(38px, 5vw, 72px); line-height: 1.04; letter-spacing: -.005em; max-width: 980px; color: var(--w); }
 @media (max-width: 700px) { .ph { padding: 104px 0 56px; } }
+
+/* ---------- ERAU (Unified Register of Advocates) verification link ---------- */
+.erau-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: .06em; color: var(--gd); border-bottom: 1px solid currentColor; padding-bottom: 2px; transition: color .3s var(--ease); }
+.erau-link:hover { color: var(--t); }
+.foot-reg a { color: inherit; border-bottom: 1px dotted rgba(242, 237, 228, .3); }
+.foot-reg a:hover { color: var(--g); border-bottom-color: var(--g); }

@@ -187,7 +187,9 @@
         "q": "What kind of cases does Litigant accept?",
         "a": "Litigant accepts cases exclusively in B2B format: business owners, C-level management, corporate groups. Case profile: a systemic legal challenge of at least UAH 10 million scale or a strategic asset at risk. Typical matters — raiding attacks on businesses, criminal proceedings against owners (tax evasion, fraud, money laundering), corporate wars between participants, bankruptcy of large enterprises, disputes with the tax authority, customs, Antimonopoly Committee, GR projects on regulatory reform. We do NOT accept: consumer disputes, minor civil matters, cases without legal prospects, situations where 'nothing can be fixed, only damage minimised'. Every application undergoes internal compliance — response within 24 hours."
       }
-    ]
+    ],
+    "erauVerify": "Verify in the Unified Register of Advocates of Ukraine",
+    "erauRegister": "Profile in the Unified Register of Advocates of Ukraine (UNBA)"
   },
   "services": {
     "metaTitle": "Practices | Bankruptcy, WCC, GR-Litigation, Anti-raiding — Litigant Law Office",
@@ -548,7 +550,8 @@
     "linkGrygName": "Insolvency Practitioner",
     "linkGrygSub": "bankruptcy · grygorenko.pro",
     "maritime": "Maritime & Shipping",
-    "intlArbitration": "International Arbitration"
+    "intlArbitration": "International Arbitration",
+    "erauTitle": "Advocate profile in the Unified Register of Advocates of Ukraine"
   },
   "intl": {
     "label": "International clients",

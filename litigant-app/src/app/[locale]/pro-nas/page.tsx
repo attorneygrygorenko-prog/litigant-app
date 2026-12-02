@@ -6,6 +6,7 @@ import type { Metadata } from 'next';
 import PageHero from '@/components/PageHero';
 import ScrollReveal from '@/components/ScrollReveal';
 import type { Locale } from '@/i18n/routing';
+import { ERAU_PROFILE_URL } from '@/data/social';
 import { SITE_URL, alternates } from '@/lib/seo';
 import { buildBreadcrumb, buildFaqJsonLd, type FaqEntry } from '@/lib/jsonld';
 
@@ -77,6 +78,9 @@ export default function AboutPage({ params: { locale } }: { params: { locale: Lo
                 <div className="cred" style={{ gridColumn: 'span 2' }}>
                   <strong>{t('cred4Title')}</strong>
                   <p>{t('cred4Text')}</p>
+                  <a className="erau-link" href={ERAU_PROFILE_URL} target="_blank" rel="noopener">
+                    {t('erauVerify')} <span aria-hidden="true">↗</span>
+                  </a>
                 </div>
               </div>
 
@@ -118,6 +122,9 @@ export default function AboutPage({ params: { locale } }: { params: { locale: Lo
               <div className="info-box" style={{ marginTop: '1px' }}>
                 <span className="lbl">{t('regLabel')}</span>
                 <p>{t('regText')}</p>
+                <a className="erau-link" href={ERAU_PROFILE_URL} target="_blank" rel="noopener">
+                  {t('erauRegister')} <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </div>

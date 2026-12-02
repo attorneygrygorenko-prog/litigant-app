@@ -8,7 +8,7 @@ import {
   ThreadsIcon,
   LinkedInIcon
 } from './SocialIcons';
-import { SOCIAL_LINKS } from '@/data/social';
+import { ERAU_PROFILE_URL, SOCIAL_LINKS } from '@/data/social';
 
 export default function Footer() {
   const tFooter = useTranslations('footer');
@@ -31,7 +31,11 @@ export default function Footer() {
             </Link>
             <p className="foot-desc">{tFooter('desc')}</p>
             <p className="foot-etym">{tFooter('etymology')}</p>
-            <p className="foot-reg">{tFooter('reg')}</p>
+            <p className="foot-reg">
+              <a href={ERAU_PROFILE_URL} target="_blank" rel="noopener" title={tFooter('erauTitle')}>
+                {tFooter('reg')}
+              </a>
+            </p>
             <div className="foot-social">
               <a
                 href={SOCIAL_LINKS.facebook}

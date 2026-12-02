@@ -11,6 +11,10 @@ export const SOCIAL_LINKS = {
   linkedin: 'https://www.linkedin.com/company/litigant-law-office'
 } as const;
 
+// Official profile in the Unified Register of Advocates of Ukraine (ERAU, UNBA).
+// Shown next to the bar certificate and used as the credential url in JSON-LD.
+export const ERAU_PROFILE_URL = 'https://erau.unba.org.ua/profile/50321';
+
 // Person sameAs feeds Schema.org Person.sameAs — third-party authority
 // signals for Google/AI-search E-E-A-T.
 export const PERSON_SAME_AS = [
@@ -19,5 +23,6 @@ export const PERSON_SAME_AS = [
   SOCIAL_LINKS.threads,
   SOCIAL_LINKS.linkedin,
   'https://blog.liga.net/user/yuhryhorenko',
-  'https://www.hsa.org.ua/lectors/grygorenko-yurij-sergijovych'
+  'https://www.hsa.org.ua/lectors/grygorenko-yurij-sergijovych',
+  ERAU_PROFILE_URL
 ] as const;

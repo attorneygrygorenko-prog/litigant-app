@@ -187,7 +187,9 @@
         "q": "Ce tipuri de cazuri acceptă Litigant?",
         "a": "Litigant acceptă cazuri exclusiv în format B2B: proprietari de afaceri, conducere C-level, grupuri corporative. Profilul cazului: o provocare juridică sistemică de minim 10 milioane UAH sau un activ strategic în pericol. Materiile tipice — atacuri raider asupra afacerilor, proceduri penale împotriva proprietarilor (evaziune fiscală, fraudă, spălare de bani), războaie corporative între participanți, falimentul întreprinderilor mari, litigii cu autoritatea fiscală/vamă/Comitetul Antimonopol, proiecte GR pentru reforma reglementărilor. NU acceptăm: litigii de consum, cauze civile minore, cazuri fără perspective juridice, situații în care 'nimic nu poate fi remediat, doar minimizate daunele'. Fiecare cerere trece printr-o conformitate internă — răspuns în 24 de ore."
       }
-    ]
+    ],
+    "erauVerify": "Verificați în Registrul unic al avocaților din Ucraina",
+    "erauRegister": "Profil în Registrul unic al avocaților din Ucraina (UNBA)"
   },
   "services": {
     "metaTitle": "Practici | Faliment, WCC, GR-Litigation, Anti-raider — Litigant Law Office",
@@ -548,7 +550,8 @@
     "linkGrygName": "Administrator judiciar",
     "linkGrygSub": "insolvență · grygorenko.pro",
     "maritime": "Drept maritim",
-    "intlArbitration": "Arbitraj internațional"
+    "intlArbitration": "Arbitraj internațional",
+    "erauTitle": "Profilul avocatului în Registrul unic al avocaților din Ucraina"
   },
   "intl": {
     "label": "Clienți internaționali",

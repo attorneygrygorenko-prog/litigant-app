@@ -1,6 +1,6 @@
 import type { Locale } from '@/i18n/routing';
 import { SITE_URL } from './seo';
-import { PERSON_SAME_AS } from '@/data/social';
+import { ERAU_PROFILE_URL, PERSON_SAME_AS } from '@/data/social';
 
 const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ua: [
@@ -186,6 +186,7 @@ export function buildJsonLd(locale: Locale) {
           '@type': 'EducationalOccupationalCredential',
           credentialCategory: 'Bar certificate',
           identifier: '№ 002787',
+          url: ERAU_PROFILE_URL,
           recognizedBy: { '@type': 'Organization', name: 'Bar Council of Odesa Region' },
           dateCreated: '2016-03-16'
         },
