@@ -3,6 +3,7 @@ import { appendLead, type LeadRow } from '@/lib/sheets';
 import { sendLeadEmail } from '@/lib/email';
 
 import { notifyCrm } from '@/lib/crm';
+import { isSpam } from '@/lib/spam';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -38,6 +39,15 @@ export async function POST(req: Request) {
     if (!row[k]) {
       return NextResponse.json({ ok: false, error: `missing-${k}` }, { status: 400 });
     }
+  }
+
+  const spam = isSpam(
+    { name: row.name, position: row.position, company: row.company, industry: row.industry, challenge: row.challenge, contact: row.contact },
+    { honeypot: clean(body.website, 200) }
+  );
+  if (spam) {
+    console.warn('lead rejected as spam', spam);
+    return NextResponse.json({ ok: true });
   }
 
   const utm = {

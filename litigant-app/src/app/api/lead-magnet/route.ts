@@ -3,6 +3,7 @@ import { appendLead } from '@/lib/sheets';
 import { sendLeadMagnetEmail } from '@/lib/email';
 
 import { notifyCrm } from '@/lib/crm';
+import { isSpam } from '@/lib/spam';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -28,6 +29,12 @@ export async function POST(req: Request) {
 
   if (!name || !contact) {
     return NextResponse.json({ ok: false, error: 'missing-fields' }, { status: 400 });
+  }
+
+  const spam = isSpam({ name, contact }, { honeypot: clean(body.website, 200) });
+  if (spam) {
+    console.warn('lead-magnet rejected as spam', spam);
+    return NextResponse.json({ ok: true });
   }
 
   const utm = {

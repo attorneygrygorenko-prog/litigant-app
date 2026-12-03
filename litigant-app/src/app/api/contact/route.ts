@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { sendContactEmail, type Office } from '@/lib/smtp';
 import { notifyCrm } from '@/lib/crm';
+import { isSpam } from '@/lib/spam';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -33,6 +34,12 @@ export async function POST(req: Request) {
   if (!contact) return NextResponse.json({ error: 'missing-contact' }, { status: 400 });
   if (!office) return NextResponse.json({ error: 'missing-office' }, { status: 400 });
   if (!isOffice(office)) return NextResponse.json({ error: 'invalid-office' }, { status: 400 });
+
+  const spam = isSpam({ name, contact, message }, { honeypot: clean(body.website, 200) });
+  if (spam) {
+    console.warn('contact rejected as spam', spam);
+    return NextResponse.json({ success: true });
+  }
 
   const inCrm = await notifyCrm({
     type: 'contact',
