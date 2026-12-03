@@ -64,3 +64,27 @@ printf 'LITIGANT_RESEND_API_KEY=re_...\n' > scripts/b2b/.env && chmod 600 script
 `~/inbox-watcher` (08:45). У кожному листі — джерело контакту і відмова «не турбуйте».
 Ризик щодо Правил адвокатської етики власник прийняв (15.11.2026); тон — інформаційний,
 без обіцянок результату. Воєнні заборони на банкрутство перевіряються вручну.
+
+## Покупці прав вимоги ФГВФО (`buyers/`)
+
+Окремий напрям: листи від АБ «Літіґент» компаніям, які купують права вимоги банків, що
+ліквідуються, на аукціонах ФГВФО (Prozorro.Sale). Пропозиція — перевірка лота до торгів,
+правонаступництво і стягнення після купівлі, банкрутство боржника. Боржникам не пишемо.
+
+```bash
+cd scripts/b2b/buyers
+python3 fetch_auctions.py              # усі аукціони ФГВФО за рік → data/dgf_procedures.json (далі догружає нове)
+python3 build_buyers.py                # учасники/переможці лотів з правами вимоги → data/buyers.csv
+#   лише юрособи; банки, держструктури, ФГВФО, майданчики — виключено
+#   email: data/buyer_contacts.csv (edrpou,website,email,email_source,exclude,note) —
+#   лише адреса з ВЛАСНОГО сайту компанії, з URL сторінки; агрегатори не беремо
+python3 outreach_buyers.py render      # тексти → data/buyers_letters.csv (шаблон buyers_letter.txt)
+GMAIL_TOKEN_FILE=~/inbox-watcher/config/token_grygorenko.json GMAIL_NONINTERACTIVE=1 \
+  ~/inbox-watcher/venv/bin/python outreach_buyers.py drafts [--dry-run]   # чернетки «Літіґент/Покупці-чернетка»
+GMAIL_TOKEN_FILE=~/inbox-watcher/config/token_grygorenko.json GMAIL_NONINTERACTIVE=1 \
+  ~/inbox-watcher/venv/bin/python outreach_buyers.py send [--dry-run]     # Resend лише тих, чиї чернетки лишилися
+```
+
+Видалена чернетка = відмова. Пропускаються адреси з `~/outreach-denylist.csv` і вже надіслані
+(`data/sent_buyers.csv`). Щотижня: `fetch_auctions.py` → `build_buyers.py` → нові покупці отримують
+чернетки; ті, кому вже писали, — ні.
