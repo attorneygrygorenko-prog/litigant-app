@@ -1,5 +1,6 @@
 import type { Locale } from '@/i18n/routing';
 import type { PracticeKey } from './practices';
+import { TOPICAL_INSIGHTS } from './insights-topical';
 
 /**
  * On-site Legal Insights articles, written for keyword clusters found in
@@ -71,6 +72,7 @@ export const INSIGHT_LABELS: Record<
 };
 
 export const INSIGHTS: Insight[] = [
+  ...TOPICAL_INSIGHTS,
   /* ───────────────────────── UA ───────────────────────── */
   {
     slug: 'restrukturyzatsiia-borgiv-biznesu',
