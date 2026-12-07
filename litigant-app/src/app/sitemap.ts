@@ -4,6 +4,7 @@ import { SITE_URL, languagesFor } from '@/lib/seo';
 import { PRACTICE_KEYS, SLUG_BY_LOCALE } from '@/data/practices';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
 import { TURKEY_SLUG } from '@/data/turkey-tr';
+import { INSIGHTS } from '@/data/insights';
 
 const PATHS = ['', '/pro-nas', '/ekspertyza', '/analityka', '/checklist', '/kontakty'];
 
@@ -68,5 +69,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   ];
 
-  return [...standard, ...practiceLandings, ...regional];
+  // On-site Legal Insights articles (one language each).
+  const insights = INSIGHTS.map((a) => ({
+    url: `${SITE_URL}/${a.locale}/analityka/${a.slug}`,
+    lastModified: new Date(a.date),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7
+  }));
+
+  return [...standard, ...practiceLandings, ...regional, ...insights];
 }

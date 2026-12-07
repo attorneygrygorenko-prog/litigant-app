@@ -369,12 +369,12 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
   bankruptcy: {
     ua: {
       metaTitle:
-        'Банкрутство підприємства Київ — арбітражний керуючий, захист кредиторів | Litigant',
+        'Банкрутство юридичних і фізичних осіб, реструктуризація боргів — арбітражний керуючий | Litigant',
       metaDescription:
-        'Банкрутство юридичних осіб, реструктуризація боргів, захист кредиторів і боржників. Арбітражний керуючий. Секретар Комітету НААУ з питань банкрутства.',
+        'Банкрутство юридичних осіб, ФОП і власників-поручителів, реструктуризація боргів бізнесу, захист кредиторів і боржників. Арбітражний керуючий. Секретар Комітету НААУ з питань банкрутства. Київ · Одеса.',
       keywords:
-        'банкрутство підприємства Київ, арбітражний керуючий Одеса, реструктуризація боргів підприємства, субсидіарна відповідальність директора, захист кредиторів банкрутство',
-      h1: 'Банкрутство та реструктуризація: правовий супровід кредиторів і боржників',
+        'банкрутство юридичних осіб, банкрутство підприємства, банкрутство ТОВ, банкрутство фізичних осіб, банкрутство ФОП, реструктуризація боргів, арбітражний керуючий, субсидіарна відповідальність директора, захист кредиторів банкрутство',
+      h1: 'Банкрутство юридичних осіб і реструктуризація боргів: супровід кредиторів і боржників',
       intro: [
         'Банкрутство — це не закінчення, а перерозподіл прав і активів. Кодекс України з процедур банкрутства (вступив у дію 21.10.2019) докорінно змінив підхід: процедура зосереджена на санації, а не ліквідації. Хто перший зайде в провадження — той задає правила: складає реєстр вимог, обирає арбітражного керуючого, формулює план реструктуризації.',
         'Litigant представляє і кредиторів, і боржників — на різних кейсах, з чітким розмежуванням конфліктів інтересів. Юрій Григоренко — арбітражний керуючий зі свідоцтвом, секретар Комітету НААУ з питань банкрутства. Це означає, що ми бачимо процедуру з обох боків і знаємо, де ризики для кожного учасника. Захист кредитора у справі А — інший спеціаліст команди, ніж той, хто супроводжує боржника у справі Б.',
@@ -436,6 +436,14 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
           'Що таке реструктуризація і коли вона краща за банкрутство?',
           'Реструктуризація — це процедура санації в межах банкрутського провадження, спрямована на відновлення платоспроможності боржника без ліквідації. План санації затверджується зборами кредиторів і включає реструктуризацію заборгованості, продаж непрофільних активів, залучення нового капіталу, відстрочку платежів. Реструктуризація вигідна, коли бізнес життєздатний (генерує операційний грошовий потік, але має непосильний борговий тягар), коли активи коштують більше як працюючий бізнес, ніж розпродані по частинах, і коли є кредитори, готові на компроміс. Litigant веде кейси санації від 6 місяців до 2 років, з фокусом на збереженні робочих місць та операційного контролю клієнта.',
         ],
+        [
+          'Чи займаєтесь ви банкрутством фізичних осіб?',
+          'Так, коли борг пов’язаний з бізнесом: ФОП, власники та директори, які поручилися за кредити компанії, бенефіціари після субсидіарного позову. Процедура відновлення платоспроможності фізичної особи за КУзПБ дозволяє реструктуризувати борги за планом під контролем суду або списати їх після продажу майна. Споживчі кредити без зв’язку з бізнесом ми не ведемо. Детальніше — у статті про банкрутство ФОП і поручителів у розділі Legal Insights.',
+        ],
+        [
+          'Як реструктуризувати борги бізнесу без ліквідації?',
+          'Є три шляхи: позасудова домовленість з ключовими кредиторами, досудова санація з планом, який схвалюють кредитори і затверджує суд, та санація вже в процедурі банкрутства. Вибір залежить від того, скільки кредиторів, чи є забезпечені вимоги банку і чи генерує бізнес операційний грошовий потік. Ми починаємо з аудиту боргового портфеля і моделі погашення, яку можна показати кредиторам.',
+        ],
       ],
       ctaTitle: 'Банкрутство — не вирок, а процес із власними правилами',
       ctaText:
@@ -448,11 +456,11 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
     },
     en: {
       metaTitle:
-        'Bankruptcy Lawyer Kyiv — Insolvency Trustee, Creditor Defense | Litigant',
+        'Bankruptcy & Debt Collection Lawyer in Ukraine — Insolvency, Creditor Claims | Litigant',
       metaDescription:
-        'Corporate insolvency, debt restructuring, defense of creditors and debtors. Insolvency trustee. Secretary of the NAAU Committee on Bankruptcy.',
+        'Debt collection from Ukrainian companies, corporate insolvency in Ukraine, creditor claims in bankruptcy, debt restructuring. Licensed insolvency practitioner. Secretary of the NAAU Committee on Bankruptcy. Kyiv · Odesa.',
       keywords:
-        'corporate bankruptcy Kyiv, insolvency trustee Odesa, corporate debt restructuring, director subsidiary liability, creditor defense bankruptcy',
+        'debt collection Ukraine, debt recovery Ukraine, insolvency Ukraine, bankruptcy lawyer Ukraine, insolvency practitioner Ukraine, creditor claim Ukrainian bankruptcy, director subsidiary liability',
       h1: 'Bankruptcy and Restructuring: Legal Support for Creditors and Debtors',
       intro: [
         'Bankruptcy is not an end — it is a redistribution of rights and assets. Ukraine’s Bankruptcy Procedures Code (effective 21.10.2019) radically changed the approach: the procedure focuses on rehabilitation rather than liquidation. Whoever enters the proceeding first sets the rules: builds the creditor register, selects the trustee, drafts the restructuring plan.',
@@ -515,6 +523,10 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
           'What is restructuring and when is it preferable to bankruptcy?',
           'Restructuring is a rehabilitation procedure within bankruptcy proceedings aimed at restoring debtor solvency without liquidation. The rehabilitation plan is approved by the creditors’ meeting and includes debt restructuring, sale of non-core assets, attraction of new capital, payment deferrals. Restructuring is beneficial when the business is viable (generates operating cash flow but carries an unsustainable debt burden), when assets are worth more as a going concern than sold piecemeal, and when creditors are open to compromise. Litigant runs rehabilitation cases of 6 months to 2 years, focused on preserving jobs and operational client control.',
         ],
+        [
+          'Can you collect a debt from a Ukrainian company for a foreign creditor?',
+          'Yes. We start with a solvency and asset check of the debtor, send a formal demand, and then choose the forum: a commercial court claim in Ukraine, enforcement of a foreign judgment or arbitral award, or a creditor petition in insolvency when the debtor stops paying. Interim measures such as freezing accounts can be sought at the outset. We report in English and work alongside your home counsel.',
+        ],
       ],
       ctaTitle: 'Bankruptcy is not a verdict — it is a process with its own rules',
       ctaText:
@@ -537,11 +549,11 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
     },
     ro: {
       metaTitle:
-        'Avocat insolvență Kyiv — administrator judiciar, apărare creditori | Litigant',
+        'Insolvență și recuperare creanțe în Ucraina — avocat, administrator judiciar | Litigant',
       metaDescription:
-        'Insolvența persoanelor juridice, restructurarea datoriilor, apărarea creditorilor și debitorilor. Administrator judiciar. Secretar al Comitetului NAAU pentru insolvență.',
+        'Recuperarea creanțelor de la firme din Ucraina, insolvența partenerilor ucraineni, înscrierea la masa credală, restructurarea datoriilor. Administrator judiciar. Secretar al Comitetului NAAU pentru insolvență.',
       keywords:
-        'insolvență întreprindere Kyiv, administrator judiciar Odesa, restructurare datorii companie, răspundere subsidiară director, apărare creditori insolvență',
+        'insolvență Ucraina, faliment firmă Ucraina, avocat insolvență, recuperare creanțe Ucraina, administrator judiciar Ucraina, restructurare datorii companie, răspundere subsidiară director',
       h1: 'Insolvență și restructurare: asistență juridică pentru creditori și debitori',
       intro: [
         'Insolvența nu este sfârșitul — este o redistribuire a drepturilor și activelor. Codul Ucrainei privind procedurile de insolvență (în vigoare de la 21.10.2019) a schimbat radical abordarea: procedura se concentrează pe redresare, nu pe lichidare. Cine intră primul în procedură — acela stabilește regulile: întocmește registrul creanțelor, alege administratorul judiciar, formulează planul de restructurare.',
@@ -604,6 +616,10 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
           'Ce este restructurarea și când este preferabilă insolvenței?',
           'Restructurarea este o procedură de redresare în cadrul procedurii de insolvență, având ca scop restabilirea solvabilității debitorului fără lichidare. Planul de redresare este aprobat de adunarea creditorilor și include restructurarea datoriilor, vânzarea activelor non-core, atragerea de capital nou, amânări de plată. Restructurarea este avantajoasă atunci când afacerea este viabilă (generează flux de numerar operațional, dar are o povară a datoriei nesustenabilă), când activele valorează mai mult ca afacere funcțională decât vândute pe părți, și când există creditori dispuși la compromis. Litigant conduce cazuri de redresare de la 6 luni la 2 ani, cu focus pe păstrarea locurilor de muncă și a controlului operațional al clientului.',
         ],
+        [
+          'Puteți recupera o creanță de la o firmă din Ucraina pentru un creditor din România sau Moldova?',
+          'Da. Verificăm solvabilitatea și activele debitorului, trimitem notificarea de plată și alegem calea: acțiune în instanța comercială din Ucraina, executarea unei hotărâri sau sentințe arbitrale străine, ori cerere de deschidere a insolvenței dacă debitorul a încetat plățile. De la început putem cere blocarea conturilor. Comunicăm în română sau engleză.',
+        ],
       ],
       ctaTitle: 'Insolvența nu este o sentință — este un proces cu reguli proprii',
       ctaText:
@@ -622,12 +638,12 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
   'state-disputes': {
     ua: {
       metaTitle:
-        'Спори з державою — GR-Litigation, оскарження ДПС, митні спори | Litigant Київ',
+        'Податковий адвокат Київ — оскарження ППР, розблокування податкових накладних, митні спори | Litigant',
       metaDescription:
-        'Оскарження рішень держорганів, захист від податкової, митні спори, АМКУ. GR-Litigation. Адвокат Юрій Григоренко. Київ · Одеса.',
+        'Податковий і митний адвокат: оскарження податкових повідомлень-рішень, розблокування податкових накладних, виключення з ризикових платників, коригування митної вартості, спори з АМКУ. Київ · Одеса.',
       keywords:
-        'оскарження рішень ДПС адвокат, податкові спори Київ, митні спори адвокат, оскарження ППР, GR litigation Україна',
-      h1: 'Спори з державою: оскарження рішень ДПС, митниці, АМКУ та інших регуляторів',
+        'податковий адвокат, податковий адвокат Київ, оскарження ППР, оскарження податкового повідомлення рішення, розблокування податкових накладних, блокування податкових накладних, ризикові платники ПДВ, митний адвокат, коригування митної вартості, податкові спори',
+      h1: 'Податковий адвокат і спори з державою: ППР, податкові накладні, митниця, АМКУ',
       intro: [
         'Конфлікт бізнесу з державою — це не лотерея, а структурована процедура з жорсткими строками, формальними вимогами і власною судовою практикою. Помилка у формулюванні позовної заяви, пропуск 10-денного строку, невірний вибір інстанції — і навіть найкращий матеріальний аргумент не буде розглянутий.',
         'Litigant веде спори з ДПС, ДМС, АМКУ, Мінфіном, профільними міністерствами та регуляторами. Юрій Григоренко як суб’єкт лобіювання має робочі контакти з апаратом органів виконавчої влади — це означає, що в багатьох випадках спір розв’язується без повного судового циклу через узгодження позицій. У випадках, де компроміс неможливий — ми йдемо до Верховного Суду, маючи практику з категорій податкових донарахувань, митних класифікацій, оскарження антимонопольних рішень.',
@@ -688,6 +704,14 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         [
           'Чи можна оскаржити блокування податкових накладних?',
           'Так. Зупинення реєстрації податкової накладної в ЄРПН (ПДВ-накладна) оскаржується спочатку через комісію ДПС регіонального рівня — заявник подає пояснення з документами, що підтверджують реальність господарської операції, протягом 365 днів з моменту блокування. Якщо комісія підтримує блокування, наступний крок — позов до адміністративного суду. Підстава — порушення критеріїв ризиковості, визначених постановою КМУ № 1165. Стратегія захисту базується на доведенні економічної реальності операції: первинні документи, ланцюжки постачання, аналіз контрагентів. Litigant веде такі спори у форматі типових кейсів — кілька десятків блокувань на одного клієнта розв’язуються одним пакетом документів.',
+        ],
+        [
+          'Чим допоможе податковий адвокат на перевірці і після ППР?',
+          'На перевірці — контроль повноважень інспекторів, пояснення і заперечення на акт, щоб спірні висновки не перейшли в податкове повідомлення-рішення. Після ППР — вибір між адміністративним і судовим оскарженням, підготовка скарги чи позову та зупинення стягнення. Строки адміністративного оскарження короткі, тому звертайтеся одразу після отримання акта.',
+        ],
+        [
+          'Як розблокувати податкову накладну?',
+          'Спершу — пояснення і документи на запит ДПС або таблиця даних платника, щоб операції не блокувалися надалі. Якщо комісія відмовила в реєстрації, рішення можна оскаржити до центральної комісії ДПС або одразу до адміністративного суду. Паралельно варто перевірити, чи компанія не потрапила до ризикових платників: це окрема процедура виключення.',
         ],
       ],
       ctaTitle: 'У спорі з державою час — це аргумент',
@@ -875,11 +899,11 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
   'lobbying-gr': {
     ua: {
       metaTitle:
-        'Лобізм та GR Україна — захист інтересів бізнесу у законодавстві | Litigant',
+        'Закон про лобіювання, Реєстр прозорості, GR — суб’єкт лобіювання | Litigant',
       metaDescription:
-        'Захист інтересів бізнесу на рівні формування законодавства. Представництво перед держорганами. Молдова. Суб’єкт лобіювання Юрій Григоренко.',
+        'Лобіювання за Законом «Про лобіювання»: реєстрація в Реєстрі прозорості НАЗК, звітність, захист інтересів бізнесу в законодавстві, представництво перед держорганами. Суб’єкт лобіювання Юрій Григоренко.',
       keywords:
-        'лобізм Україна адвокат, GR послуги Київ, захист інтересів бізнесу законодавство, представництво перед держорганами, суб’єкт лобіювання',
+        'закон про лобіювання, реєстр прозорості, суб’єкт лобіювання, лобізм Україна адвокат, GR послуги, звіт суб’єкта лобіювання, захист інтересів бізнесу законодавство',
       h1: 'Лобізм та GR: захист інтересів бізнесу на рівні законодавства',
       intro: [
         'З 23.02.2024 в Україні діє Закон «Про лобіювання» — перший спеціальний нормативний акт, який легалізує і регулює діяльність із впливу на формування законодавства. Тепер бізнес може офіційно представляти свої інтереси у Верховній Раді, Кабінеті Міністрів, профільних міністерствах через зареєстрованих суб’єктів лобіювання — без сірих схем і репутаційних ризиків.',
@@ -941,6 +965,10 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         [
           'Відмінність між GR і лобізмом?',
           'Лобізм — підмножина GR, легально регульована окремим законом. Лобізм — це конкретно діяльність із впливу на формування нормативно-правових актів за винагороду через зареєстрованих суб’єктів. GR (Government Relations) ширше — включає всю системну роботу бізнесу з державою: моніторинг, аналіз ризиків, побудова репутаційного капіталу, участь у експертних радах, проведення публічних заходів, освітні ініціативи. Більшість GR-діяльності не вимагає реєстрації як лобізм — це звичайна комунікація громадянина чи компанії з державою. Реєстрація потрібна тільки коли діяльність здійснюється за винагороду і має на меті вплив на формування актів. Litigant пропонує повний цикл — і легальний лобізм, і ширший GR-супровід.',
+        ],
+        [
+          'Чи потрібно компанії реєструватися в Реєстрі прозорості?',
+          'Реєстрація потрібна тому, хто здійснює лобіювання — сам або через найнятого суб’єкта лобіювання. Компанія, яка замовляє лобіювання у зареєстрованого суб’єкта, діє через нього; компанія, яка лобіює власними працівниками, має оцінити, чи її діяльність підпадає під закон. Ми робимо таку оцінку, готуємо реєстрацію і звітність, а також працюємо як зареєстрований суб’єкт лобіювання.',
         ],
       ],
       ctaTitle: 'Зміна правил гри — окремий продукт',

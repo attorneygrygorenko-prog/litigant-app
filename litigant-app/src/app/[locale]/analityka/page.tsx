@@ -7,7 +7,9 @@ import type { Locale } from '@/i18n/routing';
 import { SITE_URL, alternates } from '@/lib/seo';
 import { getOgPreview } from '@/lib/og';
 import { ARTICLES } from '@/data/articles';
+import { INSIGHTS, INSIGHT_LABELS } from '@/data/insights';
 import { buildBreadcrumb, buildArticleList } from '@/lib/jsonld';
+import { PRACTICES } from '@/data/practices';
 
 type DeepLink = { href: string; label: string };
 
@@ -52,6 +54,7 @@ export default async function BlogPage({ params: { locale } }: { params: { local
   const t = await getTranslations({ locale, namespace: 'blog' });
   const tNav = await getTranslations({ locale, namespace: 'nav' });
 
+  const own = INSIGHTS.filter((a) => a.locale === locale);
   const previews = await Promise.allSettled(ARTICLES.map((a) => getOgPreview(a.url)));
 
   const cards = ARTICLES.map((article, i) => {
@@ -90,6 +93,31 @@ export default async function BlogPage({ params: { locale } }: { params: { local
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <PageHero breadcrumb={t('breadcrumb')} title={t('title')} lead={t('lead')} />
+
+      {own.length > 0 && (
+        <section className="sec">
+          <div className="wrap">
+            <h2 style={{ fontFamily: 'var(--serif)', fontSize: 28, fontWeight: 600, color: 'var(--n)', marginBottom: 24 }}>
+              {INSIGHT_LABELS[locale].ourArticles}
+            </h2>
+            <div className="blog-g">
+              {own.map((a) => (
+                <div key={a.slug} className="blog-cell">
+                  <Link href={`/analityka/${a.slug}`} className="blog-card">
+                    <span className="blog-cat">{PRACTICES[a.practice][locale].breadcrumbCurrent}</span>
+                    <h2>{a.h1}</h2>
+                    <p>{a.metaDescription}</p>
+                    <div className="blog-meta">
+                      <span>{fmtDate(a.date, locale)}</span>
+                      <span className="blog-src">{INSIGHT_LABELS[locale].readMore} →</span>
+                    </div>
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="sec">
         <div className="wrap">

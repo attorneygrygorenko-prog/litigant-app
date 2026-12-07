@@ -11,11 +11,11 @@ import type { PracticeContent } from './practices';
 
 export const MARITIME: Record<Locale, PracticeContent> = {
   en: {
-    metaTitle: 'Maritime & Shipping Lawyer in Ukraine — Ship Arrest, Cargo Claims, Odesa · Litigant',
+    metaTitle: 'Maritime Lawyer in Ukraine — Ship Arrest, Demurrage & Cargo Claims, Odesa · Litigant',
     metaDescription:
       'Ukrainian maritime and shipping counsel for foreign shipowners, charterers, traders and P&I clubs: vessel arrest and release, cargo and charter-party claims, port and customs disputes, war-risk losses. Offices in Odesa and Kyiv. English-speaking team.',
     keywords:
-      'maritime lawyer Ukraine, shipping lawyer Odesa, ship arrest Ukraine, vessel arrest Odesa, cargo claim Ukraine, charter party dispute Ukraine, P&I correspondent Ukraine, Black Sea shipping lawyer',
+      'maritime lawyer Ukraine, lawyer Odessa, shipping lawyer Odesa, ship arrest Ukraine, vessel arrest Odesa, demurrage claim, cargo claim Ukraine, charter party dispute Ukraine, P&I correspondent Ukraine',
     h1: 'Maritime & Shipping Law in Ukraine: Ship Arrest, Cargo Claims and Port Disputes',
     intro: [
       'Ukraine\'s Black Sea ports — Odesa, Chornomorsk and Pivdennyi — remain the gateway for grain, metals and project cargo, and they generate disputes that foreign principals cannot run from abroad: vessel arrests, cargo shortages, detentions by authorities, war-risk losses and insolvent counterparties. A ruling in a Ukrainian court or a decision by Ukrainian customs often decides the matter before any London or Geneva proceeding begins.',
@@ -47,6 +47,10 @@ export const MARITIME: Record<Locale, PracticeContent> = {
       ['Do you work with P&I clubs and foreign law firms?', 'Yes. We act as Ukrainian counsel alongside the client\'s lead lawyers in London, Piraeus, Geneva or elsewhere, report in English and keep the Ukrainian proceedings aligned with the main arbitration or litigation strategy.'],
       ['Can you assess the size of a cargo or war-risk loss?', 'Yes. Our in-house forensic expert institution prepares damage and valuation reports admissible in Ukrainian courts, and we coordinate independent surveyors where a vessel or cargo must be inspected.'],
       ['How are fees structured?', 'Hourly, fixed per stage or capped, agreed after a short review of the documents. Urgent arrest matters are scoped and priced the same day.'],
+      [
+        'How do you recover demurrage from a Ukrainian charterer or receiver?',
+        'Send the charter party, notice of readiness, statement of facts and laytime calculation. Where the claim goes to LMAA arbitration under English law, we secure it in Ukraine by arresting the vessel, cargo or bank accounts of the debtor; where Ukrainian law applies, we sue in the commercial court. The award or judgment is then enforced against Ukrainian assets.',
+      ],
     ],
     ctaTitle: 'A vessel or cargo in a Ukrainian port?',
     ctaText: 'Send the key documents — charter party, bills of lading, correspondence — and we will reply with a first view on remedies and timing.',
@@ -67,11 +71,11 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     },
   },
   ua: {
-    metaTitle: 'Морське право і судноплавство — арешт суден, вантажні спори, Одеса · Litigant',
+    metaTitle: 'Морський юрист Одеса — арешт судна, демередж, вантажні спори · Litigant',
     metaDescription:
       'Адвокати з морського права для судновласників, фрахтувальників, трейдерів і P&I клубів: арешт і звільнення суден, вантажні та чартерні спори, спори з портом і митницею, воєнні збитки. Офіси в Одесі та Києві.',
     keywords:
-      'морський адвокат Одеса, арешт судна Україна, морське право адвокат, вантажні спори, чартер спір, адвокат з морського права Київ',
+      'морський юрист, морський адвокат Одеса, арешт судна, демередж, стягнення демереджу, морське право адвокат, вантажні спори, чартер спір',
     h1: 'Морське право і судноплавство: арешт суден, вантажні спори та спори з портом',
     intro: [
       'Порти Одеси, Чорноморська та Південного залишаються воротами для зерна, металу й проєктних вантажів — і саме тут виникають спори, які не можна вести на відстані: арешти суден, недостачі вантажу, затримання органами влади, воєнні збитки, неплатоспроможні контрагенти.',
@@ -102,6 +106,10 @@ export const MARITIME: Record<Locale, PracticeContent> = {
       ['Як швидко можна арештувати або звільнити судно?', 'Заяви про арешт розглядаються як термінові; реальні строки залежать від суду і повноти документів. Звільнення — зазвичай під прийнятне забезпечення (банківська гарантія, гарантійний лист P&I клубу) або через оскарження підстав арешту.'],
       ['Чи працюєте ви з іноземними юристами та P&I клубами?', 'Так. Працюємо як український юрист разом із провідними юристами клієнта за кордоном, звітуємо англійською.'],
       ['Як формується вартість?', 'Погодинно, фіксовано за етап або з лімітом — після короткого аналізу документів. Термінові справи про арешт оцінюємо в той самий день.'],
+      [
+        'Як стягнути демередж з фрахтувальника або вантажовласника?',
+        'Потрібні чартер, нотис про готовність, таймшит і розрахунок сталійного часу. Якщо спір іде за англійським правом в арбітражі LMAA, ми забезпечуємо вимогу в Україні: арешт судна, вантажу чи рахунків боржника. Якщо застосовується українське право — подаємо позов до господарського суду. Детальніше — у статті про демередж у розділі Legal Insights.',
+      ],
     ],
     ctaTitle: 'Судно чи вантаж в українському порту?',
     ctaText: 'Надішліть ключові документи — чартер, коносаменти, листування — і ми повернемося з першою оцінкою засобів захисту та строків.',
@@ -156,11 +164,11 @@ export const MARITIME: Record<Locale, PracticeContent> = {
 
 export const INTL_ARBITRATION: Record<Locale, PracticeContent> = {
   en: {
-    metaTitle: 'International Arbitration Lawyer in Ukraine — Enforcement of Awards, ICAC · Litigant',
+    metaTitle: 'International Arbitration Lawyer in Ukraine — GAFTA, FOSFA, ICAC Award Enforcement · Litigant',
     metaDescription:
       'Ukrainian counsel in international commercial arbitration: ICAC and Maritime Arbitration Commission at the Ukrainian Chamber of Commerce, support to LCIA, ICC, SCC and LMAA proceedings, recognition and enforcement of foreign awards in Ukraine, interim measures, asset tracing.',
     keywords:
-      'international arbitration lawyer Ukraine, enforcement of arbitral award Ukraine, New York Convention Ukraine, ICAC Ukraine lawyer, recognition foreign award Ukraine, asset tracing Ukraine, Ukrainian counsel arbitration',
+      'international arbitration lawyer Ukraine, GAFTA arbitration, FOSFA arbitration, GAFTA award enforcement Ukraine, enforcement of arbitral award Ukraine, New York Convention Ukraine, ICAC Ukraine lawyer, recognition foreign award Ukraine, asset tracing Ukraine',
     h1: 'International Arbitration in Ukraine: Enforcement of Awards, Interim Relief and Asset Tracing',
     intro: [
       'An award is only worth what can be collected. When the counterparty, its assets or the evidence are in Ukraine, the outcome of an arbitration in London, Paris, Stockholm or Vienna depends on what happens in Ukrainian courts: interim measures that stop assets from leaving, recognition of the award, and enforcement against property, accounts and receivables.',
@@ -192,6 +200,10 @@ export const INTL_ARBITRATION: Record<Locale, PracticeContent> = {
       ['How long does recognition and enforcement take?', 'It depends on the court and on whether the debtor resists. Time limits apply to applications for recognition, so an award should be assessed for enforcement in Ukraine as soon as it is issued.'],
       ['Do you replace our lead counsel?', 'No. We usually work alongside the client\'s international law firm as Ukrainian counsel, in English, covering Ukrainian law, evidence, interim relief and enforcement.'],
       ['How are fees structured?', 'Hourly, fixed per stage, capped, or partly success-based for enforcement — agreed after reviewing the award or the dispute documents.'],
+      [
+        'Can a GAFTA or FOSFA award be enforced against a Ukrainian seller or buyer?',
+        'Yes. GAFTA and FOSFA awards are made in London, and both the UK and Ukraine are parties to the 1958 New York Convention. A Ukrainian court recognises the award and issues an enforcement document; enforcement then targets the debtor’s accounts, grain stocks or other assets. Interim measures can be requested together with the application, before assets are moved.',
+      ],
     ],
     ctaTitle: 'An award to enforce, or a dispute heading to arbitration?',
     ctaText: 'Send the award or a short description of the dispute and the counterparty — we will reply with a first view on enforcement prospects and interim measures in Ukraine.',
@@ -212,10 +224,10 @@ export const INTL_ARBITRATION: Record<Locale, PracticeContent> = {
     },
   },
   ua: {
-    metaTitle: 'Міжнародний арбітраж — визнання і виконання арбітражних рішень в Україні · Litigant',
+    metaTitle: 'Міжнародний арбітраж, МКАС, GAFTA — визнання і виконання рішень в Україні · Litigant',
     metaDescription:
       'Адвокати з міжнародного комерційного арбітражу: МКАС і МАК при ТПП України, супровід справ у LCIA, ICC, SCC, LMAA, визнання та виконання іноземних арбітражних рішень, забезпечувальні заходи, розшук активів.',
-    keywords: 'міжнародний арбітраж адвокат, МКАС адвокат, визнання іноземного арбітражного рішення, виконання арбітражного рішення Україна, Нью-Йоркська конвенція',
+    keywords: 'міжнародний арбітраж, МКАС, МКАС адвокат, GAFTA, FOSFA, визнання іноземного арбітражного рішення, виконання арбітражного рішення Україна, Нью-Йоркська конвенція',
     h1: 'Міжнародний арбітраж: визнання і виконання рішень, забезпечення та розшук активів',
     intro: [
       'Арбітражне рішення варте рівно стільки, скільки за ним вдається стягнути. Якщо боржник, його активи чи докази в Україні, результат арбітражу в Лондоні, Парижі, Стокгольмі чи Відні залежить від українських судів: забезпечувальних заходів, визнання рішення і виконання.',
@@ -246,6 +258,10 @@ export const INTL_ARBITRATION: Record<Locale, PracticeContent> = {
       ['Чи можна арештувати активи в Україні до або під час іноземного арбітражу?', 'Так. Українські суди можуть застосовувати забезпечувальні заходи на підтримку міжнародного арбітражу, зокрема з місцем за кордоном.'],
       ['Чи замінюєте ви нашу основну юридичну фірму?', 'Ні. Зазвичай працюємо поруч з нею як український юрист — англійською.'],
       ['Як формується вартість?', 'Погодинно, фіксовано за етап, з лімітом або з частковим гонораром успіху при стягненні — після аналізу рішення чи документів спору.'],
+      [
+        'Чи можна виконати в Україні рішення GAFTA або FOSFA?',
+        'Так. Рішення GAFTA і FOSFA ухвалюються в Лондоні, а Україна і Велика Британія — учасники Нью-Йоркської конвенції 1958 року. Український суд визнає рішення і видає виконавчий документ, після чого стягнення звертається на рахунки, зерно чи інше майно боржника. Важливо діяти, поки активи не виведені: забезпечення можна просити разом із заявою.',
+      ],
     ],
     ctaTitle: 'Є рішення до виконання або спір іде в арбітраж?',
     ctaText: 'Надішліть рішення або короткий опис спору і контрагента — повернемося з першою оцінкою перспектив виконання та забезпечення в Україні.',
@@ -259,7 +275,7 @@ export const INTL_ARBITRATION: Record<Locale, PracticeContent> = {
     metaTitle: 'Arbitraj internațional în Ucraina — recunoașterea și executarea sentințelor · Litigant',
     metaDescription:
       'Avocat ucrainean în arbitrajul comercial internațional: ICAC și Comisia de Arbitraj Maritim de pe lângă CCI a Ucrainei, sprijin în procedurile LCIA, ICC, SCC, recunoașterea și executarea sentințelor străine, măsuri asigurătorii, identificarea activelor.',
-    keywords: 'avocat arbitraj internațional Ucraina, executare sentință arbitrală Ucraina, Convenția de la New York Ucraina, ICAC Ucraina',
+    keywords: 'arbitraj internațional, arbitraj comercial internațional, avocat arbitraj internațional Ucraina, executare sentință arbitrală Ucraina, recunoaștere hotărâre străină Ucraina, Convenția de la New York Ucraina, ICAC Ucraina, GAFTA',
     h1: 'Arbitraj internațional în Ucraina: executarea sentințelor, măsuri asigurătorii și identificarea activelor',
     intro: [
       'O sentință arbitrală valorează cât se poate recupera. Când debitorul, activele sau probele sunt în Ucraina, rezultatul unui arbitraj la Londra, Paris, Stockholm sau Viena depinde de instanțele ucrainene: măsuri asigurătorii, recunoaștere și executare.',

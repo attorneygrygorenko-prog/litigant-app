@@ -14,6 +14,7 @@ import {
 import { buildBreadcrumb, buildFaqJsonLd } from '@/lib/jsonld';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
 import { TURKEY_SLUG } from '@/data/turkey-tr';
+import { INSIGHTS, INSIGHT_LABELS } from '@/data/insights';
 
 export const revalidate = 86400;
 
@@ -210,6 +211,19 @@ export default function PracticeLandingPage({
               Lucrați din Constanța, Galați, Tulcea sau Giurgiulești?{' '}
               <Link href={`/${CONSTANTA_SLUG}`}>Avocat ucrainean pentru Constanța și Dunăre →</Link>
             </p>
+          )}
+          {/* Internal links to on-site articles for this practice + locale */}
+          {INSIGHTS.some((a) => a.locale === locale && a.practice === key) && (
+            <div style={{ marginTop: 28 }}>
+              <p style={{ fontSize: 13, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--m)', marginBottom: 8 }}>
+                {INSIGHT_LABELS[locale].related}
+              </p>
+              {INSIGHTS.filter((a) => a.locale === locale && a.practice === key).map((a) => (
+                <p key={a.slug} style={{ fontSize: 15, lineHeight: 1.7, margin: '4px 0' }}>
+                  <Link href={`/analityka/${a.slug}`}>{a.h1} →</Link>
+                </p>
+              ))}
+            </div>
           )}
           {/* EN: internal link to the Turkish-language landing */}
           {locale === 'en' && (key === 'maritime' || key === 'intl-arbitration') && (
