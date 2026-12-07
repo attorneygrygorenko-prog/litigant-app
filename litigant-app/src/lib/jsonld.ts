@@ -310,11 +310,25 @@ export function buildFaqJsonLd(locale: Locale, scopeId: string, items: FaqEntry[
  * The provider is the firm itself (Kyiv/Odesa) — we do NOT claim a Romanian
  * address; areaServed tells Google who the service is for.
  */
+const CONSTANTA_AREA = [
+  { '@type': 'City', name: 'Constanța', containedInPlace: { '@type': 'Country', name: 'Romania' } },
+  { '@type': 'City', name: 'Galați', containedInPlace: { '@type': 'Country', name: 'Romania' } },
+  { '@type': 'City', name: 'Tulcea', containedInPlace: { '@type': 'Country', name: 'Romania' } },
+  { '@type': 'Place', name: 'Giurgiulești', containedInPlace: { '@type': 'Country', name: 'Moldova' } },
+  { '@type': 'Country', name: 'Romania' },
+  { '@type': 'Country', name: 'Moldova' },
+  { '@type': 'Country', name: 'Ukraine' }
+];
+
+/** Regional landing Service. Defaults describe the Romanian Constanța page. */
 export function buildRegionalServiceJsonLd(opts: {
   url: string;
   name: string;
   description: string;
   serviceTypes: string[];
+  inLanguage?: string;
+  availableLanguage?: string[];
+  areaServed?: object[];
 }) {
   return {
     '@context': 'https://schema.org',
@@ -323,18 +337,10 @@ export function buildRegionalServiceJsonLd(opts: {
     url: opts.url,
     name: opts.name,
     description: opts.description,
-    inLanguage: 'ro',
+    inLanguage: opts.inLanguage ?? 'ro',
     serviceType: opts.serviceTypes,
     provider: { '@id': `${SITE_URL}/#firm` },
-    availableLanguage: ['ro', 'en', 'uk'],
-    areaServed: [
-      { '@type': 'City', name: 'Constanța', containedInPlace: { '@type': 'Country', name: 'Romania' } },
-      { '@type': 'City', name: 'Galați', containedInPlace: { '@type': 'Country', name: 'Romania' } },
-      { '@type': 'City', name: 'Tulcea', containedInPlace: { '@type': 'Country', name: 'Romania' } },
-      { '@type': 'Place', name: 'Giurgiulești', containedInPlace: { '@type': 'Country', name: 'Moldova' } },
-      { '@type': 'Country', name: 'Romania' },
-      { '@type': 'Country', name: 'Moldova' },
-      { '@type': 'Country', name: 'Ukraine' }
-    ]
+    availableLanguage: opts.availableLanguage ?? ['ro', 'en', 'uk'],
+    areaServed: opts.areaServed ?? CONSTANTA_AREA
   };
 }

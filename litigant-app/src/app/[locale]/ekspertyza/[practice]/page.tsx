@@ -13,6 +13,7 @@ import {
 } from '@/data/practices';
 import { buildBreadcrumb, buildFaqJsonLd } from '@/lib/jsonld';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
+import { TURKEY_SLUG } from '@/data/turkey-tr';
 
 export const revalidate = 86400;
 
@@ -208,6 +209,13 @@ export default function PracticeLandingPage({
             <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--m)', marginTop: 28 }}>
               Lucrați din Constanța, Galați, Tulcea sau Giurgiulești?{' '}
               <Link href={`/${CONSTANTA_SLUG}`}>Avocat ucrainean pentru Constanța și Dunăre →</Link>
+            </p>
+          )}
+          {/* EN: internal link to the Turkish-language landing */}
+          {locale === 'en' && (key === 'maritime' || key === 'intl-arbitration') && (
+            <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--m)', marginTop: 28 }} lang="tr">
+              Türkiye’den mi çalışıyorsunuz?{' '}
+              <Link href={`/${TURKEY_SLUG}`}>Ukrayna’da gemi haczi, demuraj ve tenfiz — Türkçe →</Link>
             </p>
           )}
         </div>

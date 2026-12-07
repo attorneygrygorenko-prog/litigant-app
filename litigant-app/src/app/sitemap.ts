@@ -3,6 +3,7 @@ import { routing } from '@/i18n/routing';
 import { SITE_URL, languagesFor } from '@/lib/seo';
 import { PRACTICE_KEYS, SLUG_BY_LOCALE } from '@/data/practices';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
+import { TURKEY_SLUG } from '@/data/turkey-tr';
 
 const PATHS = ['', '/pro-nas', '/ekspertyza', '/analityka', '/checklist', '/kontakty'];
 
@@ -56,6 +57,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: 'monthly' as const,
       priority: 0.8
+    },
+    // Turkish-language landing served under /en/ (no tr locale).
+    {
+      url: `${SITE_URL}/en/${TURKEY_SLUG}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+      alternates: { languages: { tr: `${SITE_URL}/en/${TURKEY_SLUG}` } }
     }
   ];
 
