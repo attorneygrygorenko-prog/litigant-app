@@ -422,7 +422,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Що таке арбітражний керуючий і яка його роль?',
-          'Арбітражний керуючий — юридична особа або фізична особа-підприємець з вищою юридичною або економічною освітою, який пройшов кваліфікаційний іспит та має свідоцтво Міністерства юстиції. У процедурі банкрутства він послідовно виконує три ролі: розпорядник майна (на стадії спостереження), керуючий санацією (під час оздоровлення) та ліквідатор. Його повноваження включають інвентаризацію, формування реєстру кредиторів, продаж майна на електронних торгах через Prozorro.Sale, оспорення сумнівних правочинів. Юрій Григоренко є арбітражним керуючим з 2017 року і має досвід виконання усіх трьох ролей у Господарських судах Києва, Одеси, Львова.',
+          'Арбітражний керуючий — юридична особа або фізична особа-підприємець з вищою юридичною або економічною освітою, який пройшов кваліфікаційний іспит та має свідоцтво Міністерства юстиції. У процедурі банкрутства він послідовно виконує три ролі: розпорядник майна (на стадії спостереження), керуючий санацією (під час оздоровлення) та ліквідатор. Його повноваження включають інвентаризацію, формування реєстру кредиторів, продаж майна на електронних торгах через Prozorro.Sale, оспорення сумнівних правочинів. Юрій Григоренко є арбітражним керуючим з 2018 року і має досвід виконання усіх трьох ролей у Господарських судах Києва, Одеси, Львова.',
         ],
         [
           'Чи несе директор особисту відповідальність при банкрутстві компанії?',
@@ -509,7 +509,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'What is an insolvency trustee and what is the role?',
-          'An insolvency trustee is a legal entity or individual entrepreneur with higher legal or economic education, having passed the qualification exam and holding a Ministry of Justice certificate. In bankruptcy, the trustee sequentially performs three roles: property administrator (observation stage), rehabilitation manager (reorganization), and liquidator. Powers include inventory, creditor register, asset sales via electronic auctions on Prozorro.Sale, challenging suspicious transactions. Iurii Grygorenko has been a trustee since 2017 and has performed all three roles in commercial courts of Kyiv, Odesa and Lviv.',
+          'An insolvency trustee is a legal entity or individual entrepreneur with higher legal or economic education, having passed the qualification exam and holding a Ministry of Justice certificate. In bankruptcy, the trustee sequentially performs three roles: property administrator (observation stage), rehabilitation manager (reorganization), and liquidator. Powers include inventory, creditor register, asset sales via electronic auctions on Prozorro.Sale, challenging suspicious transactions. Iurii Grygorenko has been a trustee since 2018 and has performed all three roles in commercial courts of Kyiv, Odesa and Lviv.',
         ],
         [
           'Does a director bear personal liability when the company goes bankrupt?',
@@ -602,7 +602,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Ce este administratorul judiciar și care este rolul său?',
-          'Administratorul judiciar este o persoană juridică sau persoană fizică-întreprinzător cu studii superioare juridice sau economice, care a trecut examenul de calificare și deține certificatul Ministerului Justiției. În procedura de insolvență îndeplinește succesiv trei roluri: administrator de bunuri (în faza de observație), manager de redresare (în reorganizare), lichidator. Atribuțiile includ inventarierea, registrul creditorilor, vânzarea bunurilor la licitații electronice prin Prozorro.Sale, contestarea actelor suspecte. Iurii Grygorenko este administrator judiciar din 2017 și are experiență în îndeplinirea tuturor celor trei roluri la Tribunalele Comerciale din Kyiv, Odesa, Lviv.',
+          'Administratorul judiciar este o persoană juridică sau persoană fizică-întreprinzător cu studii superioare juridice sau economice, care a trecut examenul de calificare și deține certificatul Ministerului Justiției. În procedura de insolvență îndeplinește succesiv trei roluri: administrator de bunuri (în faza de observație), manager de redresare (în reorganizare), lichidator. Atribuțiile includ inventarierea, registrul creditorilor, vânzarea bunurilor la licitații electronice prin Prozorro.Sale, contestarea actelor suspecte. Iurii Grygorenko este administrator judiciar din 2018 și are experiență în îndeplinirea tuturor celor trei roluri la Tribunalele Comerciale din Kyiv, Odesa, Lviv.',
         ],
         [
           'Răspunde directorul personal pentru insolvența companiei?',
