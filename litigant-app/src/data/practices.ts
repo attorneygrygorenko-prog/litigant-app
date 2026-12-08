@@ -1155,12 +1155,12 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
   'rd4u-damages': {
     ua: {
       metaTitle:
-        'Компенсація воєнних збитків бізнесу через RD4U — адвокат Київ · Litigant',
+        'RD4U і Реєстр збитків: компенсація за зруйноване майно бізнесу, позов до РФ — адвокат · Litigant',
       metaDescription:
-        'Супровід українських компаній у фіксації воєнних збитків через міжнародний Реєстр RD4U. Національний позов до РФ, оцінка за Методикою № 3904/1223, подача заяви через «Дію». Адвокат Юрій Григоренко.',
+        'Реєстр збитків RD4U для бізнесу: компенсація за зруйноване, пошкоджене чи втрачене на окупованих територіях майно. Вибір категорії, докази, оцінка за Методикою № 3904/1223, позов до РФ без судового збору, подача через «Дію». Для українських компаній та іноземних інвесторів.',
       keywords:
-        'RD4U адвокат, компенсація воєнних збитків, реєстр збитків Україна, Register of Damage, позов до Росії, оцінка воєнних збитків методика 3904/1223',
-      h1: 'Компенсація воєнних збитків бізнесу: Реєстр збитків RD4U та оцінка вимог',
+        'rd4u, реєстр збитків, rd4u адвокат, rd4u дія, компенсація за зруйноване майно, відшкодування збитків від війни, компенсація воєнних збитків бізнесу, позов до рф, позов до росії про відшкодування шкоди, оцінка воєнних збитків методика 3904/1223, Register of Damage',
+      h1: 'RD4U: компенсація за зруйноване майно бізнесу через Реєстр збитків і позов до РФ',
       intro: [
         'У 2026 році український бізнес уперше отримав повноцінний доступ до міжнародного механізму фіксації воєнних збитків. 29 квітня 2026 року Реєстр збитків, завданих агресією Російської Федерації проти України (RD4U), відкрив перші категорії заяв для юридичних осіб, а 10 вересня 2026 року — фінальні три. Відтепер підприємство може заявити не лише фізичне руйнування активів, а й втрату контролю над майном на тимчасово окупованих територіях, витрати на релокацію, інші економічні втрати та гуманітарні витрати на працівників.',
         'Litigant супроводжує українські компанії у повному циклі: від фіксації доказів в Україні, оцінки збитків за Методикою № 3904/1223, національного позову до РФ у господарському суді (без судового збору) — до цифрового повноваження через «Дію» і подачі заяви у Реєстр у Гаазі з моніторингом до рішення Ради. Висновки ґрунтуються на практиці: шість вимог у супроводі (сонячні електростанції + морський актив), більшість підтверджена рішеннями господарських судів.',
@@ -1202,6 +1202,18 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       faqLead: 'Відповіді на ключові питання керівників компаній перед укладенням договору про правову допомогу у RD4U-кейсі.',
       faq: [
         [
+          'Як подати заяву в Реєстр збитків RD4U через «Дію»?',
+          'Для юридичних осіб заява в категоріях групи C подається лише через «Дію»: керівник компанії подає її сам або оформлює цифрове повноваження на представника — адвоката. До подання треба обрати категорію, зібрати докази права власності та факту шкоди і обґрунтувати розмір збитку. Помилки в категорії чи оцінці потім виправляються лише на стадії запитів Секретаріату, тому ми готуємо заяву до подання, а не після.',
+        ],
+        [
+          'Чи можна отримати компенсацію за зруйноване майно ФОП або власника бізнесу?',
+          'Так. Майно фізичної особи — підприємця заявляється в категоріях групи A (зокрема A3.5), а майно компанії — в категоріях групи C. Якщо бізнес ведеться і через ТОВ, і через ФОП, заяви подаються окремо, без подвійного обліку одного активу.',
+        ],
+        [
+          'Іноземна компанія володіє активами в Україні. Чи може вона подати заяву?',
+          'Так. Заяву може подати юридична особа, утворена за правом будь-якої держави, крім РФ. Іноземні інвестори зазвичай подають через українську дочірню компанію, яка є власником майна. Ми супроводжуємо такі кейси англійською, зокрема коли директор — нерезидент без українського КЕП.',
+        ],
+        [
           'Чи здійснює RD4U виплати компенсацій?',
           'Ні. Реєстр лише фіксує та класифікує вимоги. Виплати здійснюватиме майбутня Міжнародна комісія з розгляду претензій (Конвенцію ратифіковано ВР України 30.04.2026, потрібні ратифікації 25 держав для набрання чинності) та Компенсаційний фонд, джерела наповнення якого ще не визначені. Строки виплат залежать від набрання чинності Конвенцією. Але якість заяви, поданої сьогодні — доказова база, правильна категорія, обґрунтована оцінка — визначатиме результат через роки.',
         ],
@@ -1233,12 +1245,12 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
     },
     en: {
       metaTitle:
-        'War Damage Compensation for Business via RD4U — Attorney Kyiv · Litigant',
+        'RD4U Lawyer — Register of Damage for Ukraine Claims for Businesses and Foreign Investors · Litigant',
       metaDescription:
-        'Full-cycle representation of Ukrainian businesses in registering war damages via the international Register of Damage (RD4U). National claim against Russia, damage valuation under Methodology No. 3904/1223, submission via Diia. Attorney Iurii Grygorenko.',
+        'Ukrainian counsel for RD4U claims: foreign investors, international groups and Ukrainian companies whose assets in Ukraine were destroyed, damaged or lost in occupied territories. Category selection, evidence, valuation, claim against Russia in Ukrainian courts, Diia submission. Work in English.',
       keywords:
-        'RD4U lawyer, Register of Damage for Ukraine, war damage compensation Ukraine, business claim against Russia, Methodology 3904/1223',
-      h1: 'War Damage Compensation for Business: Register of Damage (RD4U) and Claim Valuation',
+        'rd4u, rd4u lawyer, register of damage ukraine, register of damage for ukraine claim, war damage claims ukraine, war damage compensation ukraine, foreign investor war damage ukraine, claim against russia ukraine court, international claims commission ukraine, Methodology 3904/1223',
+      h1: 'RD4U Claims for Businesses and Foreign Investors: Register of Damage for Ukraine',
       intro: [
         'In 2026, Ukrainian businesses gained full access to the international mechanism for recording war damages. On 29 April 2026, the Register of Damage caused by the aggression of the Russian Federation against Ukraine (RD4U) opened the first claim categories for legal entities; the final three categories opened on 10 September 2026. Companies can now record not only physical destruction of assets but also loss of control over property in temporarily occupied territories, relocation costs, other economic losses, and humanitarian expenses for employees.',
         'Litigant supports Ukrainian companies through the full cycle: evidence gathering in Ukraine, damage valuation under Methodology No. 3904/1223, national claim against Russia in commercial courts (no court fee), digital authorization via Diia, submission to the Hague Register, and monitoring through the Board\'s decision. Our conclusions are grounded in practice: a portfolio of six claims under representation (solar power plants plus a maritime asset), the majority confirmed by commercial court decisions.',
@@ -1279,6 +1291,18 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       faqTitle: 'FAQ about RD4U',
       faqLead: 'Answers to the key questions executives ask before engaging on an RD4U case.',
       faq: [
+        [
+          'We are a foreign company with assets in Ukraine. Can we file with RD4U?',
+          'Yes. Group C claims are open to legal entities formed under the law of any state except the Russian Federation. Most foreign investors hold Ukrainian assets through a Ukrainian subsidiary, which is then the claimant. We act as Ukrainian counsel for the group, in English, alongside your in-house or international counsel.',
+        ],
+        [
+          'Our director is outside Ukraine and has no Ukrainian e-signature. Is that a problem?',
+          'It is the most common practical obstacle for foreign-owned companies, because group C claims are submitted only through the Ukrainian Diia service. We map out the authorisation route for a non-resident director before any filing work begins, so the claim is not stuck at the last step.',
+        ],
+        [
+          'Should a foreign investor also consider investment-treaty arbitration?',
+          'Possibly. RD4U records claims for a future Claims Commission; a bilateral investment treaty claim against Russia is a separate track with its own requirements. We help assess whether the Ukrainian evidence and court judgments you build for RD4U can also support other routes.',
+        ],
         [
           'Does RD4U pay out compensation?',
           'No. The Register only records and classifies claims. Payouts will be made by the future International Claims Commission (the Convention was ratified by Ukraine\'s Verkhovna Rada on 30.04.2026 and requires 25 state ratifications to enter into force) and the Compensation Fund, whose funding sources have not yet been determined. The timing of payouts depends on Convention entry into force. However, the quality of a claim filed today — the evidence base, correct category, well-grounded valuation — will determine the result years from now.',
@@ -1322,11 +1346,11 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
     },
     ro: {
       metaTitle:
-        'Compensarea daunelor de război pentru afaceri prin RD4U — Avocat Kiev · Litigant',
+        'RD4U — Registrul Daunelor pentru Ucraina: cereri pentru companii și investitori străini · Litigant',
       metaDescription:
-        'Reprezentare integrală a companiilor ucrainene în înregistrarea daunelor de război prin Registrul internațional al Daunelor (RD4U). Acțiune națională împotriva Rusiei, evaluare conform Metodologiei nr. 3904/1223, depunere prin «Diia». Avocat Iurii Grygorenko.',
+        'Avocat ucrainean pentru cereri RD4U: companii ucrainene și investitori străini (inclusiv din România și Republica Moldova) cu active distruse, avariate sau pierdute în Ucraina. Alegerea categoriei, probe, evaluare, acțiune împotriva Rusiei, depunere prin «Diia».',
       keywords:
-        'avocat RD4U, Registrul Daunelor Ucraina, compensare daune război, acțiune împotriva Rusiei, evaluare Metodologia 3904/1223',
+        'rd4u, avocat rd4u, registrul daunelor ucraina, compensare daune război ucraina, investitori străini ucraina daune, acțiune împotriva rusiei, evaluare Metodologia 3904/1223',
       h1: 'Compensarea daunelor de război pentru afaceri: Registrul Daunelor (RD4U) și evaluarea cererilor',
       intro: [
         'În 2026, afacerile ucrainene au obținut acces complet la mecanismul internațional de înregistrare a daunelor de război. La 29 aprilie 2026, Registrul Daunelor cauzate de agresiunea Federației Ruse împotriva Ucrainei (RD4U) a deschis primele categorii de cereri pentru persoane juridice; ultimele trei categorii s-au deschis la 10 septembrie 2026. Companiile pot acum înregistra nu doar distrugerea fizică a activelor, ci și pierderea controlului asupra proprietății în teritoriile ocupate temporar, costurile de relocare, alte pierderi economice și cheltuielile umanitare pentru angajați.',
@@ -1368,6 +1392,10 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       faqTitle: 'Întrebări frecvente despre RD4U',
       faqLead: 'Răspunsuri la întrebările-cheie pe care le adresează managerii înainte de a încheia un contract pentru un caz RD4U.',
       faq: [
+        [
+          'O companie din România sau Republica Moldova cu active în Ucraina poate depune o cerere?',
+          'Da. Cererile din grupul C sunt deschise persoanelor juridice constituite conform legii oricărui stat, cu excepția Federației Ruse. De regulă, cererea o depune filiala ucraineană care deține activul. Lucrăm în engleză sau română, alături de avocații dumneavoastră.',
+        ],
         [
           'RD4U efectuează plăți de compensații?',
           'Nu. Registrul doar înregistrează și clasifică cererile. Plățile vor fi efectuate de viitoarea Comisie Internațională de Soluționare a Pretențiilor (Convenția a fost ratificată de Rada Supremă a Ucrainei la 30.04.2026 și necesită ratificări din 25 de state pentru a intra în vigoare) și de Fondul de Compensare, ale cărui surse de finanțare nu au fost încă determinate. Timpul plăților depinde de intrarea în vigoare a Convenției. Totuși, calitatea unei cereri depuse astăzi — baza probatorie, categoria corectă, evaluarea bine fundamentată — va determina rezultatul peste ani.',

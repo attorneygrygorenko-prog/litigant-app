@@ -391,6 +391,83 @@ export const TOPICAL_INSIGHTS: Insight[] = [
     ctaButton: 'Розблокувати рахунки',
   },
 
+  /* ───────────── 7. EN: RD4U for foreign investors ───────────── */
+  {
+    slug: 'rd4u-claims-foreign-investors',
+    locale: 'en',
+    practice: 'rd4u-damages',
+    date: '2026-12-08',
+    metaTitle: 'RD4U for Foreign Investors: Filing a Register of Damage Claim for Assets in Ukraine · Litigant',
+    metaDescription:
+      'How a foreign company or international group files a war damage claim with the Register of Damage for Ukraine (RD4U): who can claim, the Ukrainian subsidiary route, Diia and non-resident directors, evidence, valuation and claims against Russia in Ukrainian courts.',
+    keywords:
+      'rd4u, rd4u foreign investors, register of damage ukraine, register of damage for ukraine claim, war damage claims ukraine, foreign investor war damage ukraine, rd4u lawyer, claim against russia ukraine, international claims commission ukraine',
+    h1: 'RD4U for foreign investors: how to file a Register of Damage claim for assets in Ukraine',
+    lead:
+      'Since September 2026 every claim category for legal entities in the Register of Damage for Ukraine (RD4U) is open. Foreign investors — manufacturers, energy and agri groups, logistics companies — can now record losses on Ukrainian plants, warehouses, solar parks and vessels. The process, however, runs through Ukrainian systems and Ukrainian evidence, and that is where foreign claimants most often get stuck.',
+    sections: [
+      {
+        h2: 'Who can claim',
+        p: [
+          'Group C claims are open to any legal entity formed under the law of any state except the Russian Federation, regardless of corporate form or ownership. In practice, a foreign group usually owns Ukrainian assets through a Ukrainian subsidiary, and the subsidiary — as the owner of the damaged property — is the claimant.',
+          'Categories cover damage to and destruction of assets, loss of control over property in occupied territories, relocation costs, other economic losses and humanitarian expenses for employees. Choosing the right category matters: a claim filed under the wrong one, or the same asset counted twice, slows the review.',
+        ],
+      },
+      {
+        h2: 'The Diia step and non-resident directors',
+        p: [
+          'Group C claims are submitted only through Diia, the Ukrainian state e-services platform. The company’s head files the claim personally or grants a digital authorisation to a representative, such as a Ukrainian lawyer.',
+          'For foreign-owned companies this is the most common bottleneck: the director is outside Ukraine and has no Ukrainian qualified e-signature. The authorisation route should be settled first, before the evidence and valuation work, so the claim is not blocked at the final step.',
+        ],
+      },
+      {
+        h2: 'Evidence that survives review',
+        p: ['The RD4U Secretariat checks title, the fact of damage and the amount. A strong file usually contains:'],
+        list: [
+          'extracts from Ukrainian property registers and the company’s balance sheet;',
+          'inspection reports by the State Emergency Service or local authorities;',
+          'a criminal proceeding opened for the attack and the company’s victim status;',
+          'dated and geo-tagged photo and video, satellite imagery for occupied areas;',
+          'a valuation by a qualified appraiser or forensic expert under Ukrainian methodology;',
+          'financial statements before and after the loss, for lost profit.',
+        ],
+      },
+      {
+        h2: 'A Ukrainian court judgment against Russia',
+        p: [
+          'In parallel, the Ukrainian subsidiary can sue the Russian Federation in a Ukrainian commercial court. Since 2022 the Supreme Court of Ukraine has declined to apply Russia’s sovereign immunity in cases arising from the aggression, and the claimant pays no court fee. The judgment is not binding on the future Commission, but a valuation tested in court is weighty supporting evidence.',
+        ],
+      },
+      {
+        h2: 'What happens next',
+        p: [
+          'The Register records and classifies claims; it does not pay. Compensation will be awarded by an International Claims Commission once the Convention establishing it enters into force. A claim filed now, with a complete evidence base, is the best position for that stage — and the Ukrainian evidence and judgments can also support other recovery routes, such as investment-treaty claims.',
+        ],
+      },
+    ],
+    faq: [
+      [
+        'Can the foreign parent company file instead of the Ukrainian subsidiary?',
+        'The claimant is normally the owner of the damaged property. Where the parent owned the asset directly, it can claim itself; where the asset sits in a Ukrainian subsidiary, the subsidiary files. We review the ownership structure first.',
+      ],
+      [
+        'Do we need to travel to Ukraine?',
+        'Usually not. Evidence, court proceedings and the Diia submission are handled in Ukraine by Ukrainian counsel; the key practical issue is the director’s authorisation, which we plan at the outset.',
+      ],
+      [
+        'In what language do you work?',
+        'English. Ukrainian documents are summarised or translated for your board and international counsel.',
+      ],
+      [
+        'How is the work priced?',
+        'Hourly, fixed per claim or hybrid with a success component, after a free pre-analysis of the case. Valuation by an independent appraiser is a separate cost.',
+      ],
+    ],
+    ctaTitle: 'Assets in Ukraine destroyed, damaged or lost?',
+    ctaText:
+      'Send a short description of the assets, the ownership structure and what evidence you have. We will return a pre-analysis with the recommended RD4U category and next steps.',
+    ctaButton: 'Request RD4U pre-analysis',
+  },
   /* ───────────── 6. EN: war risk, safe port and delays in Ukrainian ports ───────────── */
   {
     slug: 'war-risk-safe-port-delays-ukrainian-ports',
