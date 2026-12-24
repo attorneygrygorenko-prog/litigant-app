@@ -23,7 +23,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     ],
     servicesTitle: 'Maritime services',
     services: [
-      ['Vessel arrest and release', 'Arrest of sea-going ships in Ukrainian ports to secure maritime claims under the Merchant Shipping Code of Ukraine and the 1952 Arrest Convention, to which Ukraine is a party. Release against bank guarantee or P&I letter of undertaking; challenging wrongful arrest and claiming counter-security.'],
+      ['Vessel arrest and release', 'Arrest of sea-going ships in Ukrainian ports to secure maritime claims under the 1952 Arrest Convention, to which Ukraine is a party, and the Commercial Procedure Code of Ukraine. The ship arrest chapter of the Merchant Shipping Code applies to ships registered in Ukraine. Release against bank guarantee or P&I letter of undertaking; challenging wrongful arrest and claiming counter-security.'],
       ['Cargo and charter-party claims', 'Shortage, damage and contamination of cargo, demurrage and laytime, freight and dead freight, bill-of-lading disputes. Evidence preservation in port: surveys, sampling, tally and draft-survey records — before the vessel sails.'],
       ['Port, customs and enforcement authorities', 'Detentions and seizures of vessels or cargo, customs violation cases, pressure from the Bureau of Economic Security, port-state control disputes. Defence of the ship, master and crew in administrative and criminal proceedings.'],
       ['War-risk losses and claims against Russia', 'Vessels and cargo damaged or blocked in Ukrainian ports since 2022: evidence for underwriters, national claims against the Russian Federation, filing with the international Register of Damage (RD4U) — our portfolio includes a maritime asset.'],
@@ -42,7 +42,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     faqTitle: 'Maritime FAQ',
     faqLead: 'Short answers to what foreign shipowners, traders and their lawyers ask first.',
     faq: [
-      ['Can a vessel be arrested in Ukraine to secure a claim?', 'Yes. A sea-going ship may be arrested by a Ukrainian court to secure a maritime claim under the Merchant Shipping Code of Ukraine and the 1952 International Convention relating to the Arrest of Sea-Going Ships. The applicant must show a maritime claim and may be ordered to provide counter-security. We prepare the application, the evidence and the security package in parallel.'],
+      ['Can a vessel be arrested in Ukraine to secure a claim?', 'Yes. A sea-going ship may be arrested by a Ukrainian court to secure a maritime claim. For foreign-flagged ships the court applies the 1952 International Convention relating to the Arrest of Sea-Going Ships and the Commercial Procedure Code; the ship arrest chapter of the Merchant Shipping Code of Ukraine covers ships registered in Ukraine. The applicant must show a maritime claim and may be ordered to provide counter-security. We prepare the application, the evidence and the security package in parallel.'],
       ['How quickly can an arrest be obtained or lifted?', 'Arrest applications are handled as urgent; the practical timing depends on the court and on how complete the documents are. Release is usually achieved by providing acceptable security — a bank guarantee or a P&I club letter of undertaking — or by challenging the grounds of arrest.'],
       ['Do you work with P&I clubs and foreign law firms?', 'Yes. We act as Ukrainian counsel alongside the client\'s lead lawyers in London, Piraeus, Geneva or elsewhere, report in English and keep the Ukrainian proceedings aligned with the main arbitration or litigation strategy.'],
       ['Can you assess the size of a cargo or war-risk loss?', 'Yes. Our in-house forensic expert institution prepares damage and valuation reports admissible in Ukrainian courts, and we coordinate independent surveyors where a vessel or cargo must be inspected.'],
@@ -83,7 +83,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     ],
     servicesTitle: 'Послуги з морського права',
     services: [
-      ['Арешт і звільнення суден', 'Арешт морських суден в українських портах для забезпечення морських вимог за Кодексом торговельного мореплавства України та Конвенцією 1952 року про арешт морських суден. Звільнення під банківську гарантію чи гарантійний лист P&I клубу; оскарження безпідставного арешту.'],
+      ['Арешт і звільнення суден', 'Арешт морських суден в українських портах для забезпечення морських вимог за Конвенцією 1952 року про арешт морських суден і Господарським процесуальним кодексом. Глава Кодексу торговельного мореплавства про арешт діє для суден, зареєстрованих в Україні. Звільнення під банківську гарантію чи гарантійний лист P&I клубу; оскарження безпідставного арешту.'],
       ['Вантажні та чартерні спори', 'Недостача, пошкодження вантажу, демередж і сталійний час, фрахт, спори за коносаментами. Фіксація доказів у порту до відходу судна.'],
       ['Порт, митниця, правоохоронні органи', 'Затримання суден і вантажів, справи про порушення митних правил, тиск БЕБ, спори з портовим контролем. Захист судна, капітана й екіпажу.'],
       ['Воєнні збитки та позови до рф', 'Пошкоджені чи заблоковані з 2022 року судна й вантажі: докази для страховиків, позови до рф, подання до Реєстру збитків RD4U — у нашому портфелі є морський актив.'],
@@ -102,7 +102,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     faqTitle: 'Питання про морське право',
     faqLead: 'Короткі відповіді на перші питання судновласників і трейдерів.',
     faq: [
-      ['Чи можна арештувати судно в Україні для забезпечення вимоги?', 'Так. Суд може арештувати морське судно для забезпечення морської вимоги за Кодексом торговельного мореплавства України та Конвенцією 1952 року. Заявник має довести морську вимогу; суд може вимагати зустрічного забезпечення. Готуємо заяву, докази й забезпечення паралельно.'],
+      ['Чи можна арештувати судно в Україні для забезпечення вимоги?', 'Так. Суд може арештувати морське судно для забезпечення морської вимоги. До суден під іноземним прапором застосовують Конвенцію 1952 року і Господарський процесуальний кодекс, а глава Кодексу торговельного мореплавства про арешт діє для суден, зареєстрованих в Україні. Заявник має довести морську вимогу; суд може вимагати зустрічного забезпечення. Готуємо заяву, докази й забезпечення паралельно.'],
       ['Як швидко можна арештувати або звільнити судно?', 'Заяви про арешт розглядаються як термінові; реальні строки залежать від суду і повноти документів. Звільнення — зазвичай під прийнятне забезпечення (банківська гарантія, гарантійний лист P&I клубу) або через оскарження підстав арешту.'],
       ['Чи працюєте ви з іноземними юристами та P&I клубами?', 'Так. Працюємо як український юрист разом із провідними юристами клієнта за кордоном, звітуємо англійською.'],
       ['Як формується вартість?', 'Погодинно, фіксовано за етап або з лімітом — після короткого аналізу документів. Термінові справи про арешт оцінюємо в той самий день.'],
@@ -131,7 +131,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     ],
     servicesTitle: 'Servicii de drept maritim',
     services: [
-      ['Sechestrul și eliberarea navelor', 'Sechestrul navelor maritime în porturile ucrainene pentru garantarea creanțelor maritime conform Codului navigației comerciale al Ucrainei și Convenției din 1952. Eliberare contra garanție bancară sau scrisoare de garanție P&I; contestarea sechestrului nejustificat.'],
+      ['Sechestrul și eliberarea navelor', 'Sechestrul navelor maritime în porturile ucrainene pentru garantarea creanțelor maritime conform Convenției din 1952 și Codului de procedură economică al Ucrainei. Capitolul privind sechestrul din Codul navigației comerciale se aplică navelor înregistrate în Ucraina. Eliberare contra garanție bancară sau scrisoare de garanție P&I; contestarea sechestrului nejustificat.'],
       ['Litigii privind marfa și charter-party', 'Lipsuri și deteriorări de marfă, staliile și contrastaliile, navlu, litigii privind conosamentele. Conservarea probelor în port înainte de plecarea navei.'],
       ['Port, vamă și autorități', 'Rețineri de nave și mărfuri, cazuri vamale, presiunea Biroului de Securitate Economică, dispute cu controlul statului portului.'],
       ['Daune de război și acțiuni împotriva Rusiei', 'Nave și mărfuri deteriorate sau blocate din 2022: probe pentru asigurători, acțiuni naționale împotriva Federației Ruse, depunere la Registrul Daunelor (RD4U).'],
@@ -148,7 +148,7 @@ export const MARITIME: Record<Locale, PracticeContent> = {
     faqTitle: 'Întrebări despre dreptul maritim',
     faqLead: 'Răspunsuri scurte la primele întrebări ale armatorilor și traderilor.',
     faq: [
-      ['Poate fi sechestrată o navă în Ucraina?', 'Da. Instanța ucraineană poate sechestra o navă maritimă pentru garantarea unei creanțe maritime conform Codului navigației comerciale și Convenției din 1952. Pregătim cererea, probele și garanția în paralel.'],
+      ['Poate fi sechestrată o navă în Ucraina?', 'Da. Instanța ucraineană poate sechestra o navă maritimă pentru garantarea unei creanțe maritime. Navelor sub pavilion străin li se aplică Convenția din 1952 și Codul de procedură economică al Ucrainei. Pregătim cererea, probele și garanția în paralel.'],
       ['Lucrați cu cluburi P&I și firme străine?', 'Da. Acționăm ca avocat ucrainean alături de avocații principali ai clientului și raportăm în engleză.'],
       ['Cum se stabilesc onorariile?', 'Pe oră, fix pe etapă sau plafonat — după o scurtă analiză a documentelor.'],
     ],

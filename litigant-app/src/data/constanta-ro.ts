@@ -28,7 +28,7 @@ export const CONSTANTA_RO: PracticeContent = {
   services: [
     [
       'Sechestrul navelor în porturile ucrainene',
-      'Sechestrul navei debitorului la Odesa, Chornomorsk, Izmail sau Reni pentru garantarea unei creanțe maritime, conform Codului navigației comerciale al Ucrainei și Convenției din 1952. Eliberarea navei dvs. contra garanție bancară sau scrisoare P&I.',
+      'Sechestrul navei debitorului la Odesa, Chornomorsk, Izmail sau Reni pentru garantarea unei creanțe maritime, conform Convenției din 1952, la care Ucraina este parte, și Codului de procedură economică al Ucrainei. Eliberarea navei dvs. contra garanție bancară sau scrisoare P&I.',
     ],
     [
       'Litigii privind marfa pe ruta Ucraina – Constanța',
@@ -70,7 +70,7 @@ export const CONSTANTA_RO: PracticeContent = {
     ],
     [
       'Pot sechestra în Ucraina nava unui debitor care operează pe ruta Constanța?',
-      'Da, dacă nava intră într-un port ucrainean și aveți o creanță maritimă. Instanța ucraineană poate dispune sechestrul conform Codului navigației comerciale și Convenției din 1952. Pregătim cererea, probele și eventuala contragaranție în paralel, ca să nu pierdem momentul.',
+      'Da, dacă nava intră într-un port ucrainean și aveți o creanță maritimă. Instanța ucraineană poate dispune sechestrul conform Convenției din 1952 și Codului de procedură economică. Pregătim cererea, probele și eventuala contragaranție în paralel, ca să nu pierdem momentul.',
     ],
     [
       'Se poate executa în Ucraina o sentință arbitrală obținută în România sau la Londra?',

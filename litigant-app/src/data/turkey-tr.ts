@@ -31,7 +31,7 @@ export const TURKEY_TR: PracticeContent = {
   services: [
     [
       'Ukrayna limanlarında gemi haczi',
-      "Borçlunun gemisinin Odessa, Çornomorsk, İzmail veya Reni'de, deniz alacağınızın teminatı olarak ihtiyati haczi — Ukrayna Ticari Denizcilik Kanunu ve Ukrayna'nın taraf olduğu 1952 Brüksel Gemi Haczi Sözleşmesi uyarınca. Haczedilen geminizin banka teminatı veya P&I taahhüt mektubu karşılığında serbest bırakılması; haksız haczin kaldırılması.",
+      "Borçlunun gemisinin Odessa, Çornomorsk, İzmail veya Reni'de, deniz alacağınızın teminatı olarak ihtiyati haczi — Ukrayna'nın taraf olduğu 1952 Brüksel Gemi Haczi Sözleşmesi ve Ukrayna Ticari Usul Kanunu uyarınca. Haczedilen geminizin banka teminatı veya P&I taahhüt mektubu karşılığında serbest bırakılması; haksız haczin kaldırılması.",
     ],
     [
       'Demuraj, navlun ve kira bedeli alacakları',
@@ -73,7 +73,7 @@ export const TURKEY_TR: PracticeContent = {
     ],
     [
       'Karadeniz’de çalışan borçlunun gemisini Ukrayna’da haczettirebilir miyim?',
-      "Evet, gemi bir Ukrayna limanına girerse ve deniz alacağınız varsa. Ukrayna mahkemesi Ticari Denizcilik Kanunu ve 1952 Sözleşmesi uyarınca haciz kararı verebilir; mahkeme karşı teminat isteyebilir. Başvuruyu, delilleri ve teminatı paralel hazırlıyoruz ki gemi kalkmadan karar alınsın.",
+      "Evet, gemi bir Ukrayna limanına girerse ve deniz alacağınız varsa. Ukrayna mahkemesi 1952 Sözleşmesi ve Ticari Usul Kanunu uyarınca haciz kararı verebilir; mahkeme karşı teminat isteyebilir. Başvuruyu, delilleri ve teminatı paralel hazırlıyoruz ki gemi kalkmadan karar alınsın.",
     ],
     [
       "Londra'da veya İstanbul'da alınan hakem kararı Ukrayna'da tenfiz edilebilir mi?",
