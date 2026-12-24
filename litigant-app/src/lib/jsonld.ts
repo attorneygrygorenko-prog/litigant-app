@@ -1,6 +1,6 @@
 import type { Locale } from '@/i18n/routing';
 import { SITE_URL } from './seo';
-import { ERAU_PROFILE_URL, PERSON_SAME_AS } from '@/data/social';
+import { ERAU_PROFILE_URL, FOUNDER_PROFILES, PERSON_SAME_AS } from '@/data/social';
 
 const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ua: [
@@ -32,7 +32,7 @@ const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
     },
     {
       q: 'Where does Litigant operate?',
-      a: 'Main office in Kyiv (23 Antonovycha St). Additional office in Odesa (21 Buhaiivska St). International representation in Chișinău (Moldova) via UBA representative status.'
+      a: 'Main office in Kyiv (23 Antonovycha St). Additional office in Odesa (21 Buhaiivska St). International representation in Chișinău (Moldova) via UNBA representative status.'
     },
     {
       q: 'What is White-Collar Crime and how can Litigant help?',
@@ -107,7 +107,6 @@ export function buildJsonLd(locale: Locale) {
             contactType: 'legal',
             areaServed: 'Kyiv',
             availableLanguage: ['uk', 'en', 'ro'],
-            contactOption: 'TollFree',
             // Kyiv office line
             description: 'Київ — головний офіс'
           },
@@ -140,6 +139,7 @@ export function buildJsonLd(locale: Locale) {
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'White-Collar Crime' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Anti-Raiding Engineering' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bankruptcy & Restructuring' } },
+            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Адвокат з банкрутства фізичних і юридичних осіб', url: `${SITE_URL}/ua/ekspertyza/bankrutstvo` } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'GR & Lobbying' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Disputes with the State' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Maritime & Shipping Law' } },
@@ -147,6 +147,12 @@ export function buildJsonLd(locale: Locale) {
           ]
         },
         knowsAbout: [
+          'Адвокат з питань банкрутства',
+          'Неплатоспроможність',
+          'Відновлення платоспроможності',
+          'Банкрутство фізичних осіб',
+          'Банкрутство юридичних осіб',
+          'Субсидіарна відповідальність',
           'White-Collar Crime Ukraine',
           'Bankruptcy Law Ukraine',
           'Corporate Conflicts',
@@ -165,12 +171,18 @@ export function buildJsonLd(locale: Locale) {
         '@id': `${SITE_URL}/#founder`,
         name: 'Юрій Григоренко',
         alternateName: 'Iurii Grygorenko',
-        jobTitle: 'Managing Partner, Attorney, Insolvency Practitioner',
+        jobTitle: locale === 'ua' ? 'Адвокат з питань банкрутства, керуючий партнер' : 'Managing Partner, Bankruptcy Attorney',
         alumniOf: { '@type': 'CollegeOrUniversity', name: 'Odesa National Maritime Academy' },
         worksFor: { '@id': `${SITE_URL}/#firm` },
         url: SITE_URL,
-        sameAs: PERSON_SAME_AS,
+        sameAs: [...PERSON_SAME_AS, ...FOUNDER_PROFILES],
         knowsAbout: [
+          'Адвокат з питань банкрутства',
+          'Неплатоспроможність',
+          'Відновлення платоспроможності',
+          'Банкрутство фізичних осіб',
+          'Банкрутство юридичних осіб',
+          'Субсидіарна відповідальність',
           'White-Collar Crime Ukraine',
           'Bankruptcy Law Ukraine',
           'Corporate Conflicts',
@@ -182,17 +194,27 @@ export function buildJsonLd(locale: Locale) {
           'International Commercial Arbitration',
           'Enforcement of Foreign Arbitral Awards'
         ],
-        hasCredential: {
-          '@type': 'EducationalOccupationalCredential',
-          credentialCategory: 'Bar certificate',
-          identifier: '№ 002787',
-          url: ERAU_PROFILE_URL,
-          recognizedBy: { '@type': 'Organization', name: 'Bar Council of Odesa Region' },
-          dateCreated: '2016-03-16'
-        },
+        hasCredential: [
+          {
+            '@type': 'EducationalOccupationalCredential',
+            credentialCategory: 'Bar certificate',
+            identifier: '№ 002787',
+            url: ERAU_PROFILE_URL,
+            recognizedBy: { '@type': 'Organization', name: 'Bar Council of Odesa Region' },
+            dateCreated: '2016-03-16'
+          },
+          {
+            '@type': 'EducationalOccupationalCredential',
+            credentialCategory: 'Insolvency practitioner certificate',
+            identifier: '№ 1842',
+            url: 'https://grygorenko.pro',
+            recognizedBy: { '@type': 'Organization', name: 'Ministry of Justice of Ukraine' },
+            dateCreated: '2018-02-20'
+          }
+        ],
         memberOf: {
           '@type': 'Organization',
-          name: 'Ukrainian National Bar Association (UBA)'
+          name: 'Ukrainian National Bar Association (UNBA)'
         }
       },
     ]

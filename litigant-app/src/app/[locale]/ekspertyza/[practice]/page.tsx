@@ -15,6 +15,7 @@ import { buildBreadcrumb, buildFaqJsonLd } from '@/lib/jsonld';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
 import { TURKEY_SLUG } from '@/data/turkey-tr';
 import { INSIGHTS, INSIGHT_LABELS } from '@/data/insights';
+import { BANKRUPTCY_TOPICS } from '@/data/bankruptcy-ua';
 
 export const revalidate = 86400;
 
@@ -164,6 +165,25 @@ export default function PracticeLandingPage({
           </div>
         </div>
       </section>
+
+      {/* UA: «адвокат з банкрутства» topic landings */}
+      {locale === 'ua' && key === 'bankruptcy' && (
+        <section className="sec" style={{ paddingBottom: 0 }}>
+          <div className="wrap" style={{ maxWidth: 920 }}>
+            <h2 style={{ fontFamily: 'var(--serif)', fontSize: 30, fontWeight: 600, marginBottom: 20, color: 'var(--n)' }}>
+              Оберіть свою ситуацію
+            </h2>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {BANKRUPTCY_TOPICS.map((t) => (
+                <li key={t.slug} style={{ padding: '16px 0', borderBottom: '1px solid var(--b)' }}>
+                  <Link href={`/ekspertyza/${slug}/${t.slug}`} style={{ fontSize: 18, fontWeight: 600 }}>{t.name} →</Link>
+                  <p style={{ fontSize: 15.5, lineHeight: 1.7, color: 'var(--m)', margin: '6px 0 0' }}>{t.summary}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* When clients turn to us */}
       <section className="sec">

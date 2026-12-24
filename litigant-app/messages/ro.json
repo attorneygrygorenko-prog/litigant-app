@@ -22,7 +22,7 @@
     "heroTag": "Litigant Law Office · Chișinău · Kyiv · Odesa",
     "heroTitle": "Conflicte complexe. Sub control.",
     "heroSubtitle": "Birou de avocați boutique pentru proprietari, C-level și companii în conflicte corporative complexe.",
-    "heroText": "Nu oferim servicii juridice. Proiectăm condițiile în care afacerea dvs. devine intangibilă.",
+    "heroText": "Apărăm companiile, proprietarii și conducătorii acestora în proceduri penale, insolvență, conflicte corporative și litigii cu statul.",
     "heroEtymology": "din lat. litigare — cel care mișcă cauza",
     "heroCalm": "În conflicte complexe, problema este rareori doar în instanță.",
     "ctaSubmit": "Depune cazul spre analiză",
@@ -39,7 +39,7 @@
     "vec3Label": "Lobby",
     "vec3Title": "Schimbarea regulilor jocului",
     "vec3Text": "Protejarea intereselor de afaceri la nivelul formării legislației și mediului de reglementare.",
-    "manifesto": "Nu oferim servicii. Devenim parte din sistemul clientului pentru a depăși provocările critice.",
+    "manifesto": "Nu ne limităm la servicii izolate. Devenim parte din sistemul clientului pentru a depăși provocările critice.",
     "manifestoSub": "Majoritatea conflictelor corporative sunt pierdute cu mult înainte de judecată.",
     "practicesLabel": "Practici cheie",
     "practicesTitle": "Trei vectori de forță",
@@ -59,8 +59,8 @@
     "whyArchText": "În conflicte complexe, contează nu reacția rapidă, ci arhitectura corectă a deciziilor. Majoritatea greșelilor se fac în primele 72 de ore.",
     "why1Title": "Analiză înainte de start",
     "why1Text": "Fiecare caz trece printr-o analiză preliminară detaliată. Acceptăm doar acolo unde există perspective reale de rezultat.",
-    "why2Title": "Exclusiv B2B",
-    "why2Text": "Proprietari de afaceri, C-level, conflicte corporative, active în pericol. Nu cabinet de masă — parteneriat strategic.",
+    "why2Title": "Afaceri și insolvență",
+    "why2Text": "Proprietari de afaceri, C-level, conflicte corporative, active în pericol. În cauzele de insolvență – și persoane fizice. Nu cabinet de masă — parteneriat strategic.",
     "why3Title": "Trei dimensiuni",
     "why3Text": "Singura practică care acoperă avocatura, arbitrajul și lobby-ul fără conflict de interese.",
     "why4Title": "Confidențialitate",
@@ -117,15 +117,15 @@
     "formErr": "Trimiterea a eșuat. Reîncercați sau scrieți la office@litigant.legal",
     "heroTagLinkedIn": "Pentru companii B2B și proprietarii lor",
     "heroTagGoogle": "Ați căutat un avocat — l-ați găsit",
-    "statSinceLabel": "Administrator judiciar din 2016",
+    "statSinceLabel": "Administrator judiciar din 2018",
     "statPubLabel": "Prelegeri și publicații pentru Școala Superioară a Avocaturii UNBA",
-    "statCitiesLabel": "Birouri: Kiev · Odesa · Chișinău",
+    "statCitiesLabel": "Orașe: Kiev · Odesa · Chișinău",
     "founderLabel": "Fondator",
     "founderName": "Iurii Grygorenko",
     "founderRole": "Avocat · Administrator judiciar · Expert judiciar",
     "founderText": "Fost anchetator, cu studii în finanțe și drept. Privește cazul simultan prin ochii anchetatorului, ai economistului și ai expertului și construiește apărarea acolo unde decid cifrele și procedura.",
     "founderCred1": "Președinte al Comitetului UNBA pentru prevenirea contravențiilor săvârșite împotriva avocaților (din mai 2026)",
-    "founderCred2": "Administrator judiciar din 2016 · Secretar al Comitetului UNBA pentru insolvență",
+    "founderCred2": "Administrator judiciar din 2018 · Secretar al Comitetului UNBA pentru insolvență",
     "founderCred3": "Experiență în unitățile de urmărire penală ale MAI · master în drept și master în finanțe",
     "founderCred4": "Conducător al unei instituții de expertiză criminalistică · lector la Școala Superioară a Avocaturii · reprezentant UNBA în Republica Moldova",
     "founderMore": "Mai multe despre fondator",
@@ -150,8 +150,8 @@
     "para3": "Fiecare caz trece printr-o analiză personală. Nu toate cazurile sunt acceptate — și aceasta este o poziție de principiu.",
     "cred1Title": "Secretar al Comitetului UNBA",
     "cred1Text": "pentru chestiuni de faliment",
-    "cred2Title": "Vicepreședinte al Comitetului UNBA",
-    "cred2Text": "pentru asigurarea expertizei activității de avocat",
+    "cred2Title": "Președinte al Comitetului UNBA",
+    "cred2Text": "pentru prevenirea contravențiilor săvârșite împotriva avocaților",
     "cred3Title": "Reprezentant UNBA în Moldova",
     "cred3Text": "Chișinău",
     "cred4Title": "Certificat de avocat",
@@ -165,7 +165,7 @@
     "approachP1": "Litigant nu practică recepție în masă. Fiecare caz este un proiect strategic separat. Clienții sunt proprietari de afaceri și C-level care se confruntă cu provocări juridice sistemice: raider, urmărire penală, falimentul activelor, conflict cu regulatorul.",
     "approachP2": "Litigant Law Office — birou de avocați cu specializare îngustă și prezență internațională: Chișinău, Kyiv, Odesa.",
     "noTitle": "Când spunem «nu»",
-    "no1": "Litigii de consum și cauze civile minore",
+    "no1": "Litigii de consum și cauze civile minore (cu excepția insolvenței persoanelor fizice)",
     "no2": "Cazuri fără perspective juridice reale",
     "no3": "Clientul nu este pregătit să acționeze sistemic",
     "no4": "Conflict de interese cu clienții existenți",
@@ -177,7 +177,7 @@
     "faq": [
       {
         "q": "Cine este avocatul Iurii Grygorenko?",
-        "a": "Iurii Grygorenko este avocat (Certificat de Avocat nr. 002787, eliberat de Baroul Avocaților din regiunea Odesa la 16.03.2016, Decizia nr. 44), administrator arbitral și subiect de lobby. Secretar al Comitetului UNBA pentru Faliment, Vicepreședinte al Comitetului UNBA pentru Asigurarea Expertizei Activității de Avocat, Reprezentant oficial al UNBA în Republica Moldova. Și-a început practica în proceduri penale — White-Collar Crime, unde miza este maximă. Concentrare exclusiv B2B: proprietari de afaceri, conducere C-level, conflicte corporative, active în pericol. Conduce cazuri în Kyiv și Odesa, coordonând consilieri internaționali din Chișinău. Combină trei dimensiuni ale influenței juridice — avocatura, arbitrajul, lobby — fără conflicte de interese."
+        "a": "Iurii Grygorenko este avocat (Certificat de Avocat nr. 002787, eliberat de Baroul Avocaților din regiunea Odesa la 16.03.2016, Decizia nr. 44), administrator arbitral și subiect de lobby. Secretar al Comitetului UNBA pentru Faliment, Președinte al Comitetului UNBA pentru prevenirea contravențiilor săvârșite împotriva avocaților, Reprezentant oficial al UNBA în Republica Moldova. Și-a început practica în proceduri penale — White-Collar Crime, unde miza este maximă. Concentrare pe afaceri și insolvență: proprietari de afaceri, conducere C-level, conflicte corporative, active în pericol. Conduce cazuri în Kyiv și Odesa, coordonând consilieri internaționali din Chișinău. Combină trei dimensiuni ale influenței juridice — avocatura, arbitrajul, lobby — fără conflicte de interese."
       },
       {
         "q": "Ce este Litigant Law Office?",
@@ -185,7 +185,7 @@
       },
       {
         "q": "Ce tipuri de cazuri acceptă Litigant?",
-        "a": "Litigant acceptă cazuri exclusiv în format B2B: proprietari de afaceri, conducere C-level, grupuri corporative. Profilul cazului: o provocare juridică sistemică de minim 10 milioane UAH sau un activ strategic în pericol. Materiile tipice — atacuri raider asupra afacerilor, proceduri penale împotriva proprietarilor (evaziune fiscală, fraudă, spălare de bani), războaie corporative între participanți, falimentul întreprinderilor mari, litigii cu autoritatea fiscală/vamă/Comitetul Antimonopol, proiecte GR pentru reforma reglementărilor. NU acceptăm: litigii de consum, cauze civile minore, cazuri fără perspective juridice, situații în care 'nimic nu poate fi remediat, doar minimizate daunele'. Fiecare cerere trece printr-o conformitate internă — răspuns în 24 de ore."
+        "a": "Insolvența persoanelor fizice și a întreprinzătorilor individuali este o practică separată, fără valoare minimă a cauzei. În celelalte practici, Litigant lucrează cu mediul de afaceri: proprietari de afaceri, conducere C-level, grupuri corporative. Profilul cazului: o provocare juridică sistemică de minim 10 milioane UAH sau un activ strategic în pericol. Materiile tipice — atacuri raider asupra afacerilor, proceduri penale împotriva proprietarilor (evaziune fiscală, fraudă, spălare de bani), războaie corporative între participanți, falimentul întreprinderilor mari, litigii cu autoritatea fiscală/vamă/Comitetul Antimonopol, proiecte GR pentru reforma reglementărilor. NU acceptăm: litigii de consum, cauze civile minore, cazuri fără perspective juridice, situații în care 'nimic nu poate fi remediat, doar minimizate daunele'. Fiecare cerere trece printr-o conformitate internă — răspuns în 24 de ore."
       }
     ],
     "erauVerify": "Verificați în Registrul unic al avocaților din Ucraina",

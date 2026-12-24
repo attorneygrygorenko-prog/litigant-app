@@ -5,6 +5,7 @@ import { PRACTICE_KEYS, SLUG_BY_LOCALE } from '@/data/practices';
 import { CONSTANTA_SLUG } from '@/data/constanta-ro';
 import { TURKEY_SLUG } from '@/data/turkey-tr';
 import { INSIGHTS } from '@/data/insights';
+import { BANKRUPTCY_TOPICS, BANKRUPTCY_UPDATED } from '@/data/bankruptcy-ua';
 
 const PATHS = ['', '/pro-nas', '/ekspertyza', '/analityka', '/checklist', '/kontakty'];
 
@@ -72,10 +73,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // On-site Legal Insights articles (one language each).
   const insights = INSIGHTS.map((a) => ({
     url: `${SITE_URL}/${a.locale}/analityka/${a.slug}`,
-    lastModified: new Date(a.date),
+    lastModified: new Date(a.updated ?? a.date),
     changeFrequency: 'monthly' as const,
     priority: 0.7
   }));
 
-  return [...standard, ...practiceLandings, ...regional, ...insights];
+  // Ukrainian-only «адвокат з банкрутства» landings.
+  const bankruptcy = BANKRUPTCY_TOPICS.map((t) => ({
+    url: `${SITE_URL}/ua/ekspertyza/${SLUG_BY_LOCALE.bankruptcy.ua}/${t.slug}`,
+    lastModified: new Date(BANKRUPTCY_UPDATED),
+    changeFrequency: 'monthly' as const,
+    priority: 0.8
+  }));
+
+  return [...standard, ...practiceLandings, ...bankruptcy, ...regional, ...insights];
 }

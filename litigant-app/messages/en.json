@@ -22,7 +22,7 @@
     "heroTag": "Litigant Law Office · Kyiv · Odesa · Chișinău",
     "heroTitle": "Complex conflicts. Under control.",
     "heroSubtitle": "Boutique law office for owners, C-level and companies in complex corporate conflicts.",
-    "heroText": "We do not provide legal services. We engineer the conditions under which your business becomes untouchable.",
+    "heroText": "We defend businesses, their owners and executives in criminal proceedings, insolvency, corporate conflicts and disputes with the state.",
     "heroEtymology": "from Lat. litigare — one who drives the case",
     "heroCalm": "In complex conflicts, the problem is rarely just in court.",
     "ctaSubmit": "Submit a case for review",
@@ -39,7 +39,7 @@
     "vec3Label": "Lobbying",
     "vec3Title": "Changing the rules",
     "vec3Text": "Protecting business interests at the level of legislation formation and regulatory environment.",
-    "manifesto": "We do not provide services. We become part of the client's system to overcome critical challenges.",
+    "manifesto": "We go beyond individual services. We become part of the client's system to overcome critical challenges.",
     "manifestoSub": "Most corporate conflicts are lost long before they reach court.",
     "practicesLabel": "Core practices",
     "practicesTitle": "Three vectors of strength",
@@ -59,8 +59,8 @@
     "whyArchText": "In complex conflicts, what matters is not a quick reaction, but the right architecture of decisions. Most mistakes are made in the first 72 hours.",
     "why1Title": "Analysis first",
     "why1Text": "Every matter undergoes thorough preliminary analysis. We engage only where a genuine path to outcome exists.",
-    "why2Title": "B2B only",
-    "why2Text": "Business owners, C-level, corporate conflicts, assets at risk. Not mass intake — strategic partnership.",
+    "why2Title": "Business and insolvency",
+    "why2Text": "Business owners, C-level, corporate conflicts, assets at risk. In insolvency cases, individuals and sole traders too. Not mass intake — strategic partnership.",
     "why3Title": "Three dimensions",
     "why3Text": "A single practice spanning advocacy, arbitration and lobbying without conflict of interest.",
     "why4Title": "Confidentiality",
@@ -117,15 +117,15 @@
     "formErr": "Submission failed. Please retry or email office@litigant.legal",
     "heroTagLinkedIn": "For B2B companies and their owners",
     "heroTagGoogle": "You were looking for a lawyer — you found one",
-    "statSinceLabel": "Insolvency practitioner since 2016",
+    "statSinceLabel": "Insolvency practitioner since 2018",
     "statPubLabel": "Lectures and publications for the UNBA Higher School of Advocacy",
-    "statCitiesLabel": "Offices: Kyiv · Odesa · Chișinău",
+    "statCitiesLabel": "Cities: Kyiv · Odesa · Chișinău",
     "founderLabel": "Founder",
     "founderName": "Iurii Grygorenko",
     "founderRole": "Advocate · Insolvency Practitioner · Forensic Expert",
     "founderText": "Former investigator, trained in both finance and law. He reads a case through the eyes of an investigator, an economist and an expert at once, and builds the defence where numbers and procedure decide.",
     "founderCred1": "Chair of the UNBA Committee on the Prevention of Administrative Offences against Advocates (since May 2026)",
-    "founderCred2": "Insolvency practitioner since 2016 · Secretary of the UNBA Bankruptcy Committee",
+    "founderCred2": "Insolvency practitioner since 2018 · Secretary of the UNBA Bankruptcy Committee",
     "founderCred3": "Background in the investigative units of the Ministry of Internal Affairs · LL.M. and M.Sc. in Finance",
     "founderCred4": "Head of a forensic expert institution · Lecturer at the Higher School of Advocacy · UNBA representative in Moldova",
     "founderMore": "More about the founder",
@@ -134,25 +134,25 @@
   },
   "about": {
     "metaTitle": "Iurii Grygorenko — Attorney, Insolvency Practitioner, GR | Litigant Law Office Kyiv",
-    "metaDescription": "Iurii Grygorenko — attorney (Bar Certificate No. 002787), insolvency practitioner, Secretary of the UBA Bankruptcy Committee, UBA Representative in Moldova. Practising since 2016.",
-    "metaKeywords": "Iurii Grygorenko attorney, insolvency practitioner Odesa Kyiv, UBA bankruptcy committee secretary, Litigant Law Office",
+    "metaDescription": "Iurii Grygorenko — attorney (Bar Certificate No. 002787), insolvency practitioner, Secretary of the UNBA Bankruptcy Committee, UNBA Representative in Moldova. Practising since 2016.",
+    "metaKeywords": "Iurii Grygorenko attorney, insolvency practitioner Odesa Kyiv, UNBA bankruptcy committee secretary, Litigant Law Office",
     "breadcrumb": "About",
     "title": "Iurii Grygorenko",
-    "subtitle": "Attorney · Insolvency Practitioner · Secretary of the UBA Bankruptcy Committee · UBA Representative in the Republic of Moldova",
+    "subtitle": "Attorney · Insolvency Practitioner · Secretary of the UNBA Bankruptcy Committee · UNBA Representative in the Republic of Moldova",
     "lead": "Attorney, insolvency practitioner, lobbying subject. Among a handful of practitioners in Ukraine whose work spans all three dimensions of legal influence.",
     "badgeYears": "Years",
     "badgeCommittee": "Committee",
     "badgeLicence": "Licence",
     "role": "Attorney · Insolvency practitioner · Lobbying subject",
-    "para1": "Iurii Grygorenko began his career in criminal proceedings — where stakes are highest. He progressed from defence in complex criminal matters to shaping the legal framework at UBA committee level and international representation.",
+    "para1": "Iurii Grygorenko began his career in criminal proceedings — where stakes are highest. He progressed from defence in complex criminal matters to shaping the legal framework at UNBA committee level and international representation.",
     "etymQuote": "Litigant — Latin litigare, “to drive the case forward”. Our role is not to accompany the process, but to control its direction. Where there is strategy — there is outcome.",
     "para2": "His practice spans three distinct dimensions: advocacy (asset protection and White-Collar Crime), arbitration (crisis management and bankruptcy) and lobbying (changing the regulatory environment). Precision in every detail — like a Breitling.",
     "para3": "Every case undergoes personal analysis. Not all matters are accepted — and this is a matter of principle.",
-    "cred1Title": "Secretary, UBA Committee",
+    "cred1Title": "Secretary, UNBA Committee",
     "cred1Text": "on bankruptcy",
-    "cred2Title": "Deputy Head, UBA Committee",
-    "cred2Text": "on expert support for legal practice",
-    "cred3Title": "UBA Representative in Moldova",
+    "cred2Title": "Chair, UNBA Committee",
+    "cred2Text": "on the prevention of administrative offences against advocates",
+    "cred3Title": "UNBA Representative in Moldova",
     "cred3Text": "Chișinău",
     "cred4Title": "Bar certificate",
     "cred4Text": "No. 002787 · Bar Council of Odesa Region · 16.03.2016",
@@ -165,7 +165,7 @@
     "approachP1": "Litigant does not handle mass intake. Every case is a distinct strategic project. Clients are business owners and C-level facing systemic legal challenges: raiding, criminal prosecution, asset bankruptcy, conflict with the regulator.",
     "approachP2": "Litigant Law Office — a law firm with narrow specialisation and international presence: Kyiv, Odesa, Chișinău.",
     "noTitle": "When we say \"no\"",
-    "no1": "Consumer disputes and minor civil matters",
+    "no1": "Consumer disputes and minor civil matters (except personal insolvency)",
     "no2": "Cases without genuine legal prospects",
     "no3": "The client is not prepared to act systematically",
     "no4": "Conflict of interest with existing clients",
@@ -177,15 +177,15 @@
     "faq": [
       {
         "q": "Who is Iurii Grygorenko, attorney?",
-        "a": "Iurii Grygorenko is an attorney (Bar Certificate No. 002787, issued by the Bar Council of Odesa Region on 16.03.2016, Resolution No. 44), insolvency practitioner and lobbying subject. He serves as Secretary of the UBA Committee on Bankruptcy, Deputy Head of the UBA Committee on Expert Support for Legal Practice, and the official Representative of the Ukrainian National Bar Association in the Republic of Moldova. He began his practice in criminal proceedings — White-Collar Crime, where the stakes are highest. Focus: B2B clients only — business owners, C-level executives, corporate conflicts, assets at risk. Cases handled in Kyiv and Odesa, with international coordination from Chișinău. Combines three dimensions of legal influence — advocacy, arbitration, lobbying — without conflict of interest."
+        "a": "Iurii Grygorenko is an attorney (Bar Certificate No. 002787, issued by the Bar Council of Odesa Region on 16.03.2016, Resolution No. 44), insolvency practitioner and lobbying subject. He serves as Secretary of the UNBA Committee on Bankruptcy, Chair of the UNBA Committee on the Prevention of Administrative Offences against Advocates, and the official Representative of the Ukrainian National Bar Association in the Republic of Moldova. He began his practice in criminal proceedings — White-Collar Crime, where the stakes are highest. Focus: business clients and insolvency — business owners, C-level executives, corporate conflicts, assets at risk. Cases handled in Kyiv and Odesa, with international coordination from Chișinău. Combines three dimensions of legal influence — advocacy, arbitration, lobbying — without conflict of interest."
       },
       {
         "q": "What is Litigant Law Office?",
-        "a": "Litigant Law Office (AB LITIGANT) is a Ukrainian law firm with narrow B2B specialisation: White-Collar Crime, corporate conflicts, bankruptcy and restructuring, GR-Litigation, lobbying. Founded in 2016, headquartered in Kyiv (23 Antonovycha St) with an additional office in Odesa (21 Buhaiivska St). Through the founder's status as official UBA representative in Moldova, the firm provides international legal coordination from Chișinău. Litigant does not handle mass intake: every case begins with a pre-analysis and is accepted only if there is a genuine legal prospect and no conflict of interest with existing clients. The working principle is strategic partnership, not a service-provider model."
+        "a": "Litigant Law Office (AB LITIGANT) is a Ukrainian law firm with narrow B2B specialisation: White-Collar Crime, corporate conflicts, bankruptcy and restructuring, GR-Litigation, lobbying. Founded in 2016, headquartered in Kyiv (23 Antonovycha St) with an additional office in Odesa (21 Buhaiivska St). Through the founder's status as official UNBA representative in Moldova, the firm provides international legal coordination from Chișinău. Litigant does not handle mass intake: every case begins with a pre-analysis and is accepted only if there is a genuine legal prospect and no conflict of interest with existing clients. The working principle is strategic partnership, not a service-provider model."
       },
       {
         "q": "What kind of cases does Litigant accept?",
-        "a": "Litigant accepts cases exclusively in B2B format: business owners, C-level management, corporate groups. Case profile: a systemic legal challenge of at least UAH 10 million scale or a strategic asset at risk. Typical matters — raiding attacks on businesses, criminal proceedings against owners (tax evasion, fraud, money laundering), corporate wars between participants, bankruptcy of large enterprises, disputes with the tax authority, customs, Antimonopoly Committee, GR projects on regulatory reform. We do NOT accept: consumer disputes, minor civil matters, cases without legal prospects, situations where 'nothing can be fixed, only damage minimised'. Every application undergoes internal compliance — response within 24 hours."
+        "a": "Personal and sole-trader insolvency is a separate practice with no minimum case value. In other practices Litigant works with business: business owners, C-level management, corporate groups. Case profile: a systemic legal challenge of at least UAH 10 million scale or a strategic asset at risk. Typical matters — raiding attacks on businesses, criminal proceedings against owners (tax evasion, fraud, money laundering), corporate wars between participants, bankruptcy of large enterprises, disputes with the tax authority, customs, Antimonopoly Committee, GR projects on regulatory reform. We do NOT accept: consumer disputes, minor civil matters, cases without legal prospects, situations where 'nothing can be fixed, only damage minimised'. Every application undergoes internal compliance — response within 24 hours."
       }
     ],
     "erauVerify": "Verify in the Unified Register of Advocates of Ukraine",
@@ -244,7 +244,7 @@
       ]
     ],
     "block3Title": "Bankruptcy and debt restructuring: insolvency practitioner, creditor protection, subsidiary liability",
-    "block3Text": "Crisis management and asset protection in insolvency proceedings. Iurii Grygorenko is an insolvency practitioner and Secretary of the UBA Bankruptcy Committee.",
+    "block3Text": "Crisis management and asset protection in insolvency proceedings. Iurii Grygorenko is an insolvency practitioner and Secretary of the UNBA Bankruptcy Committee.",
     "block3Items": [
       [
         "Insolvency practitioner services",
@@ -264,7 +264,7 @@
       ]
     ],
     "block4Title": "Lobbying & GR",
-    "block4Text": "Protecting business interests at the level of legislation formation. UBA representation in Moldova opens opportunities for international legal coordination.",
+    "block4Text": "Protecting business interests at the level of legislation formation. UNBA representation in Moldova opens opportunities for international legal coordination.",
     "block4Items": [
       [
         "Legislative initiatives",
@@ -280,7 +280,7 @@
       ],
       [
         "International representation",
-        "UBA · Moldova · foreign counsel coordination"
+        "UNBA · Moldova · foreign counsel coordination"
       ]
     ],
     "discussCase": "Discuss a case",
@@ -298,7 +298,7 @@
       },
       {
         "q": "When is an insolvency practitioner needed?",
-        "a": "An insolvency practitioner (arbitration manager under Ukrainian law) is appointed by the court in bankruptcy proceedings and performs one of three functions: property administrator at the asset administration stage, rehabilitation manager when an insolvency restructuring plan is approved, or liquidator in the liquidation procedure. Creditors want an independent professional who will conduct asset inventory, challenge suspicious transactions of the debtor over the past three years (Article 42 of the Bankruptcy Code of Ukraine), recover receivables, and ensure equal satisfaction of claims. Iurii Grygorenko is both an insolvency practitioner and Secretary of the UBA Bankruptcy Committee — a dual role that ensures technical precision and current Supreme Court jurisprudence awareness."
+        "a": "An insolvency practitioner (arbitration manager under Ukrainian law) is appointed by the court in bankruptcy proceedings and performs one of three functions: property administrator at the asset administration stage, rehabilitation manager when an insolvency restructuring plan is approved, or liquidator in the liquidation procedure. Creditors want an independent professional who will conduct asset inventory, challenge suspicious transactions of the debtor over the past three years (Article 42 of the Bankruptcy Code of Ukraine), recover receivables, and ensure equal satisfaction of claims. Iurii Grygorenko is both an insolvency practitioner and Secretary of the UNBA Bankruptcy Committee — a dual role that ensures technical precision and current Supreme Court jurisprudence awareness."
       },
       {
         "q": "What is GR-Litigation?",
@@ -400,7 +400,7 @@
     "odesaLabel": "Odesa — office",
     "odesaAddress": "65005, Odesa\n21 Buhaiivska St, office 701",
     "chisinauLabel": "Chișinău · International representation",
-    "chisinauText": "UBA Representative in Moldova\nForeign counsel coordination and international legal cooperation",
+    "chisinauText": "UNBA Representative in Moldova\nForeign counsel coordination and international legal cooperation",
     "messengersLabel": "Messengers",
     "formTitle": "Case Selection Process",
     "formCapacity": "The firm works with a limited number of matters at any given time. Not all cases are accepted.",

@@ -1,7 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/seo';
 
-const AI_BOTS = ['ClaudeBot', 'Claude-Web', 'GPTBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'];
+const AI_BOTS = [
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User',
+  'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'Claude-Web',
+  'PerplexityBot', 'Perplexity-User',
+  'Google-Extended', 'Applebot', 'Applebot-Extended'
+];
 const SEARCH_BOTS = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'YandexBot'];
 
 export default function robots(): MetadataRoute.Robots {
@@ -14,7 +19,8 @@ export default function robots(): MetadataRoute.Robots {
       },
       ...AI_BOTS.map((ua) => ({
         userAgent: ua,
-        allow: ['/', '/llms.txt', '/llms-full.txt']
+        allow: ['/', '/llms.txt', '/llms-full.txt'],
+        disallow: ['/api/lead']
       })),
       ...SEARCH_BOTS.map((ua) => ({ userAgent: ua, allow: '/' }))
     ],

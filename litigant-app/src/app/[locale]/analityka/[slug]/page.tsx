@@ -78,7 +78,7 @@ export default function InsightPage({ params: { locale, slug } }: { params: { lo
     description: a.metaDescription,
     inLanguage: HTML_LANG[locale],
     datePublished: a.date,
-    dateModified: a.date,
+    dateModified: a.updated ?? a.date,
     mainEntityOfPage: url,
     image: OG_IMAGE,
     author: { '@type': 'Person', '@id': `${SITE_URL}/#founder`, name: 'Iurii Grygorenko' },
@@ -118,7 +118,7 @@ export default function InsightPage({ params: { locale, slug } }: { params: { lo
                 <p key={j} style={para}>{t}</p>
               ))}
               {s.list && (
-                <ul style={{ ...para, paddingLeft: 22 }}>
+                <ul style={{ ...para, paddingLeft: 22, listStyle: 'disc' }}>
                   {s.list.map((t, j) => (
                     <li key={j} style={{ marginBottom: 8 }}>{t}</li>
                   ))}

@@ -368,87 +368,84 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
      ───────────────────────────────────────────────────────────────── */
   bankruptcy: {
     ua: {
-      metaTitle:
-        'Банкрутство юридичних і фізичних осіб, реструктуризація боргів — арбітражний керуючий | Litigant',
+      metaTitle: 'Адвокат з банкрутства та неплатоспроможності: Київ, Одеса | Litigant',
       metaDescription:
-        'Банкрутство юридичних осіб, ФОП і власників-поручителів, реструктуризація боргів бізнесу, захист кредиторів і боржників. Арбітражний керуючий. Секретар Комітету НААУ з питань банкрутства. Київ · Одеса.',
+        'Адвокат з питань банкрутства фізичних і юридичних осіб: відновлення платоспроможності, реструктуризація, захист боржників, кредиторів і директорів. Київ, Одеса, вся Україна.',
       keywords:
-        'банкрутство юридичних осіб, банкрутство підприємства, банкрутство ТОВ, банкрутство фізичних осіб, банкрутство ФОП, реструктуризація боргів, арбітражний керуючий, субсидіарна відповідальність директора, захист кредиторів банкрутство',
-      h1: 'Банкрутство юридичних осіб і реструктуризація боргів: супровід кредиторів і боржників',
+        'адвокат з банкрутства, адвокат з питань неплатоспроможності, відновлення платоспроможності, банкрутство фізичних осіб, банкрутство юридичних осіб, банкрутство ФОП, банкрутство ТОВ, реструктуризація боргів, захист кредиторів, субсидіарна відповідальність директора',
+      h1: 'Адвокат з питань банкрутства, неплатоспроможності та відновлення платоспроможності',
       intro: [
-        'Банкрутство — це не закінчення, а перерозподіл прав і активів. Кодекс України з процедур банкрутства (вступив у дію 21.10.2019) докорінно змінив підхід: процедура зосереджена на санації, а не ліквідації. Хто перший зайде в провадження — той задає правила: складає реєстр вимог, обирає арбітражного керуючого, формулює план реструктуризації.',
-        'Litigant представляє і кредиторів, і боржників — на різних кейсах, з чітким розмежуванням конфліктів інтересів. Юрій Григоренко — арбітражний керуючий зі свідоцтвом, секретар Комітету НААУ з питань банкрутства. Це означає, що ми бачимо процедуру з обох боків і знаємо, де ризики для кожного учасника. Захист кредитора у справі А — інший спеціаліст команди, ніж той, хто супроводжує боржника у справі Б.',
+        'Юрій Григоренко – адвокат у справах про банкрутство фізичних і юридичних осіб, секретар Комітету НААУ з питань банкрутства. Бюро представляє боржників, кредиторів, директорів і власників у господарських судах Києва, Одеси та інших регіонів України.',
+        'Він також арбітражний керуючий з 2018 року, тож знає процедуру і зсередини. В одній справі ці ролі не поєднуються: адвокат захищає інтереси своєї сторони, а керуючий, якого призначає суд, проводить процедуру неупереджено.',
       ],
-      servicesTitle: 'Спектр послуг у процедурах банкрутства',
+      servicesTitle: 'Чим допомагає адвокат у справі про банкрутство',
       services: [
         [
-          'Подача заяви про банкрутство',
-          'Підготовка заяви кредитора або боржника, формування доказової бази неплатоспроможності, супровід у Господарському суді на стадії порушення провадження.',
+          'Банкрутство фізичних осіб і ФОП',
+          'Оцінка підстав, заява до суду, план реструктуризації, захист єдиного житла і супровід до звільнення від боргів.',
         ],
         [
-          'Арбітражне керування',
-          'Виконання обов’язків розпорядника майна, керуючого санацією, ліквідатора. Інвентаризація, формування реєстру кредиторів, продаж майна на електронних торгах.',
+          'Банкрутство юридичних осіб',
+          'Вибір процедури, підготовка заяви боржника, заперечення проти заяви кредитора, супровід санації або ліквідації.',
         ],
         [
-          'Реструктуризація заборгованості',
-          'Підготовка плану санації, переговори з ключовими кредиторами, узгодження мирової угоди. Збереження операційного бізнесу замість ліквідації.',
+          'Відновлення платоспроможності',
+          'Превентивна реструктуризація, план санації, переговори з кредиторами, мирова угода.',
         ],
         [
           'Захист кредиторів',
-          'Включення вимог до реєстру, оскарження дій арбітражного керуючого, контроль за продажем майна боржника, оспорення фраудаторних правочинів.',
+          'Заявлення вимог, контроль за продажем майна, оскарження дій керуючого та сумнівних правочинів боржника.',
         ],
         [
-          'Субсидіарна відповідальність',
-          'Притягнення керівників, засновників, бенефіціарів до субсидіарної відповідальності за борги збанкрутілої компанії — або захист директора від такого позову.',
+          'Захист директора і власника',
+          'Спори про субсидіарну відповідальність і кримінальні провадження про доведення до банкрутства.',
         ],
       ],
-      whenTitle: 'Коли звертаються до Litigant',
-      whenLead:
-        'Сценарії, коли потрібен спеціаліст з кодексу процедур банкрутства. Час реакції тут вимірюється тижнями, але ціна затримки — втрата активів.',
+      whenTitle: 'Коли потрібен адвокат',
+      whenLead: 'Багато строків у цих справах вимірюються днями, тому краще звернутися до першого засідання.',
       whenItems: [
-        'Підприємство не може обслуговувати борги перед банком, постачальниками або працівниками',
-        'Кредитори подали заяву про банкрутство — потрібна стратегія захисту боржника',
-        'Потрібен арбітражний керуючий зі свідоцтвом для процедури',
-        'Захист активів від стягнення кредиторів через банкрутство',
-        'Загроза притягнення директора до субсидіарної відповідальності',
+        'Ви не можете сплачувати особисті кредити, борги ФОП або вимоги за порукою',
+        'Компанія вирішує щомісяця, кому з кредиторів заплатити, а кого відкласти',
+        'Кредитор подав заяву про банкрутство вашого підприємства',
+        'Ваш боржник збанкрутував, і потрібно заявити вимоги',
+        'Ліквідатор або кредитор вимагає стягнути борги компанії з директора чи засновника',
       ],
       faqTitle: 'Часті питання про банкрутство',
-      faqLead:
-        'Базові питання, з якими стикаються директори, бенефіціари та кредитори перед прийняттям рішення про входження у процедуру.',
+      faqLead: 'Відповіді враховують Кодекс України з процедур банкрутства зі змінами від 15 листопада 2026 року.',
       faq: [
         [
-          'Коли підприємство може подати на банкрутство?',
-          'Боржник зобов’язаний звернутися до суду з заявою про відкриття провадження у випадках, передбачених ст. 34 Кодексу України з процедур банкрутства: припинення виконання грошових зобов’язань протягом 3 місяців на суму понад 300 розмірів мінімальної заробітної плати, виявлення нестачі майна для виконання зобов’язань, або у разі, якщо подальша діяльність призведе до банкрутства. Боржник також вправі подати заяву добровільно — це часто стратегічно вигідніше, ніж очікувати заяви кредитора, бо дозволяє самостійно ініціювати санацію та зберегти контроль над процедурою через узгодженого арбітражного керуючого.',
+          'Чим адвокат з банкрутства відрізняється від арбітражного керуючого?',
+          'Адвокат представляє одну сторону: боржника, кредитора або керівника. Арбітражний керуючий – це фізична особа зі свідоцтвом Міністерства юстиції, яку призначає суд. Він проводить процедуру, веде роботу з майном і вимогами та має діяти неупереджено. Заінтересовану особу керуючим призначити не можна (ст. 28 КУзПБ), тому в одній справі ці ролі виконують різні люди.',
         ],
         [
-          'Що таке арбітражний керуючий і яка його роль?',
-          'Арбітражний керуючий — юридична особа або фізична особа-підприємець з вищою юридичною або економічною освітою, який пройшов кваліфікаційний іспит та має свідоцтво Міністерства юстиції. У процедурі банкрутства він послідовно виконує три ролі: розпорядник майна (на стадії спостереження), керуючий санацією (під час оздоровлення) та ліквідатор. Його повноваження включають інвентаризацію, формування реєстру кредиторів, продаж майна на електронних торгах через Prozorro.Sale, оспорення сумнівних правочинів. Юрій Григоренко є арбітражним керуючим з 2018 року і має досвід виконання усіх трьох ролей у Господарських судах Києва, Одеси, Львова.',
+          'Коли компанія зобов’язана звернутися до суду?',
+          'Не пізніше трьох місяців з дня, коли керівник або інші члени органів управління дізналися чи мали дізнатися про неплатоспроможність (ч. 6 ст. 34 КУзПБ). До 15 листопада 2026 року діяв строк один місяць. Добровільно боржник може звернутися і раніше, коли неплатоспроможність лише загрожує. Мінімальної суми боргу Кодекс не встановлює.',
         ],
         [
-          'Чи несе директор особисту відповідальність при банкрутстві компанії?',
-          'Так, у двох сценаріях. Перший — субсидіарна відповідальність за ст. 61 Кодексу процедур банкрутства: керівники та засновники відповідають своїм особистим майном за зобов’язаннями боржника, якщо їх дії або бездіяльність призвели до банкрутства. Другий — кримінальна відповідальність: ст. 219 КК (доведення до банкрутства), ст. 388 КК (незаконні дії у разі банкрутства). Захист включає аналіз управлінських рішень за останні 3 роки до банкрутства, доведення відсутності причинного зв’язку між діями керівника та неплатоспроможністю, формування доказової бази добросовісної поведінки. Litigant супроводжує директорів у субсидіарних позовах і кримінальних провадженнях паралельно.',
+          'Чи ведете ви банкрутство фізичних осіб?',
+          'Так. Представляємо громадян, підприємців, поручителів, а також директорів і власників бізнесу. Справу відкривають лише за заявою боржника. Далі можливі реструктуризація боргів за планом або продаж майна з подальшим звільненням від решти боргів. Не списують, зокрема, аліменти та відшкодування шкоди здоров’ю.',
         ],
         [
-          'Як захистити активи кредитора при банкрутстві боржника?',
-          'Кредитор повинен діяти у трьох напрямках. Перший — своєчасне включення вимог до реєстру: 30 днів з моменту офіційного повідомлення про відкриття провадження (ст. 47 КУзПБ). Запізнення означає включення на пізнішій стадії з нижчим пріоритетом задоволення. Другий — контроль за діями арбітражного керуючого: участь у комітеті кредиторів, оскарження невигідних рішень керуючого або звітів. Третій — оспорення фраудаторних правочинів боржника, вчинених протягом 3 років до відкриття провадження: продажі за заниженими цінами, дарування пов’язаним особам, безпідставні заліки. Litigant супроводжує великих кредиторів від подачі вимог до отримання задоволення з ліквідаційної маси.',
+          'Чи відповідає директор за борги компанії своїм майном?',
+          'Не автоматично. За порушення після 15 листопада 2026 року є дві основні підстави: несвоєчасне звернення до суду (ст. 67-1 КУзПБ) і винні дії, що призвели до нестачі майна (ст. 67-2). Суд установлює протиправну поведінку, збитки і причинний зв’язок. Окремо діє кримінальна відповідальність за доведення до банкрутства (ст. 219 КК України).',
         ],
         [
-          'Що таке реструктуризація і коли вона краща за банкрутство?',
-          'Реструктуризація — це процедура санації в межах банкрутського провадження, спрямована на відновлення платоспроможності боржника без ліквідації. План санації затверджується зборами кредиторів і включає реструктуризацію заборгованості, продаж непрофільних активів, залучення нового капіталу, відстрочку платежів. Реструктуризація вигідна, коли бізнес життєздатний (генерує операційний грошовий потік, але має непосильний борговий тягар), коли активи коштують більше як працюючий бізнес, ніж розпродані по частинах, і коли є кредитори, готові на компроміс. Litigant веде кейси санації від 6 місяців до 2 років, з фокусом на збереженні робочих місць та операційного контролю клієнта.',
+          'Що робити кредитору, якщо боржник збанкрутував?',
+          'Заявити вимоги до суду протягом 30 днів з дня офіційного оприлюднення оголошення про відкриття справи (ст. 45 КУзПБ). Пізніше заявлені вимоги не дають вирішального голосу. Далі варто перевіряти вимоги інших кредиторів, дії керуючого і правочини боржника за три роки до справи.',
         ],
         [
-          'Чи займаєтесь ви банкрутством фізичних осіб?',
-          'Так, коли борг пов’язаний з бізнесом: ФОП, власники та директори, які поручилися за кредити компанії, бенефіціари після субсидіарного позову. Процедура відновлення платоспроможності фізичної особи за КУзПБ дозволяє реструктуризувати борги за планом під контролем суду або списати їх після продажу майна. Споживчі кредити без зв’язку з бізнесом ми не ведемо. Детальніше — у статті про банкрутство ФОП і поручителів у розділі Legal Insights.',
+          'Як відновити платоспроможність без ліквідації?',
+          'Для бізнесу є превентивна реструктуризація без справи про банкрутство, санація і мирова угода. Для фізичної особи – план реструктуризації боргів. Досудової санації більше немає: статтю 5 КУзПБ виключено, а її роль виконує превентивна реструктуризація.',
         ],
         [
-          'Як реструктуризувати борги бізнесу без ліквідації?',
-          'Є три шляхи: позасудова домовленість з ключовими кредиторами, досудова санація з планом, який схвалюють кредитори і затверджує суд, та санація вже в процедурі банкрутства. Вибір залежить від того, скільки кредиторів, чи є забезпечені вимоги банку і чи генерує бізнес операційний грошовий потік. Ми починаємо з аудиту боргового портфеля і моделі погашення, яку можна показати кредиторам.',
+          'Скільки коштує супровід адвоката?',
+          'Гонорар погоджуємо письмово після аналізу документів, він залежить від обсягу роботи. Окремо сплачують судовий збір і винагороду арбітражного керуючого, правила якої встановлює Кодекс.',
         ],
       ],
-      ctaTitle: 'Банкрутство — не вирок, а процес із власними правилами',
+      ctaTitle: 'Почніть з аналізу документів',
       ctaText:
-        'Опишіть ситуацію — кредиторську чи боржникову. Ми оцінимо стратегію входження у провадження, ризики субсидіарної відповідальності та потенціал реструктуризації протягом 2 робочих годин.',
-      ctaButton: 'Подати кейс на розгляд',
+        'Опишіть ситуацію та вкажіть, кого треба захистити: боржника, кредитора чи керівника. Адвокат оцінить доступні процедури, строки і ризики.',
+      ctaButton: 'Звернутися до адвоката',
       backToOverview: '← Усі практики Litigant',
       breadcrumbHome: 'Головна',
       breadcrumbPractices: 'Практики',
@@ -458,13 +455,13 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       metaTitle:
         'Bankruptcy & Debt Collection Lawyer in Ukraine — Insolvency, Creditor Claims | Litigant',
       metaDescription:
-        'Debt collection from Ukrainian companies, corporate insolvency in Ukraine, creditor claims in bankruptcy, debt restructuring. Licensed insolvency practitioner. Secretary of the NAAU Committee on Bankruptcy. Kyiv · Odesa.',
+        'Debt collection from Ukrainian companies, corporate insolvency in Ukraine, creditor claims in bankruptcy, debt restructuring. Licensed insolvency practitioner. Secretary of the UNBA Committee on Bankruptcy. Kyiv · Odesa.',
       keywords:
         'debt collection Ukraine, debt recovery Ukraine, insolvency Ukraine, bankruptcy lawyer Ukraine, insolvency practitioner Ukraine, creditor claim Ukrainian bankruptcy, director subsidiary liability',
       h1: 'Bankruptcy and Restructuring: Legal Support for Creditors and Debtors',
       intro: [
         'Bankruptcy is not an end — it is a redistribution of rights and assets. Ukraine’s Bankruptcy Procedures Code (effective 21.10.2019) radically changed the approach: the procedure focuses on rehabilitation rather than liquidation. Whoever enters the proceeding first sets the rules: builds the creditor register, selects the trustee, drafts the restructuring plan.',
-        'Litigant represents both creditors and debtors — on separate cases, with strict conflict-of-interest separation. Iurii Grygorenko is a certified insolvency trustee and Secretary of the NAAU Bankruptcy Committee. We see the procedure from both sides and know the risks for every participant. Defense of a creditor in case A is handled by a different team specialist than the one supporting a debtor in case B.',
+        'Litigant represents both creditors and debtors — on separate cases, with strict conflict-of-interest separation. Iurii Grygorenko is a certified insolvency trustee and Secretary of the UNBA Bankruptcy Committee. We see the procedure from both sides and know the risks for every participant. Defense of a creditor in case A is handled by a different team specialist than the one supporting a debtor in case B.',
       ],
       servicesTitle: 'Scope of services in bankruptcy proceedings',
       services: [
@@ -505,23 +502,23 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       faq: [
         [
           'When can a company file for bankruptcy?',
-          'A debtor is required to file with the court for the opening of proceedings in cases provided by Art. 34 of the Bankruptcy Procedures Code: cessation of monetary obligations for over 3 months on amounts exceeding 300 minimum-wage units, discovery of insufficient property to fulfill obligations, or where continued activity will lead to bankruptcy. The debtor may also file voluntarily — often strategically more beneficial than waiting for a creditor’s petition, as it allows initiating rehabilitation and retaining procedure control through an agreed trustee.',
+          'The debtor must apply to the commercial court within three months from the day its management learned, or should have learned, of the insolvency (Art. 34(6) of the Bankruptcy Procedures Code). Until 15 November 2026 the term was one month. The debtor may also file voluntarily when insolvency is only a threat. The Code sets no minimum debt amount.',
         ],
         [
           'What is an insolvency trustee and what is the role?',
-          'An insolvency trustee is a legal entity or individual entrepreneur with higher legal or economic education, having passed the qualification exam and holding a Ministry of Justice certificate. In bankruptcy, the trustee sequentially performs three roles: property administrator (observation stage), rehabilitation manager (reorganization), and liquidator. Powers include inventory, creditor register, asset sales via electronic auctions on Prozorro.Sale, challenging suspicious transactions. Iurii Grygorenko has been a trustee since 2018 and has performed all three roles in commercial courts of Kyiv, Odesa and Lviv.',
+          'An insolvency trustee (arbitration manager) is an individual who holds a Ministry of Justice certificate and is appointed by the court. Depending on the procedure, the trustee acts as property administrator, rehabilitation manager or liquidator, and must remain impartial. An attorney, by contrast, represents one party. Iurii Grygorenko is an attorney and has also been a licensed trustee since 2018; he does not combine the two roles in one case.',
         ],
         [
           'Does a director bear personal liability when the company goes bankrupt?',
-          'Yes, in two scenarios. First — subsidiary liability under Art. 61 of the Bankruptcy Code: managers and founders are liable with personal property for the debtor’s obligations if their actions or inaction led to bankruptcy. Second — criminal liability: Art. 219 CC (bringing to bankruptcy), Art. 388 CC (illegal actions in bankruptcy). Defense includes analyzing management decisions for the 3 years preceding bankruptcy, proving absence of causal link between the manager’s actions and insolvency, building evidence of good-faith conduct. Litigant supports directors in subsidiary claims and criminal proceedings simultaneously.',
+          'Not automatically. For breaches after 15 November 2026 there are two main grounds of subsidiary liability: a late application to the court (Art. 67-1 of the Bankruptcy Procedures Code) and culpable acts that caused the shortage of assets (Art. 67-2). The court must establish unlawful conduct, damage and a causal link. Earlier breaches fall under the previous wording. Driving a company into bankruptcy is also a criminal offence (Art. 219 of the Criminal Code). Litigant defends directors in both types of proceedings.',
         ],
         [
           'How to protect creditor assets in debtor bankruptcy?',
-          'A creditor must act on three fronts. First — timely inclusion of claims in the register: 30 days from the official notification of proceedings opening (Art. 47 BPC). Delay means inclusion at a later stage with lower satisfaction priority. Second — control of trustee actions: participation in the creditors’ committee, appeals against unfavorable trustee decisions or reports. Third — challenging fraudulent debtor transactions made within 3 years before proceedings opening: sales at understated prices, gifts to related parties, baseless offsets. Litigant supports large creditors from claim filing to satisfaction from the liquidation estate.',
+          'File the claim with the court within 30 days from the official publication of the opening of the case (Art. 45 of the Bankruptcy Procedures Code). A creditor who files later has no decisive vote. After that, review the claims of other creditors, monitor the trustee and the sale of assets, and challenge the debtor’s harmful transactions made within three years before the case, such as sales at an undervalue or gifts to related parties.',
         ],
         [
           'What is restructuring and when is it preferable to bankruptcy?',
-          'Restructuring is a rehabilitation procedure within bankruptcy proceedings aimed at restoring debtor solvency without liquidation. The rehabilitation plan is approved by the creditors’ meeting and includes debt restructuring, sale of non-core assets, attraction of new capital, payment deferrals. Restructuring is beneficial when the business is viable (generates operating cash flow but carries an unsustainable debt burden), when assets are worth more as a going concern than sold piecemeal, and when creditors are open to compromise. Litigant runs rehabilitation cases of 6 months to 2 years, focused on preserving jobs and operational client control.',
+          'Preventive restructuring takes place without opening a bankruptcy case: management stays in place and the court approves a plan agreed with creditors. Rehabilitation is carried out within a bankruptcy case, and control passes to the rehabilitation manager. Both make sense when the business is viable and creditors would receive no less than in liquidation. Preventive restructuring is no longer available once the court has accepted a creditor’s petition.',
         ],
         [
           'Can you collect a debt from a Ukrainian company for a foreign creditor?',
@@ -551,13 +548,13 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       metaTitle:
         'Insolvență și recuperare creanțe în Ucraina — avocat, administrator judiciar | Litigant',
       metaDescription:
-        'Recuperarea creanțelor de la firme din Ucraina, insolvența partenerilor ucraineni, înscrierea la masa credală, restructurarea datoriilor. Administrator judiciar. Secretar al Comitetului NAAU pentru insolvență.',
+        'Recuperarea creanțelor de la firme din Ucraina, insolvența partenerilor ucraineni, înscrierea la masa credală, restructurarea datoriilor. Administrator judiciar. Secretar al Comitetului UNBA pentru insolvență.',
       keywords:
         'insolvență Ucraina, faliment firmă Ucraina, avocat insolvență, recuperare creanțe Ucraina, administrator judiciar Ucraina, restructurare datorii companie, răspundere subsidiară director',
       h1: 'Insolvență și restructurare: asistență juridică pentru creditori și debitori',
       intro: [
         'Insolvența nu este sfârșitul — este o redistribuire a drepturilor și activelor. Codul Ucrainei privind procedurile de insolvență (în vigoare de la 21.10.2019) a schimbat radical abordarea: procedura se concentrează pe redresare, nu pe lichidare. Cine intră primul în procedură — acela stabilește regulile: întocmește registrul creanțelor, alege administratorul judiciar, formulează planul de restructurare.',
-        'Litigant reprezintă atât creditorii, cât și debitorii — în cauze diferite, cu separare strictă a conflictelor de interese. Iurii Grygorenko este administrator judiciar autorizat și Secretar al Comitetului NAAU pentru insolvență. Vedem procedura din ambele părți și cunoaștem riscurile pentru fiecare participant. Apărarea unui creditor în cauza A este realizată de un specialist din echipă diferit de cel care asistă debitorul în cauza B.',
+        'Litigant reprezintă atât creditorii, cât și debitorii — în cauze diferite, cu separare strictă a conflictelor de interese. Iurii Grygorenko este administrator judiciar autorizat și Secretar al Comitetului UNBA pentru insolvență. Vedem procedura din ambele părți și cunoaștem riscurile pentru fiecare participant. Apărarea unui creditor în cauza A este realizată de un specialist din echipă diferit de cel care asistă debitorul în cauza B.',
       ],
       servicesTitle: 'Sfera serviciilor în procedurile de insolvență',
       services: [
@@ -598,23 +595,23 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
       faq: [
         [
           'Când o companie poate depune cerere de insolvență?',
-          'Debitorul este obligat să se adreseze instanței cu cerere de deschidere a procedurii în cazurile prevăzute la art. 34 din Cod: încetarea executării obligațiilor bănești timp de 3 luni pentru o sumă mai mare de 300 de salarii minime, constatarea insuficienței bunurilor pentru îndeplinirea obligațiilor, sau în cazul în care continuarea activității va duce la insolvență. Debitorul poate depune cerere și voluntar — adesea mai avantajos strategic decât așteptarea cererii creditorului, întrucât permite inițierea redresării și păstrarea controlului procedurii prin administratorul judiciar agreat.',
+          'Debitorul trebuie să se adreseze instanței comerciale în cel mult trei luni din ziua în care conducerea a aflat sau trebuia să afle despre insolvabilitate (art. 34 alin. 6 din Codul procedurilor de insolvență). Până la 15 noiembrie 2026 termenul era de o lună. Debitorul poate depune cererea și voluntar, când insolvabilitatea este doar iminentă. Codul nu prevede o sumă minimă a datoriei.',
         ],
         [
           'Ce este administratorul judiciar și care este rolul său?',
-          'Administratorul judiciar este o persoană juridică sau persoană fizică-întreprinzător cu studii superioare juridice sau economice, care a trecut examenul de calificare și deține certificatul Ministerului Justiției. În procedura de insolvență îndeplinește succesiv trei roluri: administrator de bunuri (în faza de observație), manager de redresare (în reorganizare), lichidator. Atribuțiile includ inventarierea, registrul creditorilor, vânzarea bunurilor la licitații electronice prin Prozorro.Sale, contestarea actelor suspecte. Iurii Grygorenko este administrator judiciar din 2018 și are experiență în îndeplinirea tuturor celor trei roluri la Tribunalele Comerciale din Kyiv, Odesa, Lviv.',
+          'Administratorul judiciar este o persoană fizică cu certificat al Ministerului Justiției, numită de instanță. În funcție de procedură, acționează ca administrator al bunurilor, manager de redresare sau lichidator și trebuie să fie imparțial. Avocatul, în schimb, reprezintă o singură parte. Iurii Grygorenko este avocat și, din 2018, administrator judiciar; nu cumulează cele două roluri în aceeași cauză.',
         ],
         [
           'Răspunde directorul personal pentru insolvența companiei?',
-          'Da, în două scenarii. Primul — răspunderea subsidiară conform art. 61 din Codul de insolvență: conducătorii și fondatorii răspund cu bunurile personale pentru obligațiile debitorului dacă acțiunile sau inacțiunile lor au dus la insolvență. Al doilea — răspunderea penală: art. 219 CP (aducerea la faliment), art. 388 CP (acțiuni ilegale în caz de faliment). Apărarea include analiza deciziilor manageriale din ultimii 3 ani înainte de insolvență, dovada lipsei legăturii cauzale dintre acțiunile conducătorului și insolvabilitate, construirea bazei probatorii a comportamentului de bună-credință. Litigant asistă directorii în acțiunile subsidiare și procedurile penale paralel.',
+          'Nu automat. Pentru încălcările comise după 15 noiembrie 2026 există două temeiuri principale ale răspunderii subsidiare: adresarea tardivă către instanță (art. 67-1 din Cod) și acțiunile culpabile care au dus la insuficiența bunurilor (art. 67-2). Instanța stabilește conduita ilicită, prejudiciul și legătura de cauzalitate. Încălcărilor anterioare li se aplică redacția precedentă. Aducerea la faliment este și infracțiune (art. 219 CP). Litigant apără directorii în ambele tipuri de proceduri.',
         ],
         [
           'Cum se protejează activele creditorului în insolvența debitorului?',
-          'Creditorul trebuie să acționeze pe trei direcții. Prima — includerea în termen a creanțelor în registru: 30 de zile de la notificarea oficială a deschiderii procedurii (art. 47 CIP). Întârzierea înseamnă includere în etapă ulterioară cu prioritate de satisfacere mai mică. A doua — controlul acțiunilor administratorului: participare la comitetul creditorilor, atacarea deciziilor sau rapoartelor nefavorabile. A treia — contestarea actelor frauduloase ale debitorului efectuate în 3 ani înainte de deschiderea procedurii: vânzări la prețuri subevaluate, donații către persoane afiliate, compensări nejustificate. Litigant asistă creditori mari de la depunerea creanțelor până la satisfacerea din masa de lichidare.',
+          'Creanța se depune la instanță în 30 de zile de la publicarea oficială a deschiderii procedurii (art. 45 din Cod). Creditorul care o depune mai târziu nu are vot decisiv. Apoi trebuie verificate creanțele celorlalți creditori, activitatea administratorului și vânzarea bunurilor, precum și contestate actele păgubitoare ale debitorului din ultimii trei ani, de exemplu vânzările la preț subevaluat sau donațiile către persoane afiliate.',
         ],
         [
           'Ce este restructurarea și când este preferabilă insolvenței?',
-          'Restructurarea este o procedură de redresare în cadrul procedurii de insolvență, având ca scop restabilirea solvabilității debitorului fără lichidare. Planul de redresare este aprobat de adunarea creditorilor și include restructurarea datoriilor, vânzarea activelor non-core, atragerea de capital nou, amânări de plată. Restructurarea este avantajoasă atunci când afacerea este viabilă (generează flux de numerar operațional, dar are o povară a datoriei nesustenabilă), când activele valorează mai mult ca afacere funcțională decât vândute pe părți, și când există creditori dispuși la compromis. Litigant conduce cazuri de redresare de la 6 luni la 2 ani, cu focus pe păstrarea locurilor de muncă și a controlului operațional al clientului.',
+          'Restructurarea preventivă are loc fără deschiderea unei cauze de insolvență: conducerea rămâne în funcție, iar instanța aprobă planul convenit cu creditorii. Redresarea se desfășoară în cadrul cauzei de insolvență, iar conducerea trece la managerul de redresare. Ambele sunt utile când afacerea este viabilă și creditorii ar primi cel puțin cât în lichidare. Restructurarea preventivă nu mai este posibilă după ce instanța a primit cererea unui creditor.',
         ],
         [
           'Puteți recupera o creanță de la o firmă din Ucraina pentru un creditor din România sau Moldova?',
@@ -1012,7 +1009,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Moldovan track',
-          'NAAU representation in the Republic of Moldova — coordination for Ukrainian business operating in Moldovan jurisdiction. Bar cooperation.',
+          'UNBA representation in the Republic of Moldova — coordination for Ukrainian business operating in Moldovan jurisdiction. Bar cooperation.',
         ],
       ],
       whenTitle: 'When clients turn to Litigant',
@@ -1042,8 +1039,8 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
           'Work begins at the bill stage — long before voting. First — monitoring the Verkhovna Rada agenda and committee dockets: tracking new initiatives in relevant sectors. Then — rapid text analysis: impact on client business model, risks, possible amendments. Then — drafting a written position with legal grounds and submitting it to the sectoral committee. In parallel — work with MPs via legal channels (appeals, expert consultations, committee-meeting participation). The most critical moment — second reading, when amendments are submitted. Litigant runs GR projects from monitoring to adopted-law publication, with a documented trail of client positions.',
         ],
         [
-          'What does NAAU representation in Moldova give Ukrainian business?',
-          'Iurii Grygorenko has been the official NAAU representative in the Republic of Moldova since 2023. This creates a legal bridge between two countries for Ukrainian companies with operations, assets or counterparties in Moldova. The representation provides: coordination with Moldovan bar offices for litigation and criminal proceedings in Moldova, alignment of international arbitration processes, transfer of Ukrainian judgments into Moldovan jurisdiction, representation before Moldovan state bodies, drafting of bilateral agreements. Especially important for businesses evacuated to Moldova after 2022, or companies in cross-border logistics.',
+          'What does UNBA representation in Moldova give Ukrainian business?',
+          'Iurii Grygorenko has been the official UNBA representative in the Republic of Moldova since 2023. This creates a legal bridge between two countries for Ukrainian companies with operations, assets or counterparties in Moldova. The representation provides: coordination with Moldovan bar offices for litigation and criminal proceedings in Moldova, alignment of international arbitration processes, transfer of Ukrainian judgments into Moldovan jurisdiction, representation before Moldovan state bodies, drafting of bilateral agreements. Especially important for businesses evacuated to Moldova after 2022, or companies in cross-border logistics.',
         ],
         [
           'Difference between GR and lobbying?',
@@ -1101,7 +1098,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Direcția Moldova',
-          'Reprezentarea NAAU în Republica Moldova — coordonare pentru afaceri ucrainene care operează în jurisdicția moldovenească. Cooperare cu baroul.',
+          'Reprezentarea UNBA în Republica Moldova — coordonare pentru afaceri ucrainene care operează în jurisdicția moldovenească. Cooperare cu baroul.',
         ],
       ],
       whenTitle: 'Când clienții se adresează Litigant',
@@ -1131,7 +1128,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
           'Activitatea începe la stadiul proiectului de lege — cu mult înainte de votare. Mai întâi — monitorizarea agendei Radei Supreme și a comisiilor: urmărirea depunerii noilor inițiative în domeniile de profil. Apoi — analiza rapidă a textului: impactul asupra modelului de afaceri al clientului, riscuri, posibile amendamente. Apoi — pregătirea poziției scrise cu fundamentare juridică și trimiterea către comisia de profil. În paralel — lucrul cu deputații prin canale legale (sesizări, consultări de experți, participare la ședințele comisiei). Cel mai critic moment — lectura a doua, când se depun amendamentele. Litigant conduce proiecte GR de la monitorizare până la publicarea legii adoptate, cu un trail documentat al pozițiilor clientului.',
         ],
         [
-          'Ce oferă reprezentarea NAAU în Moldova pentru afacerile ucrainene?',
+          'Ce oferă reprezentarea UNBA în Moldova pentru afacerile ucrainene?',
           'Iurii Grygorenko este reprezentantul oficial al Asociației Naționale a Avocaților din Ucraina în Republica Moldova din 2023. Aceasta creează o punte juridică între cele două țări pentru companii ucrainene cu operațiuni, active sau contrapărți în Moldova. Reprezentarea oferă: coordonare cu birourile de avocați moldovenești pentru litigii și proceduri penale în Moldova, alinierea proceselor de arbitraj internațional, transferul hotărârilor judecătorești ucrainene în jurisdicția moldovenească, reprezentare la organele moldovenești, redactarea acordurilor bilaterale. Este deosebit de important pentru afaceri evacuate în Moldova după 2022 sau pentru companii care lucrează în logistica transfrontalieră.',
         ],
         [

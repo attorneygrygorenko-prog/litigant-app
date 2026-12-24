@@ -1,4 +1,4 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import LogoMark from './LogoMark';
 import { Link } from '@/i18n/routing';
 import TrackedLink from './TrackedLink';
@@ -9,11 +9,14 @@ import {
   LinkedInIcon
 } from './SocialIcons';
 import { ERAU_PROFILE_URL, SOCIAL_LINKS } from '@/data/social';
+import type { Locale } from '@/i18n/routing';
+import { SLUG_BY_LOCALE } from '@/data/practices';
 
 export default function Footer() {
   const tFooter = useTranslations('footer');
   const tNav = useTranslations('nav');
   const tHome = useTranslations('home');
+  const locale = useLocale() as Locale;
 
   return (
     <footer>
@@ -77,7 +80,7 @@ export default function Footer() {
             <ul>
               <li><Link href="/ekspertyza">{tHome('prac1Title')}</Link></li>
               <li><Link href="/ekspertyza">{tFooter('stateDisputes')}</Link></li>
-              <li><Link href="/ekspertyza">{tFooter('arbitration')}</Link></li>
+              <li><Link href={`/ekspertyza/${SLUG_BY_LOCALE.bankruptcy[locale]}`}>{tFooter('arbitration')}</Link></li>
               <li><Link href="/ekspertyza">GR · Lobbying</Link></li>
               <li><Link href="/ekspertyza#international">{tFooter('maritime')}</Link></li>
               <li><Link href="/ekspertyza#international">{tFooter('intlArbitration')}</Link></li>

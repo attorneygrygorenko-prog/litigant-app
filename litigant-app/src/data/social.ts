@@ -15,6 +15,12 @@ export const SOCIAL_LINKS = {
 // Shown next to the bar certificate and used as the credential url in JSON-LD.
 export const ERAU_PROFILE_URL = 'https://erau.unba.org.ua/profile/50321';
 
+// Profiles of the founder himself (not of the firm): Person.sameAs only.
+export const FOUNDER_PROFILES = [
+  'https://grygorenko.pro',
+  'https://protocol.ua/ua/grigorenko_yuriy_sergiyovich/'
+] as const;
+
 // Person sameAs feeds Schema.org Person.sameAs — third-party authority
 // signals for Google/AI-search E-E-A-T.
 export const PERSON_SAME_AS = [
