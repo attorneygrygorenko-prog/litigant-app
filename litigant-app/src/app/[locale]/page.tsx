@@ -95,7 +95,7 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
             <MagneticButton>
               <Link href="/kontakty" className="btn btn-g">{t('ctaSubmit')}</Link>
             </MagneticButton>
-            <Link href="/ekspertyza" className="btn btn-w">{t('ctaVectors')}</Link>
+            <Link href={`/ekspertyza/${SLUG_BY_LOCALE.bankruptcy[locale]}`} className="btn btn-w">{t('ctaBankruptcy')}</Link>
           </div>
           <p className="hero-calm lx-fade lx-d4">{t('heroCalm')}</p>
         </div>
