@@ -4,7 +4,8 @@ import type { Locale } from '@/i18n/routing';
  * Privacy policy (/ua|en|ro/privacy). Describes what the code really does —
  * when a form, tracker or processor changes, update this text and the date.
  * Sources of truth: api/lead, api/contact, api/lead-magnet, lib/crm,
- * AnalyticsScripts, CookieBanner, UtmCapture, app/layout (GA + GTM).
+ * AnalyticsScripts (all consent-gated tags), CookieBanner, UtmCapture,
+ * app/layout (cookieless Vercel statistics).
  */
 export const PRIVACY_UPDATED = '2026-12-25';
 
@@ -51,8 +52,8 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Щоб відповісти на звернення, перевірити конфлікт інтересів і підготувати договір: дії, що передують укладенню правочину на вашу вимогу (п. 3 ч. 1 ст. 11 Закону України «Про захист персональних даних»).',
           'Щоб надавати правничу допомогу і вести облік: виконання договору та вимоги закону.',
-          'Щоб захищати сайт від спаму, розуміти, як ним користуються, і пропонувати послуги бізнесу: законний інтерес бюро (п. 6 ч. 1 ст. 11). Від листів із пропозиціями можна відмовитися відповіддю на будь-який із них.',
-          'Щоб показувати рекламу і записувати дії на сторінках: лише за вашою згодою в банері cookies.'
+          'Щоб захищати сайт від спаму, бачити знеособлену статистику відвідувань і пропонувати послуги бізнесу: законний інтерес бюро (п. 6 ч. 1 ст. 11). Від листів із пропозиціями можна відмовитися відповіддю на будь-який із них.',
+          'Щоб докладно вивчати відвідуваність через Google Analytics, показувати рекламу і записувати дії на сторінках: лише за вашою згодою в банері cookies.'
         ],
         after: [
           'Якщо ви перебуваєте в Європейському Союзі, ті самі підстави відповідають пунктам (a), (b), (c) і (f) статті 6(1) Регламенту (ЄС) 2016/679 (GDPR).'
@@ -70,7 +71,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Vercel (США): хостинг сайту і CRM, знеособлена статистика відвідувань.',
           'Neon (сервери у Франкфурті, Німеччина): база даних CRM, куди потрапляють звернення.',
-          'Google (ЄС і США): таблиця звернень, пошта, статистика відвідувань. Відповіді на наші листи може попередньо сортувати сервіс Google Gemini.',
+          'Google (ЄС і США): таблиця звернень і пошта. Відповіді на наші листи може попередньо сортувати сервіс Google Gemini. Google Analytics працює лише після вашої згоди в банері cookies.',
           'Resend (США): надсилання службових повідомлень про звернення.',
           'Meta, LinkedIn, Microsoft Clarity (США, Ірландія): лише якщо ви натиснули «Прийняти» в банері cookies.'
         ],
@@ -89,13 +90,14 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '7. Cookies і статистика',
         list: [
+          'NEXT_LOCALE: запам’ятовує мову сайту. До 1 року.',
           'litigant_consent: запам’ятовує ваш вибір у банері. 365 днів, якщо ви погодилися, 30 днів, якщо відмовилися.',
           'litigant_utm: зберігає рекламні мітки з посилання, за яким ви прийшли. 30 днів.',
-          'Google Analytics (_ga і подібні): статистика відвідувань, до 2 років. Працює незалежно від вибору в банері.',
+          'Google Analytics (_ga і подібні): статистика відвідувань, до 2 років. Вмикається лише після «Прийняти».',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: реклама і запис дій на сторінках. Вмикаються лише після «Прийняти».'
         ],
         after: [
-          'Щоб змінити вибір, видаліть cookies сайту litigant.legal у браузері: банер з’явиться знову. Google Analytics можна вимкнути блокуванням cookies або розширенням Google Analytics Opt-out.'
+          'Щоб змінити вибір, видаліть cookies сайту litigant.legal у браузері: банер з’явиться знову.'
         ]
       },
       {
@@ -151,8 +153,8 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'To answer your enquiry, check for conflicts of interest and prepare an engagement agreement: steps taken at your request before entering into a contract (GDPR Art. 6(1)(b)).',
           'To provide legal services and keep records: performance of the contract and legal obligations (Art. 6(1)(b) and (c)).',
-          'To protect the site from spam, understand how it is used and offer our services to businesses: our legitimate interests (Art. 6(1)(f)). You can opt out of such emails by replying to any of them.',
-          'To run advertising and record on-page behaviour: only with your consent in the cookie banner (Art. 6(1)(a)).'
+          'To protect the site from spam, see anonymised visit statistics and offer our services to businesses: our legitimate interests (Art. 6(1)(f)). You can opt out of such emails by replying to any of them.',
+          'To study site traffic in detail with Google Analytics, run advertising and record on-page behaviour: only with your consent in the cookie banner (Art. 6(1)(a)).'
         ],
         after: [
           'For individuals in Ukraine the corresponding grounds are set out in Article 11 of the Law of Ukraine “On Personal Data Protection”.'
@@ -170,7 +172,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Vercel (USA): hosting of the site and CRM, anonymised visit statistics.',
           'Neon (servers in Frankfurt, Germany): the CRM database where enquiries are stored.',
-          'Google (EU and USA): the enquiry spreadsheet, email and visit statistics. Replies to our emails may be pre-sorted by Google Gemini.',
+          'Google (EU and USA): the enquiry spreadsheet and email. Replies to our emails may be pre-sorted by Google Gemini. Google Analytics runs only with your consent in the cookie banner.',
           'Resend (USA): internal notifications about new enquiries.',
           'Meta, LinkedIn, Microsoft Clarity (USA, Ireland): only if you pressed “Accept” in the cookie banner.'
         ],
@@ -189,13 +191,14 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '7. Cookies and statistics',
         list: [
+          'NEXT_LOCALE: remembers the site language. Up to 1 year.',
           'litigant_consent: remembers your choice in the banner. 365 days if you accepted, 30 days if you declined.',
           'litigant_utm: stores campaign tags from the link that brought you here. 30 days.',
-          'Google Analytics (_ga and similar): visit statistics, up to 2 years. It works regardless of your choice in the banner.',
+          'Google Analytics (_ga and similar): visit statistics, up to 2 years. Loaded only after “Accept”.',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: advertising and session recording. Loaded only after “Accept”.'
         ],
         after: [
-          'To change your choice, delete the litigant.legal cookies in your browser and the banner will appear again. You can switch off Google Analytics by blocking cookies or with the Google Analytics Opt-out add-on.'
+          'To change your choice, delete the litigant.legal cookies in your browser and the banner will appear again.'
         ]
       },
       {
@@ -252,8 +255,8 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Pentru a răspunde solicitării, a verifica conflictul de interese și a pregăti contractul: demersuri făcute la cererea dvs. înainte de încheierea contractului (art. 6 alin. (1) lit. b) GDPR).',
           'Pentru a acorda asistență juridică și a ține evidența: executarea contractului și obligații legale (lit. b) și c)).',
-          'Pentru a proteja site-ul de spam, a înțelege cum este folosit și a oferi serviciile noastre companiilor: interesul legitim al biroului (lit. f)). Puteți refuza astfel de mesaje răspunzând la oricare dintre ele.',
-          'Pentru publicitate și înregistrarea acțiunilor pe pagini: numai cu acordul dvs. în bannerul de cookie-uri (lit. a)).'
+          'Pentru a proteja site-ul de spam, a vedea statistici anonimizate de vizitare și a oferi serviciile noastre companiilor: interesul legitim al biroului (lit. f)). Puteți refuza astfel de mesaje răspunzând la oricare dintre ele.',
+          'Pentru analiza detaliată a traficului prin Google Analytics, publicitate și înregistrarea acțiunilor pe pagini: numai cu acordul dvs. în bannerul de cookie-uri (lit. a)).'
         ],
         after: [
           'Pentru persoanele din Ucraina, temeiurile corespunzătoare sunt prevăzute la art. 11 din Legea Ucrainei „Privind protecția datelor cu caracter personal”.'
@@ -271,7 +274,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Vercel (SUA): găzduirea site-ului și a CRM-ului, statistici anonimizate de vizitare.',
           'Neon (servere în Frankfurt, Germania): baza de date CRM în care ajung solicitările.',
-          'Google (UE și SUA): tabelul solicitărilor, emailul și statisticile de vizitare. Răspunsurile la mesajele noastre pot fi sortate preliminar de Google Gemini.',
+          'Google (UE și SUA): tabelul solicitărilor și emailul. Răspunsurile la mesajele noastre pot fi sortate preliminar de Google Gemini. Google Analytics funcționează numai cu acordul dvs. în bannerul de cookie-uri.',
           'Resend (SUA): notificări interne despre solicitări noi.',
           'Meta, LinkedIn, Microsoft Clarity (SUA, Irlanda): numai dacă ați apăsat „Accept” în bannerul de cookie-uri.'
         ],
@@ -290,13 +293,14 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '7. Cookie-uri și statistici',
         list: [
+          'NEXT_LOCALE: reține limba site-ului. Până la 1 an.',
           'litigant_consent: reține alegerea dvs. din banner. 365 de zile dacă ați acceptat, 30 de zile dacă ați refuzat.',
           'litigant_utm: păstrează etichetele de campanie din linkul prin care ați ajuns aici. 30 de zile.',
-          'Google Analytics (_ga și similare): statistici de vizitare, până la 2 ani. Funcționează indiferent de alegerea din banner.',
+          'Google Analytics (_ga și similare): statistici de vizitare, până la 2 ani. Se încarcă numai după „Accept”.',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: publicitate și înregistrarea acțiunilor pe pagini. Se încarcă numai după „Accept”.'
         ],
         after: [
-          'Pentru a schimba alegerea, ștergeți din browser cookie-urile litigant.legal, iar bannerul va apărea din nou. Google Analytics poate fi dezactivat prin blocarea cookie-urilor sau cu extensia Google Analytics Opt-out.'
+          'Pentru a schimba alegerea, ștergeți din browser cookie-urile litigant.legal, iar bannerul va apărea din nou.'
         ]
       },
       {

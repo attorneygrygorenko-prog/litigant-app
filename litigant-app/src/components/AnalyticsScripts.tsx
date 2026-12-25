@@ -3,7 +3,10 @@
 import { useEffect, useState } from 'react';
 import Script from 'next/script';
 import { usePathname } from 'next/navigation';
+import { GoogleAnalytics, GoogleTagManager } from '@next/third-parties/google';
 
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const FB_PIXEL_ID = process.env.NEXT_PUBLIC_FB_PIXEL_ID;
 const LI_PARTNER_ID = process.env.NEXT_PUBLIC_LI_PARTNER_ID;
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID;
@@ -20,6 +23,19 @@ function readConsent(): Consent {
   return v === 'accepted' || v === 'declined' ? v : null;
 }
 
+/** Removes Google cookies left from visits before GA became consent-only. */
+function clearGoogleCookies() {
+  const host = window.location.hostname;
+  const domains = ['', host, host.replace(/^www\./, '')];
+  for (const c of document.cookie.split('; ')) {
+    const name = c.split('=')[0];
+    if (!/^(_ga|_gid|_gat|_gcl)/.test(name)) continue;
+    for (const d of domains) {
+      document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? `; domain=${d}` : ''}`;
+    }
+  }
+}
+
 export default function AnalyticsScripts({ requiresConsent }: { requiresConsent: boolean }) {
   // Even when a locale doesn't legally require consent, we still respect any
   // existing user choice — accept = full load; null + no requirement = full load.
@@ -31,8 +47,12 @@ export default function AnalyticsScripts({ requiresConsent }: { requiresConsent:
       setConsent('accepted');
       return;
     }
-    setConsent(readConsent());
-    const onChange = () => setConsent(readConsent());
+    const onChange = () => {
+      const choice = readConsent();
+      setConsent(choice);
+      if (choice !== 'accepted') clearGoogleCookies();
+    };
+    onChange();
     window.addEventListener('cookie-consent-change', onChange);
     return () => window.removeEventListener('cookie-consent-change', onChange);
   }, [requiresConsent]);
@@ -47,12 +67,15 @@ export default function AnalyticsScripts({ requiresConsent }: { requiresConsent:
 
   const fbAllowed = !!FB_PIXEL_ID && consent === 'accepted';
   const liAllowed = !!LI_PARTNER_ID && consent === 'accepted';
-  // Clarity records sessions → consent-gated. GA/GADS stays always-on as
-  // baseline analytics (no advertising profile), so it works on `declined`.
   const clarityAllowed = !!CLARITY_ID && consent === 'accepted';
+  // Google tags (GA, GTM, Ads) load only after «Accept», like everything else.
+  const googleAllowed = consent === 'accepted';
 
   return (
     <>
+      {googleAllowed && GA_ID && <GoogleAnalytics gaId={GA_ID} />}
+      {googleAllowed && GTM_ID && <GoogleTagManager gtmId={GTM_ID} />}
+
       {fbAllowed && (
         <Script id="fb-pixel" strategy="afterInteractive">
           {`
@@ -98,7 +121,7 @@ export default function AnalyticsScripts({ requiresConsent }: { requiresConsent:
         </Script>
       )}
 
-      {GADS_ID && (
+      {googleAllowed && GADS_ID && (
         <>
           <Script
             id="gads-loader"
