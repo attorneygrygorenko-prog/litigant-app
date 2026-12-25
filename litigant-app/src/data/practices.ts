@@ -957,7 +957,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Що дає представництво НААУ у Молдові для українського бізнесу?',
-          'Юрій Григоренко є офіційним представником Національної асоціації адвокатів України у Республіці Молдова з 2023 року. Це створює юридичний міст між двома країнами для українських компаній, які мають операції, активи або контрагентів у Молдові. Представництво забезпечує: координацію з молдовськими адвокатськими бюро для судових спорів і кримінальних проваджень у Молдові, узгодження міжнародних арбітражних процесів, переклад українських судових рішень у молдовську юрисдикцію, представництво перед молдовськими держорганами, підготовку білатеральних угод. Це особливо важливо для бізнесу, що евакуйовано до Молдови після 2022 року, або для компаній, які працюють у транскордонній логістиці.',
+          'Юрій Григоренко є офіційним представником Національної асоціації адвокатів України у Республіці Молдова з жовтня 2022 року. Це створює юридичний міст між двома країнами для українських компаній, які мають операції, активи або контрагентів у Молдові. Представництво забезпечує: координацію з молдовськими адвокатськими бюро для судових спорів і кримінальних проваджень у Молдові, узгодження міжнародних арбітражних процесів, переклад українських судових рішень у молдовську юрисдикцію, представництво перед молдовськими держорганами, підготовку білатеральних угод. Це особливо важливо для бізнесу, що евакуйовано до Молдови після 2022 року, або для компаній, які працюють у транскордонній логістиці.',
         ],
         [
           'Відмінність між GR і лобізмом?',
@@ -1040,7 +1040,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'What does UNBA representation in Moldova give Ukrainian business?',
-          'Iurii Grygorenko has been the official UNBA representative in the Republic of Moldova since 2023. This creates a legal bridge between two countries for Ukrainian companies with operations, assets or counterparties in Moldova. The representation provides: coordination with Moldovan bar offices for litigation and criminal proceedings in Moldova, alignment of international arbitration processes, transfer of Ukrainian judgments into Moldovan jurisdiction, representation before Moldovan state bodies, drafting of bilateral agreements. Especially important for businesses evacuated to Moldova after 2022, or companies in cross-border logistics.',
+          'Iurii Grygorenko has been the official UNBA representative in the Republic of Moldova since October 2022. This creates a legal bridge between two countries for Ukrainian companies with operations, assets or counterparties in Moldova. The representation provides: coordination with Moldovan bar offices for litigation and criminal proceedings in Moldova, alignment of international arbitration processes, transfer of Ukrainian judgments into Moldovan jurisdiction, representation before Moldovan state bodies, drafting of bilateral agreements. Especially important for businesses evacuated to Moldova after 2022, or companies in cross-border logistics.',
         ],
         [
           'Difference between GR and lobbying?',
@@ -1129,7 +1129,7 @@ export const PRACTICES: Record<PracticeKey, Record<Locale, PracticeContent>> = {
         ],
         [
           'Ce oferă reprezentarea UNBA în Moldova pentru afacerile ucrainene?',
-          'Iurii Grygorenko este reprezentantul oficial al Asociației Naționale a Avocaților din Ucraina în Republica Moldova din 2023. Aceasta creează o punte juridică între cele două țări pentru companii ucrainene cu operațiuni, active sau contrapărți în Moldova. Reprezentarea oferă: coordonare cu birourile de avocați moldovenești pentru litigii și proceduri penale în Moldova, alinierea proceselor de arbitraj internațional, transferul hotărârilor judecătorești ucrainene în jurisdicția moldovenească, reprezentare la organele moldovenești, redactarea acordurilor bilaterale. Este deosebit de important pentru afaceri evacuate în Moldova după 2022 sau pentru companii care lucrează în logistica transfrontalieră.',
+          'Iurii Grygorenko este reprezentantul oficial al Asociației Naționale a Avocaților din Ucraina în Republica Moldova din octombrie 2022. Aceasta creează o punte juridică între cele două țări pentru companii ucrainene cu operațiuni, active sau contrapărți în Moldova. Reprezentarea oferă: coordonare cu birourile de avocați moldovenești pentru litigii și proceduri penale în Moldova, alinierea proceselor de arbitraj internațional, transferul hotărârilor judecătorești ucrainene în jurisdicția moldovenească, reprezentare la organele moldovenești, redactarea acordurilor bilaterale. Este deosebit de important pentru afaceri evacuate în Moldova după 2022 sau pentru companii care lucrează în logistica transfrontalieră.',
         ],
         [
           'Care este diferența între GR și lobby?',
