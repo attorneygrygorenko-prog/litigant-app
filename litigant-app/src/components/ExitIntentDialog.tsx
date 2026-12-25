@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
+import PrivacyNote from './PrivacyNote';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -122,6 +123,7 @@ export default function ExitIntentDialog({ onClose }: { onClose: () => void }) {
             >
               {status === 'sending' ? t('exitSending') : t('exitCta')}
             </button>
+            <PrivacyNote />
             {status === 'err' && <div className="st st-e">{t('exitErr')}</div>}
           </form>
         )}

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import MagneticButton from './MagneticButton';
+import PrivacyNote from './PrivacyNote';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -149,6 +150,7 @@ export default function CaseForm() {
             {status === 'sending' ? t('fSending') : t('fSubmit')}
           </button>
         </MagneticButton>
+        <PrivacyNote />
       </form>
 
       {status === 'sending' && <div className="st st-s">{t('fSending')}</div>}

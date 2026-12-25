@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
+import PrivacyNote from './PrivacyNote';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 type UpsellStatus = 'idle' | 'sending' | 'ok' | 'err';
@@ -144,6 +145,7 @@ export default function ChecklistForm() {
       <button className="btn btn-g submit" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? t('fSending') : t('fSubmit')}
       </button>
+      <PrivacyNote />
       {status === 'err' && <div className="st st-e">{t('fErr')}</div>}
     </form>
   );

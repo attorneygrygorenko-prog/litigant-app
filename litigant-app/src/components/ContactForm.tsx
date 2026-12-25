@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent } from '@/lib/analytics';
+import PrivacyNote from './PrivacyNote';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -93,6 +94,7 @@ export default function ContactForm() {
         {status === 'sending' ? t('quickSending') : t('quickSubmit')}
       </button>
 
+      <PrivacyNote />
       {status === 'err' && <div className="st st-e">{t('quickErr')}</div>}
     </form>
   );

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import { trackEvent } from '@/lib/analytics';
 
 const COOKIE_NAME = 'litigant_consent';
@@ -49,7 +50,7 @@ export default function CookieBanner() {
 
   return (
     <div className="cookie-banner" role="dialog" aria-label="Cookies">
-      <p className="cookie-text">{t('cookieText')}</p>
+      <p className="cookie-text">{t('cookieText')} <Link href="/privacy">{t('cookieLearnMore')}</Link></p>
       <div className="cookie-acts">
         <button type="button" className="btn btn-g" onClick={() => decide('accepted')}>
           {t('cookieAccept')}

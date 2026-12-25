@@ -133,7 +133,7 @@ export default function Footer() {
 
         <div className="foot-bot">
           <div>{tFooter('copyright')}</div>
-          <div><a href="#">{tFooter('privacy')}</a></div>
+          <div><Link href="/privacy">{tFooter('privacy')}</Link></div>
         </div>
       </div>
     </footer>

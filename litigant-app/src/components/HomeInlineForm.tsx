@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
+import PrivacyNote from './PrivacyNote';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -114,6 +115,7 @@ export default function HomeInlineForm() {
         {status === 'sending' ? t('formSending') : `${t('formSubmit')} →`}
       </button>
       <p className="if-micro">{t('formMicro')}</p>
+      <PrivacyNote />
       {status === 'err' && <div className="st st-e">{t('formErr')}</div>}
     </form>
   );

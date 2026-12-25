@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import { SOCIAL_LINKS } from '@/data/social';
+import PrivacyNote from './PrivacyNote';
 import {
   SignalIcon,
   TelegramIcon,
@@ -97,6 +98,7 @@ export default function CallbackWidgetPanel({ onClose }: { onClose: () => void }
             {status === 'sending' ? t('callbackSending') : t('callbackCta')}
           </button>
           <p className="cb-hint">{t('callbackHint')}</p>
+          <PrivacyNote />
           {status === 'err' && <div className="st st-e">{t('callbackErr')}</div>}
           <p className="cb-direct">{t('directMessage')}</p>
           <div className="cb-direct-row">

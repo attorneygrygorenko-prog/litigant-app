@@ -7,7 +7,7 @@ import { TURKEY_SLUG } from '@/data/turkey-tr';
 import { INSIGHTS } from '@/data/insights';
 import { BANKRUPTCY_TOPICS, BANKRUPTCY_UPDATED } from '@/data/bankruptcy-ua';
 
-const PATHS = ['', '/pro-nas', '/ekspertyza', '/analityka', '/checklist', '/kontakty'];
+const PATHS = ['', '/pro-nas', '/ekspertyza', '/analityka', '/checklist', '/kontakty', '/privacy'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

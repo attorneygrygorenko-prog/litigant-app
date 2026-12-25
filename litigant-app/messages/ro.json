@@ -528,7 +528,8 @@
     "cookieText": "Folosim cookie-uri pentru analiză și personalizare. Aceasta ne ajută să înțelegem mai bine nevoile dvs.",
     "cookieAccept": "Accept",
     "cookieDecline": "Refuz",
-    "cookieLearnMore": "Politica de confidențialitate"
+    "cookieLearnMore": "Politica de confidențialitate",
+    "formPrivacy": "Cum prelucrăm datele: <link>politica de confidențialitate</link>."
   },
   "footer": {
     "desc": "Arhitectura securității juridice pentru B2B. Chișinău · Kyiv · Odesa.",
@@ -540,7 +541,7 @@
     "founder": "Iurii Grygorenko",
     "cities": "Kyiv · Odesa · Chișinău",
     "copyright": "© 2025 Litigant Law Office · Iurii Grygorenko",
-    "privacy": "Confidențialitate",
+    "privacy": "Politica de confidențialitate",
     "stateDisputes": "Litigii cu statul",
     "arbitration": "Arbitraj",
     "checklist": "Strategic Legal Assessment",
