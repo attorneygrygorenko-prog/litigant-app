@@ -40,7 +40,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'З форм сайту: ім’я, телефон або email, а у формі подання кейсу також посада, компанія, галузь, орієнтовна вартість активу й опис ситуації.',
           'З листування і дзвінків: ваші контакти і те, що ви самі повідомили.',
-          'Технічні дані: IP-адреса, тип пристрою і браузера, переглянуті сторінки, мова, джерело переходу та рекламні мітки (UTM).',
+          'Технічні дані: IP-адреса, тип пристрою і браузера, переглянуті сторінки, мова, джерело переходу. Рекламні мітки (UTM) запам’ятовуємо лише за вашою згодою.',
           'З відкритих джерел: якщо першими написали ми, то контакти вашої компанії взято з державних реєстрів або інших загальнодоступних джерел.'
         ],
         after: [
@@ -53,7 +53,7 @@ export const PRIVACY: Record<Locale, Policy> = {
           'Щоб відповісти на звернення, перевірити конфлікт інтересів і підготувати договір: дії, що передують укладенню правочину на вашу вимогу (п. 3 ч. 1 ст. 11 Закону України «Про захист персональних даних»).',
           'Щоб надавати правничу допомогу і вести облік: виконання договору та вимоги закону.',
           'Щоб захищати сайт від спаму, бачити знеособлену статистику відвідувань і пропонувати послуги бізнесу: законний інтерес бюро (п. 6 ч. 1 ст. 11). Від листів із пропозиціями можна відмовитися відповіддю на будь-який із них.',
-          'Щоб докладно вивчати відвідуваність через Google Analytics, показувати рекламу і записувати дії на сторінках: лише за вашою згодою в банері cookies.'
+          'Щоб докладно вивчати відвідуваність через Google Analytics, пам’ятати, з якої реклами ви прийшли, показувати рекламу і записувати дії на сторінках: лише за вашою згодою в банері cookies.'
         ],
         after: [
           'Якщо ви перебуваєте в Європейському Союзі, ті самі підстави відповідають пунктам (a), (b), (c) і (f) статті 6(1) Регламенту (ЄС) 2016/679 (GDPR).'
@@ -92,7 +92,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'NEXT_LOCALE: запам’ятовує мову сайту. До 1 року.',
           'litigant_consent: запам’ятовує ваш вибір у банері. 365 днів, якщо ви погодилися, 30 днів, якщо відмовилися.',
-          'litigant_utm: зберігає рекламні мітки з посилання, за яким ви прийшли. 30 днів.',
+          'litigant_utm: зберігає рекламні мітки з посилання, за яким ви прийшли. 30 днів. Зберігається лише після «Прийняти».',
           'Google Analytics (_ga і подібні): статистика відвідувань, до 2 років. Вмикається лише після «Прийняти».',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: реклама і запис дій на сторінках. Вмикаються лише після «Прийняти».'
         ],
@@ -141,7 +141,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'From the site’s forms: your name, phone or email; in the case form also your position, company, industry, approximate asset value and a description of the situation.',
           'From emails and calls: your contact details and whatever you choose to tell us.',
-          'Technical data: IP address, device and browser type, pages viewed, language, referring source and campaign tags (UTM).',
+          'Technical data: IP address, device and browser type, pages viewed, language, referring source. We remember campaign tags (UTM) only with your consent.',
           'From public sources: if we wrote to you first, your company’s contact details came from state registers or other publicly available sources.'
         ],
         after: [
@@ -154,7 +154,7 @@ export const PRIVACY: Record<Locale, Policy> = {
           'To answer your enquiry, check for conflicts of interest and prepare an engagement agreement: steps taken at your request before entering into a contract (GDPR Art. 6(1)(b)).',
           'To provide legal services and keep records: performance of the contract and legal obligations (Art. 6(1)(b) and (c)).',
           'To protect the site from spam, see anonymised visit statistics and offer our services to businesses: our legitimate interests (Art. 6(1)(f)). You can opt out of such emails by replying to any of them.',
-          'To study site traffic in detail with Google Analytics, run advertising and record on-page behaviour: only with your consent in the cookie banner (Art. 6(1)(a)).'
+          'To study site traffic in detail with Google Analytics, remember which campaign brought you here, run advertising and record on-page behaviour: only with your consent in the cookie banner (Art. 6(1)(a)).'
         ],
         after: [
           'For individuals in Ukraine the corresponding grounds are set out in Article 11 of the Law of Ukraine “On Personal Data Protection”.'
@@ -193,7 +193,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'NEXT_LOCALE: remembers the site language. Up to 1 year.',
           'litigant_consent: remembers your choice in the banner. 365 days if you accepted, 30 days if you declined.',
-          'litigant_utm: stores campaign tags from the link that brought you here. 30 days.',
+          'litigant_utm: stores campaign tags from the link that brought you here. 30 days. Stored only after “Accept”.',
           'Google Analytics (_ga and similar): visit statistics, up to 2 years. Loaded only after “Accept”.',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: advertising and session recording. Loaded only after “Accept”.'
         ],
@@ -243,7 +243,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'Din formularele site-ului: numele, telefonul sau emailul, iar în formularul de caz și funcția, compania, domeniul, valoarea aproximativă a activului și descrierea situației.',
           'Din corespondență și apeluri: datele dvs. de contact și ceea ce alegeți să ne comunicați.',
-          'Date tehnice: adresa IP, tipul dispozitivului și al browserului, paginile vizitate, limba, sursa accesării și etichetele de campanie (UTM).',
+          'Date tehnice: adresa IP, tipul dispozitivului și al browserului, paginile vizitate, limba, sursa accesării. Etichetele de campanie (UTM) le reținem numai cu acordul dvs.',
           'Din surse publice: dacă noi v-am scris primii, datele de contact ale companiei provin din registre de stat sau din alte surse accesibile publicului.'
         ],
         after: [
@@ -256,7 +256,7 @@ export const PRIVACY: Record<Locale, Policy> = {
           'Pentru a răspunde solicitării, a verifica conflictul de interese și a pregăti contractul: demersuri făcute la cererea dvs. înainte de încheierea contractului (art. 6 alin. (1) lit. b) GDPR).',
           'Pentru a acorda asistență juridică și a ține evidența: executarea contractului și obligații legale (lit. b) și c)).',
           'Pentru a proteja site-ul de spam, a vedea statistici anonimizate de vizitare și a oferi serviciile noastre companiilor: interesul legitim al biroului (lit. f)). Puteți refuza astfel de mesaje răspunzând la oricare dintre ele.',
-          'Pentru analiza detaliată a traficului prin Google Analytics, publicitate și înregistrarea acțiunilor pe pagini: numai cu acordul dvs. în bannerul de cookie-uri (lit. a)).'
+          'Pentru analiza detaliată a traficului prin Google Analytics, reținerea campaniei prin care ați ajuns aici, publicitate și înregistrarea acțiunilor pe pagini: numai cu acordul dvs. în bannerul de cookie-uri (lit. a)).'
         ],
         after: [
           'Pentru persoanele din Ucraina, temeiurile corespunzătoare sunt prevăzute la art. 11 din Legea Ucrainei „Privind protecția datelor cu caracter personal”.'
@@ -295,7 +295,7 @@ export const PRIVACY: Record<Locale, Policy> = {
         list: [
           'NEXT_LOCALE: reține limba site-ului. Până la 1 an.',
           'litigant_consent: reține alegerea dvs. din banner. 365 de zile dacă ați acceptat, 30 de zile dacă ați refuzat.',
-          'litigant_utm: păstrează etichetele de campanie din linkul prin care ați ajuns aici. 30 de zile.',
+          'litigant_utm: păstrează etichetele de campanie din linkul prin care ați ajuns aici. 30 de zile. Se păstrează numai după „Accept”.',
           'Google Analytics (_ga și similare): statistici de vizitare, până la 2 ani. Se încarcă numai după „Accept”.',
           'Meta Pixel, LinkedIn Insight, Microsoft Clarity: publicitate și înregistrarea acțiunilor pe pagini. Se încarcă numai după „Accept”.'
         ],
