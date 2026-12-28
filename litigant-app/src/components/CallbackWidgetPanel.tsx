@@ -5,6 +5,8 @@ import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import { SOCIAL_LINKS } from '@/data/social';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 import {
   SignalIcon,
   TelegramIcon,
@@ -33,7 +35,7 @@ export default function CallbackWidgetPanel({ onClose }: { onClose: () => void }
     e.preventDefault();
     if (status === 'sending') return;
     const fd = new FormData(e.currentTarget);
-    const contact = String(fd.get('contact') || '').trim();
+    const contact = readContact(fd);
     if (!contact) {
       setStatus('err');
       return;
@@ -82,14 +84,7 @@ export default function CallbackWidgetPanel({ onClose }: { onClose: () => void }
         <p className="cb-ok">{t('callbackOk')}</p>
       ) : (
         <form className="cb-form" onSubmit={onSubmit} noValidate>
-          <input
-            className="field cb-input"
-            name="contact"
-            type="tel"
-            required
-            placeholder={t('callbackPh')}
-            autoComplete="tel"
-          />
+          <ContactField className="field cb-input" type="tel" placeholder={t('callbackPh')} autoComplete="tel" invalid={status === 'err'} />
           <button
             type="submit"
             className="btn btn-g cb-submit"

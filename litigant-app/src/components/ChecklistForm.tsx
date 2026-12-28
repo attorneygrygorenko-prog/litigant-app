@@ -4,6 +4,8 @@ import { useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 type UpsellStatus = 'idle' | 'sending' | 'ok' | 'err';
@@ -37,7 +39,7 @@ export default function ChecklistForm() {
     e.preventDefault();
     if (status === 'sending') return;
     const fd = new FormData(e.currentTarget);
-    const c = String(fd.get('contact') || '').trim();
+    const c = readContact(fd);
     if (!c) {
       setStatus('err');
       return;
@@ -136,8 +138,7 @@ export default function ChecklistForm() {
       <h3>{t('formTitle')}</h3>
       <p>{t('formSub')}</p>
       <div>
-        <label className="f-lbl">{t('fContact')}</label>
-        <input name="contact" required placeholder={t('fContactPh')} />
+        <ContactField className="" label={t('fContact')} placeholder={t('fContactPh')} invalid={status === 'err'} />
       </div>
       {UTM_KEYS.map((k) => (
         <input key={k} type="hidden" name={k} value={utm[k] || ''} readOnly />

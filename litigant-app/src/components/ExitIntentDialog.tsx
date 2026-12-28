@@ -4,6 +4,8 @@ import { useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -40,7 +42,7 @@ export default function ExitIntentDialog({ onClose }: { onClose: () => void }) {
     e.preventDefault();
     if (status === 'sending') return;
     const fd = new FormData(e.currentTarget);
-    const contact = String(fd.get('contact') || '').trim();
+    const contact = readContact(fd);
     if (!contact) {
       setStatus('err');
       return;
@@ -108,14 +110,7 @@ export default function ExitIntentDialog({ onClose }: { onClose: () => void }) {
           <div className="ei-ok">{t('exitOk')}</div>
         ) : (
           <form className="ei-form" onSubmit={onSubmit} noValidate>
-            <input
-              className="field"
-              name="contact"
-              type="text"
-              required
-              placeholder={t('exitPh')}
-              autoComplete="off"
-            />
+            <ContactField placeholder={t('exitPh')} autoComplete="off" invalid={status === 'err'} />
             <button
               className="btn btn-g ei-submit"
               type="submit"

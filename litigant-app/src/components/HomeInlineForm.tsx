@@ -4,6 +4,8 @@ import { useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -34,10 +36,12 @@ export default function HomeInlineForm() {
     e.preventDefault();
     if (status === 'sending') return;
 
-    const fd = new FormData(e.currentTarget);
+    // Grab the form now: React clears e.currentTarget once we await.
+    const form = e.currentTarget;
+    const fd = new FormData(form);
     const utm = readUtm();
     const challenge = String(fd.get('challenge') || '').trim();
-    const contact = String(fd.get('contact') || '').trim();
+    const contact = readContact(fd);
 
     if (!challenge || !contact) {
       setStatus('err');
@@ -79,7 +83,7 @@ export default function HomeInlineForm() {
       trackConversion('home_inline_form');
       claritySet('lead_submitted', 'true');
       claritySet('home_inline_lead', 'true');
-      e.currentTarget.reset();
+      form.reset();
       startedRef.current = false;
     } catch {
       setStatus('err');
@@ -103,14 +107,7 @@ export default function HomeInlineForm() {
         rows={4}
         placeholder={t('formChallengePh')}
       />
-      <input
-        className="field"
-        name="contact"
-        type="text"
-        required
-        placeholder={t('formContactPh')}
-        autoComplete="off"
-      />
+      <ContactField placeholder={t('formContactPh')} autoComplete="off" invalid={status === 'err'} />
       <button className="btn btn-g if-submit" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? t('formSending') : `${t('formSubmit')} →`}
       </button>

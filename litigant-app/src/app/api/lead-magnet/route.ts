@@ -4,6 +4,7 @@ import { sendLeadMagnetEmail } from '@/lib/email';
 
 import { notifyCrm } from '@/lib/crm';
 import { isSpam } from '@/lib/spam';
+import { hasReplyContact } from '@/lib/contact';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -29,6 +30,10 @@ export async function POST(req: Request) {
 
   if (!name || !contact) {
     return NextResponse.json({ ok: false, error: 'missing-fields' }, { status: 400 });
+  }
+
+  if (!hasReplyContact(contact)) {
+    return NextResponse.json({ ok: false, error: 'missing-email' }, { status: 400 });
   }
 
   const spam = isSpam({ name, contact }, { honeypot: clean(body.website, 200) });

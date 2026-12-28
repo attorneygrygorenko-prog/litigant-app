@@ -568,5 +568,9 @@
     "fact3": "Instituție proprie de expertiză pentru cuantificarea daunelor",
     "fact4": "Limba de lucru — engleza",
     "cta": "Discutați un caz"
+  },
+  "contactField": {
+    "emailPh": "Emailul dvs.",
+    "emailHint": "Dacă numărul nu este ucrainean, indicați și un email pentru răspuns."
   }
 }

@@ -5,6 +5,8 @@ import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent, trackConversion, claritySet } from '@/lib/analytics';
 import MagneticButton from './MagneticButton';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -45,7 +47,14 @@ export default function CaseForm() {
     e.preventDefault();
     if (status === 'sending') return;
 
-    const fd = new FormData(e.currentTarget);
+    // Grab the form now: React clears e.currentTarget once we await.
+    const form = e.currentTarget;
+    const fd = new FormData(form);
+    const contact = readContact(fd);
+    if (!contact) {
+      setStatus('err');
+      return;
+    }
     const utm = readUtm();
     const payload = {
       name: String(fd.get('name') || ''),
@@ -54,7 +63,7 @@ export default function CaseForm() {
       industry: String(fd.get('industry') || ''),
       challenge: String(fd.get('challenge') || ''),
       asset_value: String(fd.get('asset_value') || ''),
-      contact: String(fd.get('contact') || ''),
+      contact,
       locale,
       page: typeof window !== 'undefined' ? window.location.href : '',
       utm_source: utm.utm_source || '',
@@ -81,7 +90,7 @@ export default function CaseForm() {
       });
       trackConversion('case_form');
       claritySet('lead_submitted', 'true');
-      e.currentTarget.reset();
+      form.reset();
       startedRef.current = false;
     } catch {
       setStatus('err');
@@ -136,8 +145,7 @@ export default function CaseForm() {
             </select>
           </div>
           <div>
-            <label className="f-lbl">{t('fContact')}</label>
-            <input className="field" name="contact" required placeholder={t('fContactPh')} />
+            <ContactField label={t('fContact')} placeholder={t('fContactPh')} invalid={status === 'err'} />
           </div>
         </div>
 

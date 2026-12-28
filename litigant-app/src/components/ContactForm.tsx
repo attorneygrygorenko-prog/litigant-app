@@ -4,6 +4,8 @@ import { useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { trackEvent } from '@/lib/analytics';
 import PrivacyNote from './PrivacyNote';
+import ContactField from './ContactField';
+import { readContact } from '@/lib/contact';
 
 type Status = 'idle' | 'sending' | 'ok' | 'err';
 
@@ -27,7 +29,7 @@ export default function ContactForm() {
     const fd = new FormData(form);
     const payload = {
       name: String(fd.get('name') || '').trim(),
-      contact: String(fd.get('contact') || '').trim(),
+      contact: readContact(fd),
       office: String(fd.get('office') || ''),
       message: String(fd.get('message') || '').trim(),
       locale,
@@ -75,8 +77,7 @@ export default function ContactForm() {
           <input className="field" name="name" required placeholder={t('quickNamePh')} />
         </div>
         <div>
-          <label className="f-lbl">{t('quickContact')}</label>
-          <input className="field" name="contact" required placeholder={t('quickContactPh')} />
+          <ContactField label={t('quickContact')} placeholder={t('quickContactPh')} invalid={status === 'err'} />
         </div>
       </div>
 

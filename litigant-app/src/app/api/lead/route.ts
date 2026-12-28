@@ -4,6 +4,7 @@ import { sendLeadEmail } from '@/lib/email';
 
 import { notifyCrm } from '@/lib/crm';
 import { isSpam } from '@/lib/spam';
+import { hasReplyContact } from '@/lib/contact';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -39,6 +40,10 @@ export async function POST(req: Request) {
     if (!row[k]) {
       return NextResponse.json({ ok: false, error: `missing-${k}` }, { status: 400 });
     }
+  }
+
+  if (!hasReplyContact(row.contact)) {
+    return NextResponse.json({ ok: false, error: 'missing-email' }, { status: 400 });
   }
 
   const spam = isSpam(

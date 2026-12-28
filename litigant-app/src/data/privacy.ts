@@ -38,7 +38,7 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '2. Які дані ми отримуємо',
         list: [
-          'З форм сайту: ім’я, телефон або email, а у формі подання кейсу також посада, компанія, галузь, орієнтовна вартість активу й опис ситуації.',
+          'З форм сайту: ім’я, телефон і/або email, а у формі подання кейсу також посада, компанія, галузь, орієнтовна вартість активу й опис ситуації.',
           'З листування і дзвінків: ваші контакти і те, що ви самі повідомили.',
           'Технічні дані: IP-адреса, тип пристрою і браузера, переглянуті сторінки, мова, джерело переходу. Рекламні мітки (UTM) запам’ятовуємо лише за вашою згодою.',
           'З відкритих джерел: якщо першими написали ми, то контакти вашої компанії взято з державних реєстрів або інших загальнодоступних джерел.'
@@ -139,7 +139,7 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '2. What data we receive',
         list: [
-          'From the site’s forms: your name, phone or email; in the case form also your position, company, industry, approximate asset value and a description of the situation.',
+          'From the site’s forms: your name, phone and/or email; in the case form also your position, company, industry, approximate asset value and a description of the situation.',
           'From emails and calls: your contact details and whatever you choose to tell us.',
           'Technical data: IP address, device and browser type, pages viewed, language, referring source. We remember campaign tags (UTM) only with your consent.',
           'From public sources: if we wrote to you first, your company’s contact details came from state registers or other publicly available sources.'
@@ -241,7 +241,7 @@ export const PRIVACY: Record<Locale, Policy> = {
       {
         h2: '2. Ce date primim',
         list: [
-          'Din formularele site-ului: numele, telefonul sau emailul, iar în formularul de caz și funcția, compania, domeniul, valoarea aproximativă a activului și descrierea situației.',
+          'Din formularele site-ului: numele, telefonul și/sau emailul, iar în formularul de caz și funcția, compania, domeniul, valoarea aproximativă a activului și descrierea situației.',
           'Din corespondență și apeluri: datele dvs. de contact și ceea ce alegeți să ne comunicați.',
           'Date tehnice: adresa IP, tipul dispozitivului și al browserului, paginile vizitate, limba, sursa accesării. Etichetele de campanie (UTM) le reținem numai cu acordul dvs.',
           'Din surse publice: dacă noi v-am scris primii, datele de contact ale companiei provin din registre de stat sau din alte surse accesibile publicului.'

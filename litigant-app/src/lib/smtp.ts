@@ -1,3 +1,4 @@
+import { splitContact } from './contact';
 import nodemailer from 'nodemailer';
 import { Resend } from 'resend';
 
@@ -5,7 +6,7 @@ export type Office = 'kyiv' | 'odesa';
 
 interface ContactPayload {
   name: string;
-  contact: string; // phone OR email — single user-input field
+  contact: string; // phone, email or "phone, email"
   office: Office;
   message?: string;
   page?: string;
@@ -51,20 +52,19 @@ function recipientFor(office: Office): { to: string; cc: string; label: string }
     : { to: ODESA_INBOX, cc: KYIV_INBOX, label: 'Одеса' };
 }
 
-// Cheap email-shape detector — used only to decide whether to set
-// Reply-To and to render the contact value as a mailto link in the body.
-const EMAIL_RX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
 export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: true } | { ok: false; error: string }> {
   const t = getTransporter();
 
   const { to, cc, label } = recipientFor(payload.office);
   const from = process.env.SMTP_FROM || process.env.SMTP_USER || '';
   const subject = `Нова заявка з сайту — ${label}`;
-  const isEmail = EMAIL_RX.test(payload.contact);
-  const contactCell = isEmail
-    ? `<a href="mailto:${esc(payload.contact)}" style="color:#0D1B3E;">${esc(payload.contact)}</a>`
-    : `<a href="tel:${esc(payload.contact)}" style="color:#0D1B3E;">${esc(payload.contact)}</a>`;
+  const { phone, email } = splitContact(payload.contact);
+  const contactCell = [
+    phone && `<a href="tel:${esc(phone)}" style="color:#0D1B3E;">${esc(phone)}</a>`,
+    email && `<a href="mailto:${esc(email)}" style="color:#0D1B3E;">${esc(email)}</a>`
+  ]
+    .filter(Boolean)
+    .join(', ');
 
   const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#F6F5F1;font-family:-apple-system,BlinkMacSystemFont,sans-serif;">
   <div style="max-width:640px;margin:0 auto;background:#fff;border:1px solid #CCC8BE;padding:32px;">
@@ -106,7 +106,7 @@ export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: t
         to: [to],
         cc: [cc],
         bcc: notify && notify !== to && notify !== cc ? [notify] : undefined,
-        replyTo: isEmail ? payload.contact : undefined,
+        replyTo: email || undefined,
         subject,
         text,
         html
@@ -127,7 +127,7 @@ export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: t
       from,
       to,
       cc,
-      replyTo: isEmail ? payload.contact : undefined,
+      replyTo: email || undefined,
       subject,
       text,
       html

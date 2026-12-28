@@ -1,3 +1,4 @@
+import { splitContact } from './contact';
 import { Resend } from 'resend';
 
 const FROM = 'Litigant <noreply@litigant.legal>';
@@ -27,6 +28,16 @@ function esc(value: string | undefined | null): string {
 
 function nowKyiv(): string {
   return new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' });
+}
+
+function contactLinks(value: string): string {
+  const { phone, email } = splitContact(value);
+  return [
+    phone && `<a href="tel:${esc(phone)}">${esc(phone)}</a>`,
+    email && `<a href="mailto:${esc(email)}">${esc(email)}</a>`
+  ]
+    .filter(Boolean)
+    .join(', ');
 }
 
 export interface LeadEmailPayload {
@@ -66,7 +77,7 @@ export async function sendLeadEmail(payload: LeadEmailPayload): Promise<void> {
         <td style="padding:8px">${esc(payload.asset_value)}</td></tr>
     <tr style="background:#f9f9f9">
         <td style="padding:8px;color:#666">Зв'язок</td>
-        <td style="padding:8px"><a href="tel:${esc(payload.contact)}">${esc(payload.contact)}</a></td></tr>
+        <td style="padding:8px">${contactLinks(payload.contact)}</td></tr>
     <tr><td style="padding:8px;color:#666;vertical-align:top">Виклик</td>
         <td style="padding:8px;white-space:pre-wrap">${esc(payload.challenge)}</td></tr>
     <tr style="background:#f9f9f9">

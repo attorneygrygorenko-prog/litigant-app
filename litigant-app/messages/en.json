@@ -568,5 +568,9 @@
     "fact3": "In-house forensic expert institution for loss quantum",
     "fact4": "Working language: English",
     "cta": "Discuss a matter in English"
+  },
+  "contactField": {
+    "emailPh": "Your email",
+    "emailHint": "For a non-Ukrainian number, please also leave an email so we can reply."
   }
 }
