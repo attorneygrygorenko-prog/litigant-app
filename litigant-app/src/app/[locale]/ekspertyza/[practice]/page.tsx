@@ -16,6 +16,7 @@ import { CONSTANTA_SLUG } from '@/data/constanta-ro';
 import { TURKEY_SLUG } from '@/data/turkey-tr';
 import { INSIGHTS, INSIGHT_LABELS } from '@/data/insights';
 import { BANKRUPTCY_TOPICS } from '@/data/bankruptcy-ua';
+import { PRACTITIONER_CASES, PRACTITIONER_COPY } from '@/data/practitioner-cases';
 
 export const revalidate = 86400;
 
@@ -271,6 +272,43 @@ export default function PracticeLandingPage({
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* Cases as court-appointed insolvency practitioner (not as counsel) */}
+      {key === 'bankruptcy' && (
+        <section className="sec">
+          <div className="wrap" style={{ maxWidth: 820 }}>
+            <h2 style={{ fontFamily: 'var(--serif)', fontSize: 30, fontWeight: 600, marginBottom: 14, color: 'var(--n)' }}>
+              {PRACTITIONER_COPY[locale].title}
+            </h2>
+            <p style={{ fontSize: 16, lineHeight: 1.7, color: 'var(--m)', marginBottom: 24 }}>
+              {PRACTITIONER_COPY[locale].lead}
+            </p>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {PRACTITIONER_CASES.map((pc) => (
+                <li key={pc.number} style={{ padding: '16px 0', borderBottom: '1px solid var(--b)' }}>
+                  <strong style={{ fontSize: 16, color: 'var(--n)' }}>№ {pc.number}</strong>
+                  <p style={{ fontSize: 15.5, lineHeight: 1.7, color: 'var(--m)', margin: '6px 0' }}>{pc.text[locale]}</p>
+                  <a
+                    href={pc.url}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={`${PRACTITIONER_COPY[locale].link}, № ${pc.number}`}
+                    style={{ fontSize: 14, textDecoration: 'underline' }}
+                  >
+                    {PRACTITIONER_COPY[locale].link} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p style={{ fontSize: 14, lineHeight: 1.7, color: 'var(--m)', margin: '20px 0 0' }}>
+              {PRACTITIONER_COPY[locale].note}{' '}
+              <a href={PRACTITIONER_COPY[locale].moreUrl} target="_blank" rel="noopener" style={{ textDecoration: 'underline' }}>
+                {PRACTITIONER_COPY[locale].more} ↗
+              </a>
+            </p>
           </div>
         </section>
       )}
