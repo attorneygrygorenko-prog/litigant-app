@@ -18,8 +18,8 @@ export const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
       a: 'Банкрутство і реструктуризація, White-Collar Crime, антирейдерська інженерія, корпоративні конфлікти, спори з державою, морське право, міжнародний арбітраж та GR-Litigation.'
     },
     {
-      q: 'Як подати заявку на розгляд кейсу?',
-      a: 'Заповніть форму пре-аналізу на сайті. Вкажіть посаду (C-level / власник), компанію, галузь, суть виклику та орієнтовну вартість активу під ризиком. Ми повідомимо про рішення протягом 24 годин.'
+      q: 'Як звернутися до адвоката?',
+      a: 'Опишіть ситуацію кількома реченнями у формі внизу цієї сторінки й залиште телефон або email. Якщо справа вже в суді, додайте її номер і дату найближчого засідання. Документи на цьому етапі не потрібні. Відповімо протягом 24 годин.'
     },
     {
       q: 'В яких містах працює Litigant?',
@@ -40,8 +40,8 @@ export const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
       a: 'Bankruptcy and restructuring, maritime law, international arbitration, White-Collar Crime, anti-raiding engineering, corporate conflicts, disputes with the state and GR-Litigation.'
     },
     {
-      q: 'How to submit a case for review?',
-      a: 'Complete the pre-analysis form on the site. Indicate position (C-level / owner), company, industry, nature of the challenge and estimated value of the asset at risk. We will respond within 24 hours.'
+      q: 'How do I contact a lawyer?',
+      a: 'Describe the situation in a few sentences in the form at the bottom of this page and leave your email or phone. If your number is not Ukrainian, please add an email. If the case is already in court, include its number and the next hearing date. No documents are needed at this stage. We reply within 24 hours.'
     },
     {
       q: 'Where does Litigant operate?',
@@ -62,8 +62,8 @@ export const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
       a: 'Faliment și restructurare, drept maritim, arbitraj internațional, White-Collar Crime, inginerie anti-raider, conflicte corporative, litigii cu statul și GR-Litigation.'
     },
     {
-      q: 'Cum se depune o cerere de analiză a cazului?',
-      a: 'Completați formularul de pre-analiză pe site. Indicați funcția (C-level / proprietar), compania, domeniul de activitate, esența provocării și valoarea estimată a activului în risc. Vom răspunde în 24 de ore.'
+      q: 'Cum contactez un avocat?',
+      a: 'Descrieți situația în câteva fraze în formularul din josul acestei pagini și lăsați un email sau un număr de telefon. Dacă numărul nu este ucrainean, adăugați și un email. Dacă dosarul este deja în instanță, indicați numărul lui și data următoarei ședințe. În această etapă nu sunt necesare documente. Răspundem în 24 de ore.'
     },
     {
       q: 'În ce orașe activează Litigant?',
