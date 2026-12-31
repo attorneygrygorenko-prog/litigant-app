@@ -2,7 +2,8 @@ import type { Locale } from '@/i18n/routing';
 import { SITE_URL } from './seo';
 import { ERAU_PROFILE_URL, FIRM_SAME_AS, FOUNDER_PROFILES, PERSON_SAME_AS } from '@/data/social';
 
-const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
+/** Homepage FAQ: rendered on the page and mirrored in its FAQPage markup. */
+export const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ua: [
     {
       q: 'Чи веде Litigant справи про банкрутство підприємств?',

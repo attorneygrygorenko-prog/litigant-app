@@ -3,7 +3,7 @@ import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import type { Locale } from '@/i18n/routing';
-import { buildHomeFaqJsonLd, buildWebsiteSearch } from '@/lib/jsonld';
+import { FAQ_BY_LOCALE, buildHomeFaqJsonLd, buildWebsiteSearch } from '@/lib/jsonld';
 import { SLUG_BY_LOCALE, type PracticeKey } from '@/data/practices';
 import HomeInlineForm from '@/components/HomeInlineForm';
 import HeroTag from '@/components/HeroTag';
@@ -280,6 +280,24 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
                   </span>
                 </Link>
               </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" id="faq">
+        <div className="wrap">
+          <div className="sh">
+            <span className="sh-label">{t('faqLabel')}</span>
+            <h2>{t('faqTitle')}</h2>
+            <div className="sh-line"><span /><span /></div>
+          </div>
+          <div className="faq-list">
+            {FAQ_BY_LOCALE[locale].map((item) => (
+              <details key={item.q} className="faq-item">
+                <summary>{item.q}</summary>
+                <p>{item.a}</p>
+              </details>
             ))}
           </div>
         </div>
