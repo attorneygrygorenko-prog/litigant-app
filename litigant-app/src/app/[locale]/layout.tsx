@@ -17,6 +17,7 @@ import ExitIntent from '@/components/ExitIntent';
 import StickyBar from '@/components/StickyBar';
 import ScrollTrigger from '@/components/ScrollTrigger';
 import CallbackWidget from '@/components/CallbackWidget';
+import HolidayGreeting from '@/components/HolidayGreeting';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -99,6 +100,7 @@ export default async function LocaleLayout({
       <ScrollTrigger />
       <StickyBar />
       <CallbackWidget />
+      <HolidayGreeting />
     </NextIntlClientProvider>
   );
 }

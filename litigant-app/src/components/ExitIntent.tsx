@@ -27,7 +27,7 @@ export default function ExitIntent() {
 
     let fired = false;
     const fire = () => {
-      if (fired) return;
+      if (fired || document.body.dataset.greeting) return;
       fired = true;
       try {
         window.sessionStorage.setItem(SESSION_KEY, '1');
