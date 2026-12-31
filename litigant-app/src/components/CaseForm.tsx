@@ -58,8 +58,9 @@ export default function CaseForm() {
     const utm = readUtm();
     const payload = {
       name: String(fd.get('name') || ''),
-      position: String(fd.get('position') || ''),
-      company: String(fd.get('company') || ''),
+      // Optional for individuals; the lead API expects a value, as in the other forms.
+      position: String(fd.get('position') || '').trim() || 'unknown',
+      company: String(fd.get('company') || '').trim() || 'unknown',
       industry: String(fd.get('industry') || ''),
       challenge: String(fd.get('challenge') || ''),
       asset_value: String(fd.get('asset_value') || ''),
@@ -110,18 +111,18 @@ export default function CaseForm() {
             <input className="field" name="name" required placeholder={t('fNamePh')} />
           </div>
           <div>
-            <label className="f-lbl">{t('fPosition')}</label>
-            <input className="field" name="position" required placeholder={t('fPositionPh')} />
+            <label className="f-lbl">{t('fPosition')} {t('fOptional')}</label>
+            <input className="field" name="position" placeholder={t('fPositionPh')} />
           </div>
         </div>
 
         <div className="f-row">
           <div>
-            <label className="f-lbl">{t('fCompany')}</label>
-            <input className="field" name="company" required placeholder={t('fCompanyPh')} />
+            <label className="f-lbl">{t('fCompany')} {t('fOptional')}</label>
+            <input className="field" name="company" placeholder={t('fCompanyPh')} />
           </div>
           <div>
-            <label className="f-lbl">{t('fIndustry')}</label>
+            <label className="f-lbl">{t('fIndustry')} {t('fOptional')}</label>
             <select className="field" name="industry" defaultValue="">
               <option value="" disabled>{t('fSelect')}</option>
               {industries.map((opt) => (
@@ -136,7 +137,7 @@ export default function CaseForm() {
 
         <div className="f-row">
           <div>
-            <label className="f-lbl">{t('fAsset')}</label>
+            <label className="f-lbl">{t('fAsset')} {t('fOptional')}</label>
             <select className="field" name="asset_value" defaultValue="">
               <option value="" disabled>{t('fSelect')}</option>
               {assets.map((opt) => (
