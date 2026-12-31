@@ -81,7 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Ukrainian-only «адвокат з банкрутства» landings.
   const bankruptcy = BANKRUPTCY_TOPICS.map((t) => ({
     url: `${SITE_URL}/ua/ekspertyza/${SLUG_BY_LOCALE.bankruptcy.ua}/${t.slug}`,
-    lastModified: new Date(BANKRUPTCY_UPDATED),
+    lastModified: new Date(t.updated ?? BANKRUPTCY_UPDATED),
     changeFrequency: 'monthly' as const,
     priority: 0.8
   }));

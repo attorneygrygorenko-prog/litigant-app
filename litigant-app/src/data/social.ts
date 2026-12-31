@@ -21,13 +21,16 @@ export const FOUNDER_PROFILES = [
   'https://protocol.ua/ua/grigorenko_yuriy_sergiyovich/'
 ] as const;
 
+// Pages of the firm itself: LegalService.sameAs only. Personal profiles of the
+// founder must not appear here, otherwise search engines merge the two entities.
+export const FIRM_SAME_AS = [SOCIAL_LINKS.linkedin] as const;
+
 // Person sameAs feeds Schema.org Person.sameAs — third-party authority
 // signals for Google/AI-search E-E-A-T.
 export const PERSON_SAME_AS = [
   SOCIAL_LINKS.facebook,
   SOCIAL_LINKS.instagram,
   SOCIAL_LINKS.threads,
-  SOCIAL_LINKS.linkedin,
   'https://blog.liga.net/user/yuhryhorenko',
   'https://www.hsa.org.ua/lectors/grygorenko-yurij-sergijovych',
   ERAU_PROFILE_URL

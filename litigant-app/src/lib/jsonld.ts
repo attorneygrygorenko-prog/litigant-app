@@ -1,12 +1,20 @@
 import type { Locale } from '@/i18n/routing';
 import { SITE_URL } from './seo';
-import { ERAU_PROFILE_URL, FOUNDER_PROFILES, PERSON_SAME_AS } from '@/data/social';
+import { ERAU_PROFILE_URL, FIRM_SAME_AS, FOUNDER_PROFILES, PERSON_SAME_AS } from '@/data/social';
 
 const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ua: [
     {
+      q: 'Чи веде Litigant справи про банкрутство підприємств?',
+      a: 'Так. Адвокат представляє одну сторону: компанію-боржника, кредитора, директора або власника. Бюро веде справи в господарських судах Києва, Київської області, Одеси та інших регіонів. Арбітражного керуючого призначає суд, і в одній справі ці ролі не поєднуються.'
+    },
+    {
+      q: 'Чи захищає бюро директора від субсидіарної відповідальності?',
+      a: 'Так. За порушення після 15 листопада 2026 року діють ст. 67-1–67-3 Кодексу України з процедур банкрутства. Суд має встановити протиправну поведінку, збитки і причинний зв’язок, а особа звільняється від відповідальності, якщо доведе відсутність своєї вини.'
+    },
+    {
       q: 'Які практики охоплює Litigant Law Office?',
-      a: 'Litigant спеціалізується на White-Collar Crime, антирейдерській інженерії, корпоративних конфліктах, банкрутстві та реструктуризації, спорах з державою та GR-Litigation.'
+      a: 'Банкрутство і реструктуризація, White-Collar Crime, антирейдерська інженерія, корпоративні конфлікти, спори з державою, морське право, міжнародний арбітраж та GR-Litigation.'
     },
     {
       q: 'Як подати заявку на розгляд кейсу?',
@@ -23,8 +31,12 @@ const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ],
   en: [
     {
+      q: 'Does Litigant represent creditors in Ukrainian insolvency proceedings?',
+      a: 'Yes. The firm represents creditors, including foreign ones, as well as debtors and directors. Creditor claims must be filed with the commercial court within 30 days of the official publication on the opening of the case. Claims filed later are still considered, but the creditor loses the right to a deciding vote.'
+    },
+    {
       q: 'What practices does Litigant Law Office cover?',
-      a: 'Litigant specialises in White-Collar Crime, anti-raiding engineering, corporate conflicts, bankruptcy and restructuring, disputes with the state and GR-Litigation.'
+      a: 'Bankruptcy and restructuring, maritime law, international arbitration, White-Collar Crime, anti-raiding engineering, corporate conflicts, disputes with the state and GR-Litigation.'
     },
     {
       q: 'How to submit a case for review?',
@@ -41,8 +53,12 @@ const FAQ_BY_LOCALE: Record<Locale, { q: string; a: string }[]> = {
   ],
   ro: [
     {
+      q: 'Reprezintă Litigant creditorii în procedurile de insolvență din Ucraina?',
+      a: 'Da. Biroul reprezintă creditori, inclusiv străini, precum și debitori și administratori de companii. Creanțele se depun la instanța economică în termen de 30 de zile de la publicarea oficială a deschiderii procedurii. Creanțele depuse mai târziu sunt examinate, dar creditorul pierde dreptul la vot decisiv.'
+    },
+    {
       q: 'Ce practici acoperă Litigant Law Office?',
-      a: 'Litigant este specializat în White-Collar Crime, inginerie anti-raider, conflicte corporative, faliment și restructurare, litigii cu statul și GR-Litigation.'
+      a: 'Faliment și restructurare, drept maritim, arbitraj internațional, White-Collar Crime, inginerie anti-raider, conflicte corporative, litigii cu statul și GR-Litigation.'
     },
     {
       q: 'Cum se depune o cerere de analiză a cazului?',
@@ -74,10 +90,10 @@ export function buildJsonLd(locale: Locale) {
         logo: `${SITE_URL}/api/logo`,
         description:
           locale === 'ro'
-            ? 'Birou de avocați ucrainean: drept maritim, arbitraj internațional și executarea sentințelor străine, White-Collar Crime, conflicte corporative, faliment și GR-Litigation. Kiev, Odesa, Chișinău.'
+            ? 'Birou de avocați ucrainean: insolvență, faliment și recuperarea creanțelor, drept maritim, arbitraj internațional și executarea sentințelor străine, White-Collar Crime, conflicte corporative și GR-Litigation. Kiev, Odesa, Chișinău.'
             : locale === 'en'
-            ? 'Ukrainian law firm: maritime and shipping law, international arbitration and enforcement of foreign awards, White-Collar Crime, corporate conflicts, bankruptcy and GR-Litigation. Kyiv, Odesa, Chișinău.'
-            : 'Адвокатське бюро зі спеціалізацією на White-Collar Crime, корпоративних конфліктах, банкрутстві та GR-Litigation. Київ, Одеса, Кишинів.',
+            ? 'Ukrainian law firm: bankruptcy, insolvency and creditor claims, maritime and shipping law, international arbitration and enforcement of foreign awards, White-Collar Crime, corporate conflicts and GR-Litigation. Kyiv, Odesa, Chișinău.'
+            : 'Адвокатське бюро: банкрутство і відновлення платоспроможності підприємств, ФОП та фізичних осіб, захист кредиторів і директорів, податкові спори, White-Collar Crime, корпоративні конфлікти, морське право та GR-Litigation. Київ, Одеса, Кишинів.',
         telephone: '+380445010207',
         email: 'kyiv@litigant.legal',
         areaServed: ['UA', 'MD', 'RO', 'EU', 'GB', 'CH', 'TR', 'AE', 'SG'],
@@ -164,7 +180,8 @@ export function buildJsonLd(locale: Locale) {
           'International Commercial Arbitration',
           'Enforcement of Foreign Arbitral Awards'
         ],
-        sameAs: PERSON_SAME_AS
+        founder: { '@id': `${SITE_URL}/#founder` },
+        sameAs: FIRM_SAME_AS
       },
       {
         '@type': 'Person',

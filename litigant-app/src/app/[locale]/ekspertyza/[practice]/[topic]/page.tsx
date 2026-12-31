@@ -63,6 +63,7 @@ export default function BankruptcyTopicPage({ params: { locale, practice, topic 
   const parent = PRACTICES.bankruptcy.ua;
   const path = `${PARENT}/${t.slug}`;
   const url = `${SITE_URL}/ua${path}`;
+  const updated = t.updated ?? BANKRUPTCY_UPDATED;
 
   const ld = [
     buildBreadcrumb(locale, [
@@ -113,8 +114,8 @@ export default function BankruptcyTopicPage({ params: { locale, practice, topic 
           <p style={{ fontSize: 14, lineHeight: 1.7, color: 'var(--m)' }}>
             Юрій Григоренко, адвокат (<a href={ERAU_PROFILE_URL} target="_blank" rel="noopener">свідоцтво № 002787</a>),
             секретар Комітету НААУ з питань банкрутства, арбітражний керуючий з 2018 року. Оновлено{' '}
-            <time dateTime={BANKRUPTCY_UPDATED}>
-              {new Intl.DateTimeFormat('uk-UA', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(BANKRUPTCY_UPDATED))}
+            <time dateTime={updated}>
+              {new Intl.DateTimeFormat('uk-UA', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(updated))}
             </time>
           </p>
 
@@ -127,8 +128,15 @@ export default function BankruptcyTopicPage({ params: { locale, practice, topic 
                   {s.list.map((x) => <li key={x} style={{ marginBottom: 8 }}>{x}</li>)}
                 </ul>
               )}
+              {s.after && <p style={para}>{s.after}</p>}
             </div>
           ))}
+
+          {t.related && (
+            <p style={para}>
+              Докладніше: <Link href={t.related.href}>{t.related.label}</Link>
+            </p>
+          )}
 
           <div style={{ margin: '44px 0 0', padding: '28px 32px', background: 'var(--f)', borderLeft: '3px solid var(--g)' }}>
             <p style={{ ...para, marginBottom: 12, fontFamily: 'var(--serif)', fontSize: 21, fontWeight: 600, color: 'var(--n)' }}>{t.ctaTitle}</p>
