@@ -10,6 +10,8 @@ export type PractitionerCase = {
   number: string;
   url: string;
   text: Record<Locale, string>;
+  /** Card on the homepage: what the case was and what the court record shows. */
+  home?: Record<Locale, { subject: string; outcome: string }>;
 };
 
 const review = (id: number) => `https://reyestr.court.gov.ua/Review/${id}`;
@@ -22,6 +24,11 @@ export const PRACTITIONER_CASES: PractitionerCase[] = [
       ua: 'Банкрутство ТОВ, Господарський суд Запорізької області. З 3 серпня 2021 року розпорядник майна, з 18 листопада 2021 року ліквідатор.',
       en: 'Insolvency of a limited liability company, Commercial Court of Zaporizhzhia Region. Administrator of the estate from 3 August 2021, liquidator from 18 November 2021.',
       ro: 'Insolvența unei societăți cu răspundere limitată, Tribunalul Economic al regiunii Zaporijjea. Administrator judiciar din 3 august 2021, lichidator din 18 noiembrie 2021.'
+    },
+    home: {
+      ua: { subject: 'Банкрутство ТОВ. Господарський суд Запорізької області.', outcome: 'Розпорядник майна, згодом ліквідатор.' },
+      en: { subject: 'Insolvency of a limited liability company. Commercial Court of Zaporizhzhia Region.', outcome: 'Administrator of the estate, later liquidator.' },
+      ro: { subject: 'Insolvența unei societăți cu răspundere limitată. Tribunalul Economic al regiunii Zaporijjea.', outcome: 'Administrator judiciar, ulterior lichidator.' }
     }
   },
   {
@@ -31,6 +38,11 @@ export const PRACTITIONER_CASES: PractitionerCase[] = [
       ua: 'Борги фізичної особи перед банками та за судовими рішеннями, Господарський суд Одеської області, 2022–2025. Суд затвердив звіт керуючого реалізацією і звільнив боржника від боргів.',
       en: 'Bank and judgment debts of an individual, Commercial Court of Odesa Region, 2022–2025. The court approved the practitioner’s report and discharged the debtor.',
       ro: 'Datorii ale unei persoane fizice față de bănci și în baza unor hotărâri judecătorești, Tribunalul Economic al regiunii Odesa, 2022–2025. Instanța a aprobat raportul practicianului și l-a eliberat pe debitor de datorii.'
+    },
+    home: {
+      ua: { subject: 'Борги фізичної особи перед банками та за судовими рішеннями. Господарський суд Одеської області.', outcome: 'Суд затвердив звіт керуючого і звільнив боржника від боргів.' },
+      en: { subject: 'Bank and judgment debts of an individual. Commercial Court of Odesa Region.', outcome: 'The court approved the practitioner’s report and discharged the debtor.' },
+      ro: { subject: 'Datorii ale unei persoane fizice față de bănci și în baza unor hotărâri judecătorești. Tribunalul Economic al regiunii Odesa.', outcome: 'Instanța a aprobat raportul practicianului și l-a eliberat pe debitor de datorii.' }
     }
   },
   {
@@ -58,6 +70,11 @@ export const PRACTITIONER_CASES: PractitionerCase[] = [
       ua: 'Реструктуризація боргів фізичної особи, Господарський суд Черкаської області, 2020–2021. Провадження закрито за заявою керуючого, Верховний Суд залишив ухвалу в силі.',
       en: 'Debt restructuring of an individual, Commercial Court of Cherkasy Region, 2020–2021. The case was closed on the practitioner’s application, and the Supreme Court upheld the ruling.',
       ro: 'Restructurarea datoriilor unei persoane fizice, Tribunalul Economic al regiunii Cerkasî, 2020–2021. Procedura a fost închisă la cererea practicianului, iar Curtea Supremă a menținut decizia.'
+    },
+    home: {
+      ua: { subject: 'Реструктуризація боргів фізичної особи. Господарський суд Черкаської області.', outcome: 'Провадження закрито за заявою керуючого, Верховний Суд залишив ухвалу в силі.' },
+      en: { subject: 'Debt restructuring of an individual. Commercial Court of Cherkasy Region.', outcome: 'Closed on the practitioner’s application, ruling upheld by the Supreme Court.' },
+      ro: { subject: 'Restructurarea datoriilor unei persoane fizice. Tribunalul Economic al regiunii Cerkasî.', outcome: 'Procedură închisă la cererea practicianului, decizie menținută de Curtea Supremă.' }
     }
   }
 ];

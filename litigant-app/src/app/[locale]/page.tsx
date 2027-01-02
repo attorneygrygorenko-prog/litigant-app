@@ -5,6 +5,7 @@ import { Link } from '@/i18n/routing';
 import type { Locale } from '@/i18n/routing';
 import { FAQ_BY_LOCALE, buildHomeFaqJsonLd, buildWebsiteSearch } from '@/lib/jsonld';
 import { SLUG_BY_LOCALE, type PracticeKey } from '@/data/practices';
+import { PRACTITIONER_CASES } from '@/data/practitioner-cases';
 import HomeInlineForm from '@/components/HomeInlineForm';
 import HeroTag from '@/components/HeroTag';
 import CounterNumber from '@/components/CounterNumber';
@@ -50,11 +51,8 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
     { n: '04', title: t('proc4Title'), text: t('proc4Text') }
   ];
 
-  const cases = [
-    { tag: t('case1Tag'), challenge: t('case1Challenge'), result: t('case1Result') },
-    { tag: t('case2Tag'), challenge: t('case2Challenge'), result: t('case2Result') },
-    { tag: t('case3Tag'), challenge: t('case3Challenge'), result: t('case3Result') }
-  ];
+  // Court-appointed practitioner cases only; attorney cases are under NDA.
+  const cases = PRACTITIONER_CASES.flatMap((c) => (c.home ? [{ ...c, card: c.home[locale] }] : []));
 
   return (
     <>
@@ -222,19 +220,36 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
             <span className="sh-label">{t('casesLabel')}</span>
             <h2>{t('casesTitle')}</h2>
             <div className="sh-line"><span /><span /></div>
+            <p style={{ color: 'rgba(255,255,255,.78)' }}>{t('casesLead')}</p>
           </div>
           <div className="cases-g">
             {cases.map((c, i) => (
-              <ScrollReveal key={i} delay={i * 150}>
+              <ScrollReveal key={c.number} delay={i * 150}>
                 <article className="case-card">
-                  <span className="case-tag">{c.tag}</span>
-                  <p className="case-challenge">{c.challenge}</p>
-                  <p className="case-result">{c.result}</p>
+                  <span className="case-tag">№ {c.number}</span>
+                  <p className="case-challenge">{c.card.subject}</p>
+                  <p className="case-result">{c.card.outcome}</p>
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={`${t('casesLink')}, № ${c.number}`}
+                    style={{ display: 'inline-block', marginTop: 18, fontSize: 14, color: 'rgba(255,255,255,.78)', textDecoration: 'underline' }}
+                  >
+                    {t('casesLink')} ↗
+                  </a>
                 </article>
               </ScrollReveal>
             ))}
           </div>
-          <p className="cases-disclaimer">{t('casesDisclaimer')}</p>
+          <p style={{ marginTop: 28 }}>
+            <Link
+              href={`/ekspertyza/${SLUG_BY_LOCALE.bankruptcy[locale]}`}
+              style={{ fontSize: 14, color: 'var(--g1)', textDecoration: 'underline' }}
+            >
+              {t('casesMore')} →
+            </Link>
+          </p>
         </div>
       </section>
 
